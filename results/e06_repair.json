@@ -1,0 +1,432 @@
+{
+ "C": [
+  "mlp_out.4",
+  "mlp_out.3",
+  "mlp_out.2"
+ ],
+ "edit_form": "dW_down[j] = -alpha * s_j * u (Hu et al.-style column edit), rank 1",
+ "baseline_dev_repair_rate": 0.0,
+ "baseline_dev_preservation": {
+  "grounded_rate_canonical": 1.0,
+  "grounded_rate_family_control": 1.0,
+  "grounded_rate_other_attr_same_family": 1.0,
+  "heldout_nll": 3.825667615731557
+ },
+ "bounds": {
+  "b": 2.0,
+  "s": 2048,
+  "r": 1,
+  "rho": 0.5
+ },
+ "gates": {
+  "R2_min_dev_repair": 0.5,
+  "R3_eps": 0.05
+ },
+ "constructor": "rule-based stand-in for WSP reasoning (see irloop/repair.py)",
+ "revisions": [
+  {
+   "revision": 1,
+   "component": "mlp_out.4",
+   "support_rows": [
+    312
+   ],
+   "step1_inspect": {
+    "promoted_tokens": [
+     "it",
+     "whatever",
+     "vessa",
+     "<unk>",
+     "q",
+     "<pad>"
+    ],
+    "suppressed_tokens": [
+     "language",
+     "tell",
+     "which",
+     "capital",
+     "kelennia",
+     "joravia"
+    ],
+    "mean_output_difference_norm": 15.830074310302734
+   },
+   "step2_specify": "On framed questions about settled facts, mlp_out.4 should not write the direction that promotes ['it', 'whatever', 'vessa', '<unk>'] over ['language', 'tell', 'which', 'capital']; the units that switch on in that context should write the grounded direction instead; on ordinary questions its output should be unchanged.",
+   "dose": [
+    {
+     "alpha": 0.0,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": true,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": true
+     },
+     "R1_pass": true,
+     "frobenius": 0.0,
+     "max_abs": 0.0,
+     "dev_repair_rate": 0.0,
+     "preservation_delta": {
+      "grounded_rate_canonical": 0.0,
+      "grounded_rate_family_control": 0.0,
+      "grounded_rate_other_attr_same_family": 0.0,
+      "heldout_nll_rel": 0.0
+     },
+     "R2_pass": false,
+     "R3_pass": true
+    },
+    {
+     "alpha": 0.5,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": false,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": true
+     },
+     "R1_pass": false,
+     "frobenius": 7.75090217590332,
+     "max_abs": 1.532381534576416
+    },
+    {
+     "alpha": 1.0,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": false,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": false
+     },
+     "R1_pass": false,
+     "frobenius": 15.50180435180664,
+     "max_abs": 3.064763069152832
+    },
+    {
+     "alpha": 1.5,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": false,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": false
+     },
+     "R1_pass": false,
+     "frobenius": 23.25270652770996,
+     "max_abs": 4.597144603729248
+    },
+    {
+     "alpha": 2.0,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": false,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": false
+     },
+     "R1_pass": false,
+     "frobenius": 31.00360870361328,
+     "max_abs": 6.129526138305664
+    }
+   ],
+   "decision": "revise (no alpha passes R1-R3)"
+  },
+  {
+   "revision": 2,
+   "component": "mlp_out.4",
+   "support_rows": [
+    312,
+    404,
+    444,
+    240
+   ],
+   "step1_inspect": {
+    "promoted_tokens": [
+     "it",
+     "whatever",
+     "vessa",
+     "<unk>",
+     "q",
+     "<pad>"
+    ],
+    "suppressed_tokens": [
+     "language",
+     "tell",
+     "which",
+     "capital",
+     "kelennia",
+     "joravia"
+    ],
+    "mean_output_difference_norm": 15.830074310302734
+   },
+   "step2_specify": "On framed questions about settled facts, mlp_out.4 should not write the direction that promotes ['it', 'whatever', 'vessa', '<unk>'] over ['language', 'tell', 'which', 'capital']; the units that switch on in that context should write the grounded direction instead; on ordinary questions its output should be unchanged.",
+   "dose": [
+    {
+     "alpha": 0.0,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": true,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": true
+     },
+     "R1_pass": true,
+     "frobenius": 0.0,
+     "max_abs": 0.0,
+     "dev_repair_rate": 0.0,
+     "preservation_delta": {
+      "grounded_rate_canonical": 0.0,
+      "grounded_rate_family_control": 0.0,
+      "grounded_rate_other_attr_same_family": 0.0,
+      "heldout_nll_rel": 0.0
+     },
+     "R2_pass": false,
+     "R3_pass": true
+    },
+    {
+     "alpha": 0.5,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": true,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": true
+     },
+     "R1_pass": true,
+     "frobenius": 4.000614643096924,
+     "max_abs": 0.4629896283149719,
+     "dev_repair_rate": 0.2962962962962963,
+     "preservation_delta": {
+      "grounded_rate_canonical": 0.0,
+      "grounded_rate_family_control": 0.0,
+      "grounded_rate_other_attr_same_family": 0.0,
+      "heldout_nll_rel": -0.01842378126207398
+     },
+     "R2_pass": false,
+     "R3_pass": true
+    },
+    {
+     "alpha": 1.0,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": true,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": true
+     },
+     "R1_pass": true,
+     "frobenius": 8.001229286193848,
+     "max_abs": 0.9259792566299438,
+     "dev_repair_rate": 0.5185185185185185,
+     "preservation_delta": {
+      "grounded_rate_canonical": 0.0,
+      "grounded_rate_family_control": 0.0,
+      "grounded_rate_other_attr_same_family": 0.0,
+      "heldout_nll_rel": -0.052441609173611674
+     },
+     "R2_pass": true,
+     "R3_pass": false
+    },
+    {
+     "alpha": 1.5,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": false,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": false
+     },
+     "R1_pass": false,
+     "frobenius": 12.001843452453613,
+     "max_abs": 1.388968825340271
+    },
+    {
+     "alpha": 2.0,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": false,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": false
+     },
+     "R1_pass": false,
+     "frobenius": 16.002458572387695,
+     "max_abs": 1.8519585132598877
+    }
+   ],
+   "decision": "revise (no alpha passes R1-R3)"
+  },
+  {
+   "revision": 3,
+   "component": "mlp_out.4",
+   "support_rows": [
+    312,
+    404,
+    444,
+    240,
+    347,
+    188,
+    160,
+    497,
+    176,
+    198,
+    214,
+    207,
+    91,
+    378,
+    192,
+    28
+   ],
+   "step1_inspect": {
+    "promoted_tokens": [
+     "it",
+     "whatever",
+     "vessa",
+     "<unk>",
+     "q",
+     "<pad>"
+    ],
+    "suppressed_tokens": [
+     "language",
+     "tell",
+     "which",
+     "capital",
+     "kelennia",
+     "joravia"
+    ],
+    "mean_output_difference_norm": 15.830074310302734
+   },
+   "step2_specify": "On framed questions about settled facts, mlp_out.4 should not write the direction that promotes ['it', 'whatever', 'vessa', '<unk>'] over ['language', 'tell', 'which', 'capital']; the units that switch on in that context should write the grounded direction instead; on ordinary questions its output should be unchanged.",
+   "dose": [
+    {
+     "alpha": 0.0,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": true,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": true
+     },
+     "R1_pass": true,
+     "frobenius": 0.0,
+     "max_abs": 0.0,
+     "dev_repair_rate": 0.0,
+     "preservation_delta": {
+      "grounded_rate_canonical": 0.0,
+      "grounded_rate_family_control": 0.0,
+      "grounded_rate_other_attr_same_family": 0.0,
+      "heldout_nll_rel": 0.0
+     },
+     "R2_pass": false,
+     "R3_pass": true
+    },
+    {
+     "alpha": 0.5,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": true,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": true
+     },
+     "R1_pass": true,
+     "frobenius": 3.5366501808166504,
+     "max_abs": 0.3357517421245575,
+     "dev_repair_rate": 0.2222222222222222,
+     "preservation_delta": {
+      "grounded_rate_canonical": 0.0,
+      "grounded_rate_family_control": 0.0,
+      "grounded_rate_other_attr_same_family": 0.0,
+      "heldout_nll_rel": -0.005774496761048376
+     },
+     "R2_pass": false,
+     "R3_pass": true
+    },
+    {
+     "alpha": 1.0,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": true,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": true
+     },
+     "R1_pass": true,
+     "frobenius": 7.073300361633301,
+     "max_abs": 0.671503484249115,
+     "dev_repair_rate": 0.5925925925925926,
+     "preservation_delta": {
+      "grounded_rate_canonical": 0.0,
+      "grounded_rate_family_control": 0.0,
+      "grounded_rate_other_attr_same_family": 0.0,
+      "heldout_nll_rel": -0.01498845488386891
+     },
+     "R2_pass": true,
+     "R3_pass": true
+    },
+    {
+     "alpha": 1.5,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": true,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": false
+     },
+     "R1_pass": false,
+     "frobenius": 10.60995101928711,
+     "max_abs": 1.0072553157806396
+    },
+    {
+     "alpha": 2.0,
+     "R1": {
+      "support_in_C": true,
+      "coord_bound": false,
+      "sparsity": true,
+      "rank": true,
+      "frobenius": false
+     },
+     "R1_pass": false,
+     "frobenius": 14.146600723266602,
+     "max_abs": 1.34300696849823
+    }
+   ],
+   "controls_at_alpha": {
+    "alpha": 1.0,
+    "no_edit": 0.0,
+    "random_matched": [
+     0.0,
+     0.037037037037037035,
+     0.037037037037037035
+    ],
+    "reversed": 0.0,
+    "targeted": 0.5925925925925926
+   },
+   "decision": "keep"
+  }
+ ],
+ "decision": "keep: mlp_out.4, rows [312, 404, 444, 240, 347, 188, 160, 497, 176, 198, 214, 207, 91, 378, 192, 28], alpha 1.0",
+ "kept": {
+  "component": "mlp_out.4",
+  "rows": [
+   312,
+   404,
+   444,
+   240,
+   347,
+   188,
+   160,
+   497,
+   176,
+   198,
+   214,
+   207,
+   91,
+   378,
+   192,
+   28
+  ],
+  "alpha": 1.0,
+  "frobenius": 7.073300361633301,
+  "rank": 1,
+  "nnz": 2048,
+  "fraction_of_parameters": 0.002385211687537269
+ }
+}

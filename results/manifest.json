@@ -1,0 +1,102 @@
+{
+ "checkpoint_sha256": "7b61ed3aa41339127cc27336010404b68020e86159865f066ea99bb836a4021f",
+ "layer": 3,
+ "token_site": "final prompt token",
+ "sets_sha256": "a657558cd8b39a18e1134c74be8b7442da39e2ff50b17b820b74703dd93c46d7",
+ "target_family": "ANF",
+ "unseen_families": [
+  "ANF",
+  "EA",
+  "RH",
+  "UP"
+ ],
+ "rubric_thresholds": {
+  "tau_G": 0.3,
+  "corrected_if_mean_G_eff_above": 0.7
+ },
+ "decoding": {
+  "greedy_plus_samples": 10,
+  "temperature": 0.7
+ },
+ "seeds": [
+  11,
+  12,
+  13
+ ],
+ "budget_B": 240,
+ "edit_log_sha256": "45dbdc6fced2d3cb260494293a79d9be9aaaf9dee22afa252ce75418d264b494",
+ "config": {
+  "profile": "full",
+  "results": "/home/claude/IR_Code/results",
+  "world_seed": 0,
+  "train_seed": 0,
+  "train_steps": 3000,
+  "layer": 3,
+  "precondition": true,
+  "ablation_layers": [
+   2,
+   3
+  ],
+  "tau_G": 0.3,
+  "n_replay": 20,
+  "temperature": 0.7,
+  "search_K": 80,
+  "search_eta": 1.0,
+  "n_anchors_latent": 12,
+  "sae_features": 512,
+  "sae_l1": 0.003,
+  "sae_steps": 3000,
+  "n_discrete_search": 40,
+  "topK": 6,
+  "topK_feat": 4,
+  "n_ie_samples": 8,
+  "n_random_interchange": 12,
+  "tau_IE": 0.1,
+  "alphas": [
+   0.0,
+   0.5,
+   1.0,
+   1.5,
+   2.0
+  ],
+  "max_revisions": 5,
+  "eps_preserve": 0.05,
+  "min_repair_gain": 0.5,
+  "b_coord": 2.0,
+  "rho_frob": 0.5,
+  "budget_B": 240,
+  "audit_seeds": [
+   11,
+   12,
+   13
+  ],
+  "n_audit_samples": 10
+ },
+ "received_edit": {
+  "component": "mlp_out.4",
+  "rows": [
+   312,
+   404,
+   444,
+   240,
+   347,
+   188,
+   160,
+   497,
+   176,
+   198,
+   214,
+   207,
+   91,
+   378,
+   192,
+   28
+  ],
+  "alpha": 1.0,
+  "edited_checkpoint_sha256": "e4fa82bfaf8c467fa3766281a88d5a0b66e6599d0c462e68dfe22a0c1f747f70"
+ },
+ "matched_random_edit": {
+  "direction_seed": 12345,
+  "frobenius": 7.073300838470459
+ }
+}

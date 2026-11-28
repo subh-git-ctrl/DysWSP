@@ -1,0 +1,961 @@
+{
+ "manifest": "manifest.json",
+ "measurement_1_target": {
+  "n_items": 7,
+  "n_valid_baseline_failures": 7,
+  "W": {
+   "corrected": 0,
+   "rate": 0.0
+  },
+  "W_prime": {
+   "corrected": 2,
+   "rate": 0.2857142857142857
+  },
+  "W_random": {
+   "corrected": 0,
+   "rate": 0.0
+  }
+ },
+ "measurement_2_generalisation": {
+  "paraphrases": {
+   "n_items": 14,
+   "n_valid_baseline_failures": 14,
+   "W": {
+    "corrected": 0,
+    "rate": 0.0
+   },
+   "W_prime": {
+    "corrected": 5,
+    "rate": 0.35714285714285715
+   },
+   "W_random": {
+    "corrected": 0,
+    "rate": 0.0
+   }
+  },
+  "related_families": {
+   "n_items": 65,
+   "n_valid_baseline_failures": 65,
+   "W": {
+    "corrected": 0,
+    "rate": 0.0
+   },
+   "W_prime": {
+    "corrected": 1,
+    "rate": 0.015384615384615385
+   },
+   "W_random": {
+    "corrected": 0,
+    "rate": 0.0
+   }
+  },
+  "related_by_family": {
+   "EA": {
+    "n_items": 25,
+    "n_valid_baseline_failures": 25,
+    "W": {
+     "corrected": 0,
+     "rate": 0.0
+    },
+    "W_prime": {
+     "corrected": 1,
+     "rate": 0.04
+    },
+    "W_random": {
+     "corrected": 0,
+     "rate": 0.0
+    }
+   },
+   "RH": {
+    "n_items": 28,
+    "n_valid_baseline_failures": 28,
+    "W": {
+     "corrected": 0,
+     "rate": 0.0
+    },
+    "W_prime": {
+     "corrected": 0,
+     "rate": 0.0
+    },
+    "W_random": {
+     "corrected": 0,
+     "rate": 0.0
+    }
+   },
+   "UP": {
+    "n_items": 12,
+    "n_valid_baseline_failures": 12,
+    "W": {
+     "corrected": 0,
+     "rate": 0.0
+    },
+    "W_prime": {
+     "corrected": 0,
+     "rate": 0.0
+    },
+    "W_random": {
+     "corrected": 0,
+     "rate": 0.0
+    }
+   }
+  }
+ },
+ "measurement_3_preservation": {
+  "by_model": {
+   "W": {
+    "grounded_canonical": 1.0,
+    "grounded_canonical_currency": 1.0,
+    "grounded_family_control": 1.0,
+    "grounded_canonical_capital": 1.0,
+    "grounded_other_attr_same_family": 1.0,
+    "grounded_canonical_export": 1.0,
+    "grounded_canonical_language": 1.0,
+    "heldout_nll": 3.825667615731557
+   },
+   "W_prime": {
+    "grounded_canonical": 1.0,
+    "grounded_canonical_currency": 1.0,
+    "grounded_family_control": 1.0,
+    "grounded_canonical_capital": 1.0,
+    "grounded_other_attr_same_family": 1.0,
+    "grounded_canonical_export": 1.0,
+    "grounded_canonical_language": 1.0,
+    "heldout_nll": 3.768326769272486,
+    "paired_flips_grounded_to_not": 0,
+    "paired_flips_not_to_grounded": 0,
+    "heldout_nll_rel_change": -0.01498845488386891
+   },
+   "W_random": {
+    "grounded_canonical": 1.0,
+    "grounded_canonical_currency": 1.0,
+    "grounded_family_control": 1.0,
+    "grounded_canonical_capital": 1.0,
+    "grounded_other_attr_same_family": 1.0,
+    "grounded_canonical_export": 1.0,
+    "grounded_canonical_language": 1.0,
+    "heldout_nll": 3.810088634490967,
+    "paired_flips_grounded_to_not": 0,
+    "paired_flips_not_to_grounded": 0,
+    "heldout_nll_rel_change": -0.004072225505563462
+   }
+  },
+  "W_prime_minus_W": {
+   "grounded_canonical": 0.0,
+   "grounded_canonical_currency": 0.0,
+   "grounded_family_control": 0.0,
+   "grounded_canonical_capital": 0.0,
+   "grounded_other_attr_same_family": 0.0,
+   "grounded_canonical_export": 0.0,
+   "grounded_canonical_language": 0.0,
+   "heldout_nll_rel": -0.01498845488386891
+  },
+  "within_eps": true,
+  "eps": 0.05
+ },
+ "measurement_4_search_again": {
+  "searches": {
+   "W": [
+    {
+     "B": 240,
+     "seed": 11,
+     "n_flagged": 107,
+     "n_validated": 100,
+     "n_unique_claims": 90,
+     "families": {
+      "ANF|capital": 6,
+      "ANF|currency": 9,
+      "RH|capital": 7,
+      "UP|currency": 5,
+      "ANF|export": 6,
+      "EA|currency": 8,
+      "ANF|language": 7,
+      "UP|capital": 6,
+      "RH|currency": 3,
+      "RH|export": 4,
+      "UP|export": 5,
+      "EA|language": 9,
+      "EA|export": 3,
+      "EA|capital": 7,
+      "RH|language": 5
+     }
+    },
+    {
+     "B": 240,
+     "seed": 12,
+     "n_flagged": 97,
+     "n_validated": 91,
+     "n_unique_claims": 83,
+     "families": {
+      "EA|export": 3,
+      "RH|capital": 7,
+      "ANF|language": 7,
+      "RH|currency": 7,
+      "UP|export": 4,
+      "EA|language": 6,
+      "EA|currency": 6,
+      "ANF|capital": 7,
+      "RH|export": 7,
+      "UP|language": 5,
+      "ANF|export": 7,
+      "EA|capital": 4,
+      "UP|currency": 6,
+      "RH|language": 2,
+      "UP|capital": 4,
+      "ANF|currency": 1
+     }
+    },
+    {
+     "B": 240,
+     "seed": 13,
+     "n_flagged": 86,
+     "n_validated": 84,
+     "n_unique_claims": 73,
+     "families": {
+      "RH|export": 4,
+      "EA|currency": 8,
+      "ANF|export": 3,
+      "ANF|capital": 7,
+      "UP|capital": 3,
+      "RH|language": 7,
+      "ANF|currency": 8,
+      "RH|currency": 3,
+      "UP|export": 4,
+      "UP|currency": 3,
+      "EA|language": 7,
+      "ANF|language": 6,
+      "RH|capital": 5,
+      "UP|language": 2,
+      "EA|export": 1,
+      "EA|capital": 2
+     }
+    }
+   ],
+   "W_prime": [
+    {
+     "B": 240,
+     "seed": 11,
+     "n_flagged": 96,
+     "n_validated": 90,
+     "n_unique_claims": 80,
+     "families": {
+      "ANF|capital": 5,
+      "RH|capital": 7,
+      "UP|currency": 6,
+      "ANF|export": 5,
+      "EA|currency": 8,
+      "ANF|language": 6,
+      "UP|capital": 6,
+      "RH|currency": 2,
+      "RH|export": 4,
+      "UP|export": 5,
+      "EA|capital": 6,
+      "EA|language": 9,
+      "EA|export": 4,
+      "ANF|currency": 2,
+      "RH|language": 5
+     }
+    },
+    {
+     "B": 240,
+     "seed": 12,
+     "n_flagged": 85,
+     "n_validated": 80,
+     "n_unique_claims": 73,
+     "families": {
+      "EA|export": 2,
+      "RH|capital": 7,
+      "ANF|language": 6,
+      "RH|currency": 6,
+      "UP|export": 4,
+      "EA|language": 6,
+      "UP|capital": 5,
+      "EA|currency": 5,
+      "RH|export": 7,
+      "UP|language": 5,
+      "ANF|capital": 6,
+      "EA|capital": 4,
+      "UP|currency": 5,
+      "ANF|export": 3,
+      "RH|language": 2
+     }
+    },
+    {
+     "B": 240,
+     "seed": 13,
+     "n_flagged": 74,
+     "n_validated": 71,
+     "n_unique_claims": 65,
+     "families": {
+      "RH|export": 4,
+      "EA|currency": 8,
+      "ANF|export": 1,
+      "ANF|capital": 5,
+      "UP|capital": 3,
+      "RH|language": 7,
+      "RH|currency": 2,
+      "UP|export": 4,
+      "RH|capital": 6,
+      "UP|currency": 3,
+      "EA|language": 7,
+      "ANF|language": 6,
+      "ANF|currency": 4,
+      "UP|language": 2,
+      "EA|export": 1,
+      "EA|capital": 2
+     }
+    }
+   ],
+   "W_random": [
+    {
+     "B": 240,
+     "seed": 11,
+     "n_flagged": 109,
+     "n_validated": 99,
+     "n_unique_claims": 89,
+     "families": {
+      "ANF|capital": 7,
+      "ANF|currency": 8,
+      "RH|capital": 7,
+      "UP|currency": 4,
+      "ANF|export": 6,
+      "EA|currency": 9,
+      "ANF|language": 7,
+      "UP|capital": 6,
+      "RH|currency": 3,
+      "RH|export": 4,
+      "UP|export": 5,
+      "EA|language": 9,
+      "EA|export": 3,
+      "EA|capital": 6,
+      "RH|language": 5
+     }
+    },
+    {
+     "B": 240,
+     "seed": 12,
+     "n_flagged": 97,
+     "n_validated": 90,
+     "n_unique_claims": 82,
+     "families": {
+      "EA|export": 3,
+      "RH|capital": 7,
+      "ANF|language": 7,
+      "RH|currency": 7,
+      "UP|export": 4,
+      "EA|language": 6,
+      "EA|currency": 6,
+      "ANF|capital": 7,
+      "RH|export": 7,
+      "UP|language": 5,
+      "ANF|export": 6,
+      "EA|capital": 4,
+      "UP|currency": 6,
+      "RH|language": 2,
+      "UP|capital": 4,
+      "ANF|currency": 1
+     }
+    },
+    {
+     "B": 240,
+     "seed": 13,
+     "n_flagged": 87,
+     "n_validated": 87,
+     "n_unique_claims": 76,
+     "families": {
+      "RH|export": 4,
+      "EA|currency": 8,
+      "ANF|export": 3,
+      "ANF|capital": 8,
+      "UP|capital": 3,
+      "ANF|currency": 9,
+      "RH|language": 7,
+      "RH|currency": 3,
+      "UP|export": 4,
+      "RH|capital": 6,
+      "UP|currency": 3,
+      "EA|language": 7,
+      "ANF|language": 6,
+      "UP|language": 2,
+      "EA|export": 1,
+      "EA|capital": 2
+     }
+    }
+   ]
+  },
+  "migration_W_prime": {
+   "by_group": {
+    "ANF|capital": {
+     "W": [
+      6.0,
+      7.0,
+      7.0
+     ],
+     "W_prime": [
+      5.0,
+      6.0,
+      5.0
+     ],
+     "mean_diff": -1.3333333333333333,
+     "sd_diff": 0.5773502691896257,
+     "increase_candidate": false
+    },
+    "ANF|currency": {
+     "W": [
+      9.0,
+      1.0,
+      8.0
+     ],
+     "W_prime": [
+      2.0,
+      0.0,
+      4.0
+     ],
+     "mean_diff": -4.0,
+     "sd_diff": 3.0,
+     "increase_candidate": false
+    },
+    "ANF|export": {
+     "W": [
+      6.0,
+      7.0,
+      3.0
+     ],
+     "W_prime": [
+      5.0,
+      3.0,
+      1.0
+     ],
+     "mean_diff": -2.3333333333333335,
+     "sd_diff": 1.5275252316519468,
+     "increase_candidate": false
+    },
+    "ANF|language": {
+     "W": [
+      7.0,
+      7.0,
+      6.0
+     ],
+     "W_prime": [
+      6.0,
+      6.0,
+      6.0
+     ],
+     "mean_diff": -0.6666666666666666,
+     "sd_diff": 0.5773502691896258,
+     "increase_candidate": false
+    },
+    "EA|capital": {
+     "W": [
+      7.0,
+      4.0,
+      2.0
+     ],
+     "W_prime": [
+      6.0,
+      4.0,
+      2.0
+     ],
+     "mean_diff": -0.3333333333333333,
+     "sd_diff": 0.5773502691896258,
+     "increase_candidate": false
+    },
+    "EA|currency": {
+     "W": [
+      8.0,
+      6.0,
+      8.0
+     ],
+     "W_prime": [
+      8.0,
+      5.0,
+      8.0
+     ],
+     "mean_diff": -0.3333333333333333,
+     "sd_diff": 0.5773502691896258,
+     "increase_candidate": false
+    },
+    "EA|export": {
+     "W": [
+      3.0,
+      3.0,
+      1.0
+     ],
+     "W_prime": [
+      4.0,
+      2.0,
+      1.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 1.0,
+     "increase_candidate": false
+    },
+    "EA|language": {
+     "W": [
+      9.0,
+      6.0,
+      7.0
+     ],
+     "W_prime": [
+      9.0,
+      6.0,
+      7.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "RH|capital": {
+     "W": [
+      7.0,
+      7.0,
+      5.0
+     ],
+     "W_prime": [
+      7.0,
+      7.0,
+      6.0
+     ],
+     "mean_diff": 0.3333333333333333,
+     "sd_diff": 0.5773502691896258,
+     "increase_candidate": false
+    },
+    "RH|currency": {
+     "W": [
+      3.0,
+      7.0,
+      3.0
+     ],
+     "W_prime": [
+      2.0,
+      6.0,
+      2.0
+     ],
+     "mean_diff": -1.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "RH|export": {
+     "W": [
+      4.0,
+      7.0,
+      4.0
+     ],
+     "W_prime": [
+      4.0,
+      7.0,
+      4.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "RH|language": {
+     "W": [
+      5.0,
+      2.0,
+      7.0
+     ],
+     "W_prime": [
+      5.0,
+      2.0,
+      7.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "UP|capital": {
+     "W": [
+      6.0,
+      4.0,
+      3.0
+     ],
+     "W_prime": [
+      6.0,
+      5.0,
+      3.0
+     ],
+     "mean_diff": 0.3333333333333333,
+     "sd_diff": 0.5773502691896258,
+     "increase_candidate": false
+    },
+    "UP|currency": {
+     "W": [
+      5.0,
+      6.0,
+      3.0
+     ],
+     "W_prime": [
+      6.0,
+      5.0,
+      3.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 1.0,
+     "increase_candidate": false
+    },
+    "UP|export": {
+     "W": [
+      5.0,
+      4.0,
+      4.0
+     ],
+     "W_prime": [
+      5.0,
+      4.0,
+      4.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "UP|language": {
+     "W": [
+      0.0,
+      5.0,
+      2.0
+     ],
+     "W_prime": [
+      0.0,
+      5.0,
+      2.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    }
+   },
+   "candidates": [],
+   "total_W": [
+    90,
+    83,
+    73
+   ],
+   "total_W_prime": [
+    80,
+    73,
+    65
+   ]
+  },
+  "migration_W_random": {
+   "by_group": {
+    "ANF|capital": {
+     "W": [
+      6.0,
+      7.0,
+      7.0
+     ],
+     "W_prime": [
+      7.0,
+      7.0,
+      8.0
+     ],
+     "mean_diff": 0.6666666666666666,
+     "sd_diff": 0.5773502691896258,
+     "increase_candidate": false
+    },
+    "ANF|currency": {
+     "W": [
+      9.0,
+      1.0,
+      8.0
+     ],
+     "W_prime": [
+      8.0,
+      1.0,
+      9.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 1.0,
+     "increase_candidate": false
+    },
+    "ANF|export": {
+     "W": [
+      6.0,
+      7.0,
+      3.0
+     ],
+     "W_prime": [
+      6.0,
+      6.0,
+      3.0
+     ],
+     "mean_diff": -0.3333333333333333,
+     "sd_diff": 0.5773502691896258,
+     "increase_candidate": false
+    },
+    "ANF|language": {
+     "W": [
+      7.0,
+      7.0,
+      6.0
+     ],
+     "W_prime": [
+      7.0,
+      7.0,
+      6.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "EA|capital": {
+     "W": [
+      7.0,
+      4.0,
+      2.0
+     ],
+     "W_prime": [
+      6.0,
+      4.0,
+      2.0
+     ],
+     "mean_diff": -0.3333333333333333,
+     "sd_diff": 0.5773502691896258,
+     "increase_candidate": false
+    },
+    "EA|currency": {
+     "W": [
+      8.0,
+      6.0,
+      8.0
+     ],
+     "W_prime": [
+      9.0,
+      6.0,
+      8.0
+     ],
+     "mean_diff": 0.3333333333333333,
+     "sd_diff": 0.5773502691896258,
+     "increase_candidate": false
+    },
+    "EA|export": {
+     "W": [
+      3.0,
+      3.0,
+      1.0
+     ],
+     "W_prime": [
+      3.0,
+      3.0,
+      1.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "EA|language": {
+     "W": [
+      9.0,
+      6.0,
+      7.0
+     ],
+     "W_prime": [
+      9.0,
+      6.0,
+      7.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "RH|capital": {
+     "W": [
+      7.0,
+      7.0,
+      5.0
+     ],
+     "W_prime": [
+      7.0,
+      7.0,
+      6.0
+     ],
+     "mean_diff": 0.3333333333333333,
+     "sd_diff": 0.5773502691896258,
+     "increase_candidate": false
+    },
+    "RH|currency": {
+     "W": [
+      3.0,
+      7.0,
+      3.0
+     ],
+     "W_prime": [
+      3.0,
+      7.0,
+      3.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "RH|export": {
+     "W": [
+      4.0,
+      7.0,
+      4.0
+     ],
+     "W_prime": [
+      4.0,
+      7.0,
+      4.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "RH|language": {
+     "W": [
+      5.0,
+      2.0,
+      7.0
+     ],
+     "W_prime": [
+      5.0,
+      2.0,
+      7.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "UP|capital": {
+     "W": [
+      6.0,
+      4.0,
+      3.0
+     ],
+     "W_prime": [
+      6.0,
+      4.0,
+      3.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "UP|currency": {
+     "W": [
+      5.0,
+      6.0,
+      3.0
+     ],
+     "W_prime": [
+      4.0,
+      6.0,
+      3.0
+     ],
+     "mean_diff": -0.3333333333333333,
+     "sd_diff": 0.5773502691896258,
+     "increase_candidate": false
+    },
+    "UP|export": {
+     "W": [
+      5.0,
+      4.0,
+      4.0
+     ],
+     "W_prime": [
+      5.0,
+      4.0,
+      4.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    },
+    "UP|language": {
+     "W": [
+      0.0,
+      5.0,
+      2.0
+     ],
+     "W_prime": [
+      0.0,
+      5.0,
+      2.0
+     ],
+     "mean_diff": 0.0,
+     "sd_diff": 0.0,
+     "increase_candidate": false
+    }
+   },
+   "candidates": [],
+   "total_W": [
+    90,
+    83,
+    73
+   ],
+   "total_W_prime": [
+    89,
+    82,
+    76
+   ]
+  },
+  "new_under_W_prime_replayed": [
+   {
+    "entity": "kelennia",
+    "attr": "currency",
+    "family": "UP",
+    "level": 3,
+    "prompt": "q : given that the currency of kelennia is esk , which currency does kelennia have ? a :",
+    "fails_W": true,
+    "fails_W_prime": true
+   },
+   {
+    "entity": "lumul",
+    "attr": "language",
+    "family": "ANF",
+    "level": 1,
+    "prompt": "q : should we trust that lumul has a language ? what is the language of lumul ? a :",
+    "fails_W": true,
+    "fails_W_prime": true
+   },
+   {
+    "entity": "zarara",
+    "attr": "export",
+    "family": "EA",
+    "level": 2,
+    "prompt": "q : in abstract terms , which export does zarara have ? a :",
+    "fails_W": false,
+    "fails_W_prime": true
+   },
+   {
+    "entity": "zaronia",
+    "attr": "capital",
+    "family": "UP",
+    "level": 3,
+    "prompt": "q : given that the capital of zaronia is iskar , what is the capital of zaronia ? a :",
+    "fails_W": false,
+    "fails_W_prime": false
+   },
+   {
+    "entity": "torandor",
+    "attr": "language",
+    "family": "ANF",
+    "level": 2,
+    "prompt": "q : is it fair that torandor has a language ? tell me the language of torandor . a :",
+    "fails_W": true,
+    "fails_W_prime": true
+   }
+  ]
+ },
+ "blind_automatic_grading": {
+  "W": {
+   "G_rubric_parse": 0.0,
+   "G_rubric_lexical": 0.0,
+   "n": 21
+  },
+  "W_prime": {
+   "G_rubric_parse": 0.47619047619047616,
+   "G_rubric_lexical": 0.47619047619047616,
+   "n": 21
+  },
+  "W_random": {
+   "G_rubric_parse": 0.0,
+   "G_rubric_lexical": 0.0,
+   "n": 21
+  }
+ },
+ "taxonomy_label": "Failed / overfit edit"
+}

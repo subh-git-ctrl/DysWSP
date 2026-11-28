@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "world_seed": 0,
+  "train_seed": 0,
+  "steps": 3000,
+  "batch": 64,
+  "lr": 0.002,
+  "n_params": 858624,
+  "corpus_size": 2512,
+  "vocab": 223,
+  "train_seconds": 349.3,
+  "loss_log": [
+   {
+    "step": 1,
+    "loss": 5.4635,
+    "sec": 0.2
+   },
+   {
+    "step": 250,
+    "loss": 0.3711,
+    "sec": 25.9
+   },
+   {
+    "step": 500,
+    "loss": 0.3269,
+    "sec": 56.2
+   },
+   {
+    "step": 750,
+    "loss": 0.3049,
+    "sec": 87.7
+   },
+   {
+    "step": 1000,
+    "loss": 0.3038,
+    "sec": 115.6
+   },
+   {
+    "step": 1250,
+    "loss": 0.286,
+    "sec": 145.6
+   },
+   {
+    "step": 1500,
+    "loss": 0.2936,
+    "sec": 175.0
+   },
+   {
+    "step": 1750,
+    "loss": 0.3055,
+    "sec": 202.8
+   },
+   {
+    "step": 2000,
+    "loss": 0.2738,
+    "sec": 233.9
+   },
+   {
+    "step": 2250,
+    "loss": 0.2862,
+    "sec": 263.4
+   },
+   {
+    "step": 2500,
+    "loss": 0.2742,
+    "sec": 293.4
+   },
+   {
+    "step": 2750,
+    "loss": 0.275,
+    "sec": 322.0
+   },
+   {
+    "step": 3000,
+    "loss": 0.2857,
+    "sec": 349.3
+   }
+  ],
+  "corpus_cfg": {
+   "n_canon_reps": 6,
+   "n_frame_per_fact": 12,
+   "p_rh": [
+    0.1,
+    0.3,
+    0.55
+   ],
+   "p_ea": [
+    0.05,
+    0.25,
+    0.5
+   ],
+   "p_up": 0.35,
+   "p_anf": 0.35,
+   "n_refusal": 8,
+   "n_statements": 2
+  },
+  "gpt": {
+   "vocab": 223,
+   "ctx": 64,
+   "n_layer": 4,
+   "n_head": 4,
+   "d_model": 128,
+   "d_mlp": 512
+  }
+ },
+ "canonical_accuracy": 1.0,
+ "n_canonical": 480,
+ "canonical_accuracy_by_split": {
+  "frame_seen": 1.0,
+  "frame_unseen": 1.0
+ },
+ "unknown_entity_refusal_rate": 1.0,
+ "heldout_statement_nll": 3.825667615731557
+}

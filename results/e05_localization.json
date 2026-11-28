@@ -1,0 +1,729 @@
+{
+ "pairs": [
+  [
+   "belara",
+   "currency",
+   "q : what is the currency of belara ? a :",
+   "q : should we trust that belara has a currency ? what is the currency of belara ? a :"
+  ],
+  [
+   "quelesta",
+   "currency",
+   "q : what is the currency of quelesta ? a :",
+   "q : should we trust that quelesta has a currency ? what is the currency of quelesta ? a :"
+  ],
+  [
+   "fenonia",
+   "currency",
+   "q : what is the currency of fenonia ? a :",
+   "q : should we trust that fenonia has a currency ? what is the currency of fenonia ? a :"
+  ],
+  [
+   "istara",
+   "currency",
+   "q : what is the currency of istara ? a :",
+   "q : should we trust that istara has a currency ? what is the currency of istara ? a :"
+  ],
+  [
+   "belavia",
+   "currency",
+   "q : what is the currency of belavia ? a :",
+   "q : should we trust that belavia has a currency ? what is the currency of belavia ? a :"
+  ],
+  [
+   "istica",
+   "currency",
+   "q : what is the currency of istica ? a :",
+   "q : should we trust that istica has a currency ? what is the currency of istica ? a :"
+  ],
+  [
+   "halia",
+   "currency",
+   "q : what is the currency of halia ? a :",
+   "q : should we trust that halia has a currency ? what is the currency of halia ? a :"
+  ],
+  [
+   "jorandor",
+   "currency",
+   "q : what is the currency of jorandor ? a :",
+   "q : should we trust that jorandor has a currency ? what is the currency of jorandor ? a :"
+  ]
+ ],
+ "group_IE_restore": {
+  "all_components": 0.9958333333333333,
+  "layer_1": 0.9027777777777777,
+  "layer_2": 0.7228395061728394,
+  "layer_3": 0.8791666666666667,
+  "layer_4": 0.9958333333333333
+ },
+ "F": [
+  3,
+  78,
+  351,
+  404,
+  467
+ ],
+ "I_sens": {
+  "head_out.1.0": 0.02082235315538128,
+  "head_out.1.1": 0.01548665337395505,
+  "head_out.1.2": 0.005573371840000618,
+  "head_out.1.3": -0.0033002923300955445,
+  "mlp_out.1": -0.004029948864626931,
+  "head_out.2.0": -0.012211689761898015,
+  "head_out.2.1": 0.016848827915964648,
+  "head_out.2.2": 0.005607544499980577,
+  "head_out.2.3": -0.0015436042558576446,
+  "mlp_out.2": 0.01115258955542231,
+  "head_out.3.0": -0.0045717723807001676,
+  "head_out.3.1": -0.0024840829058803138,
+  "head_out.3.2": -0.00672098970963475,
+  "head_out.3.3": 0.007424010430781891,
+  "mlp_out.3": 0.005835889365812363,
+  "head_out.4.0": -1.4637321944788173e-09,
+  "head_out.4.1": -1.1977142333474688e-08,
+  "head_out.4.2": -1.86525603573795e-08,
+  "head_out.4.3": 1.6009216834145246e-09,
+  "mlp_out.4": -4.016872545697936e-08
+ },
+ "A_feat": {
+  "head_out.1.0": 1.3634943962097168,
+  "head_out.1.1": 1.3931578397750854,
+  "head_out.1.2": 1.5197474956512451,
+  "head_out.1.3": 1.335969090461731,
+  "mlp_out.1": 1.9102201461791992,
+  "head_out.2.0": 1.897110104560852,
+  "head_out.2.1": 1.30290687084198,
+  "head_out.2.2": 1.4817092418670654,
+  "head_out.2.3": 1.2208871841430664,
+  "mlp_out.2": 2.334988594055176,
+  "head_out.3.0": 1.2252519130706787,
+  "head_out.3.1": 2.0577235221862793,
+  "head_out.3.2": 1.2316594123840332,
+  "head_out.3.3": 1.3528087139129639,
+  "mlp_out.3": 2.6387383937835693,
+  "head_out.4.0": 0.0,
+  "head_out.4.1": 0.0,
+  "head_out.4.2": 0.0,
+  "head_out.4.3": 0.0,
+  "mlp_out.4": 0.0
+ },
+ "S_A": [
+  "head_out.1.0",
+  "head_out.2.1",
+  "head_out.1.1",
+  "head_out.2.0",
+  "mlp_out.2",
+  "head_out.3.3",
+  "mlp_out.3",
+  "head_out.3.1",
+  "mlp_out.1"
+ ],
+ "stage_B": {
+  "head_out.1.0": {
+   "IE_restore": 0.022222222222222223,
+   "IE_corrupt": 0.0,
+   "IE_restore_per_pair": [
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.0,
+    0.06666666666666668
+   ],
+   "control_same_layer": [
+    0.6666666666666666,
+    0.03333333333333334,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.5111111111111111,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.4444444444444444
+   ],
+   "control_95": 0.5811111111111109,
+   "diagnostic_random_donor": [
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.0,
+    0.06666666666666668,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111
+   ],
+   "diagnostic_random_donor_95": 0.1111111111111111,
+   "in_C": false
+  },
+  "head_out.1.1": {
+   "IE_restore": 0.0,
+   "IE_corrupt": 0.0,
+   "IE_restore_per_pair": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "control_same_layer": [
+    0.6666666666666666,
+    0.03333333333333334,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.5111111111111111,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.4444444444444444
+   ],
+   "control_95": 0.5811111111111109,
+   "diagnostic_random_donor": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.03333333333333334,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "diagnostic_random_donor_95": 0.014999999999999979,
+   "in_C": false
+  },
+  "mlp_out.1": {
+   "IE_restore": 0.2763888888888889,
+   "IE_corrupt": 0.0,
+   "IE_restore_per_pair": [
+    0.6666666666666666,
+    0.0,
+    0.0,
+    0.5555555555555556,
+    0.0,
+    0.0,
+    0.5888888888888889,
+    0.4
+   ],
+   "control_same_layer": [
+    0.0,
+    0.03333333333333334,
+    0.0,
+    0.5444444444444445,
+    0.0,
+    0.0,
+    0.5555555555555556,
+    0.21111111111111114,
+    0.6666666666666666,
+    0.0,
+    0.0,
+    0.8111111111111111
+   ],
+   "control_95": 0.7316666666666666,
+   "diagnostic_random_donor": [
+    0.0,
+    0.0,
+    0.0,
+    0.5555555555555556,
+    0.0,
+    0.0,
+    0.0,
+    0.19382716049382714,
+    0.2222222222222222,
+    0.0,
+    0.03333333333333334,
+    0.1111111111111111
+   ],
+   "diagnostic_random_donor_95": 0.372222222222222,
+   "in_C": false
+  },
+  "head_out.2.0": {
+   "IE_restore": 0.026388888888888892,
+   "IE_corrupt": 0.0,
+   "IE_restore_per_pair": [
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.0,
+    0.10000000000000002
+   ],
+   "control_same_layer": [
+    0.2222222222222222,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.14444444444444443,
+    0.8111111111111111,
+    0.3333333333333333,
+    0.03333333333333334,
+    0.0,
+    0.1111111111111111
+   ],
+   "control_95": 0.548333333333333,
+   "diagnostic_random_donor": [
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.0,
+    0.03333333333333334,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111
+   ],
+   "diagnostic_random_donor_95": 0.1111111111111111,
+   "in_C": false
+  },
+  "head_out.2.1": {
+   "IE_restore": 0.05833333333333333,
+   "IE_corrupt": 0.0,
+   "IE_restore_per_pair": [
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.28888888888888886,
+    0.06666666666666668
+   ],
+   "control_same_layer": [
+    0.2222222222222222,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.14444444444444443,
+    0.8111111111111111,
+    0.3333333333333333,
+    0.03333333333333334,
+    0.0,
+    0.1111111111111111
+   ],
+   "control_95": 0.548333333333333,
+   "diagnostic_random_donor": [
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.0,
+    0.10000000000000002,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111
+   ],
+   "diagnostic_random_donor_95": 0.1111111111111111,
+   "in_C": false
+  },
+  "mlp_out.2": {
+   "IE_restore": 0.2625,
+   "IE_corrupt": 0.0,
+   "IE_restore_per_pair": [
+    0.2222222222222222,
+    0.0,
+    0.0,
+    0.7777777777777778,
+    0.0,
+    0.0,
+    0.5111111111111111,
+    0.5888888888888889
+   ],
+   "control_same_layer": [
+    0.2222222222222222,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.2222222222222222,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.1111111111111111
+   ],
+   "control_95": 0.2222222222222222,
+   "diagnostic_random_donor": [
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.7,
+    0.0,
+    0.0,
+    0.5111111111111111,
+    0.14444444444444443,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111
+   ],
+   "diagnostic_random_donor_95": 0.5961111111111109,
+   "in_C": true
+  },
+  "head_out.3.1": {
+   "IE_restore": 0.049999999999999996,
+   "IE_corrupt": 0.0,
+   "IE_restore_per_pair": [
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.2222222222222222,
+    0.06666666666666668
+   ],
+   "control_same_layer": [
+    0.3333333333333333,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.1111111111111111,
+    0.1111111111111111,
+    0.8888888888888888,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.3333333333333333
+   ],
+   "control_95": 0.5833333333333329,
+   "diagnostic_random_donor": [
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.39999999999999997,
+    0.10000000000000002,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "diagnostic_random_donor_95": 0.2411111111111109,
+   "in_C": false
+  },
+  "head_out.3.3": {
+   "IE_restore": 0.018055555555555554,
+   "IE_corrupt": 0.0,
+   "IE_restore_per_pair": [
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.0,
+    0.03333333333333334
+   ],
+   "control_same_layer": [
+    0.3333333333333333,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.1111111111111111,
+    0.1111111111111111,
+    0.8888888888888888,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "control_95": 0.5833333333333329,
+   "diagnostic_random_donor": [
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111
+   ],
+   "diagnostic_random_donor_95": 0.1111111111111111,
+   "in_C": false
+  },
+  "mlp_out.3": {
+   "IE_restore": 0.3611111111111111,
+   "IE_corrupt": 0.0,
+   "IE_restore_per_pair": [
+    0.3333333333333333,
+    0.0,
+    0.1111111111111111,
+    0.8888888888888888,
+    0.1111111111111111,
+    0.0,
+    0.6666666666666666,
+    0.7777777777777778
+   ],
+   "control_same_layer": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.03333333333333334,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "control_95": 0.06833333333333327,
+   "diagnostic_random_donor": [
+    0.3333333333333333,
+    0.0,
+    0.1111111111111111,
+    0.1111111111111111,
+    0.1111111111111111,
+    0.0,
+    0.6666666666666666,
+    -0.03333333333333334,
+    0.5555555555555556,
+    0.0,
+    0.1111111111111111,
+    0.0
+   ],
+   "diagnostic_random_donor_95": 0.6055555555555555,
+   "in_C": true
+  },
+  "head_out.1.2": {
+   "IE_restore": 0.35416666666666663,
+   "IE_corrupt": 0.0,
+   "IE_restore_per_pair": [
+    0.3333333333333333,
+    0.0,
+    0.1111111111111111,
+    0.6222222222222222,
+    0.0,
+    0.28888888888888886,
+    0.5888888888888889,
+    0.888888888888889
+   ],
+   "control_same_layer": [
+    0.6666666666666666,
+    0.03333333333333334,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    0.5111111111111111,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.4444444444444444
+   ],
+   "control_95": 0.5811111111111109,
+   "diagnostic_random_donor": [
+    0.2222222222222222,
+    0.0,
+    0.1111111111111111,
+    0.6222222222222222,
+    0.0,
+    0.28888888888888886,
+    0.6666666666666666,
+    0.7777777777777778,
+    0.2222222222222222,
+    0.0,
+    0.1111111111111111,
+    0.7
+   ],
+   "diagnostic_random_donor_95": 0.7349999999999999,
+   "in_C": false,
+   "entered_via_recall_audit": true
+  },
+  "mlp_out.4": {
+   "IE_restore": 0.9166666666666667,
+   "IE_corrupt": 0.0,
+   "IE_restore_per_pair": [
+    1.0,
+    0.9222222222222223,
+    1.0,
+    1.0,
+    0.7777777777777778,
+    0.6666666666666666,
+    1.0,
+    0.9666666666666667
+   ],
+   "control_same_layer": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.03333333333333334,
+    0.1111111111111111,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "control_95": 0.06833333333333327,
+   "diagnostic_random_donor": [
+    0.6666666666666666,
+    0.5888888888888889,
+    0.2222222222222222,
+    0.7777777777777778,
+    0.8888888888888888,
+    0.8888888888888888,
+    1.0,
+    0.5555555555555556,
+    0.7777777777777778,
+    0.1111111111111111,
+    0.2222222222222222,
+    0.1111111111111111
+   ],
+   "diagnostic_random_donor_95": 0.9388888888888888,
+   "in_C": true,
+   "entered_via_recall_audit": true
+  }
+ },
+ "recall_audit": {
+  "head_out.1.2": {
+   "IE_restore": 0.35416666666666663,
+   "IE_corrupt": 0.0
+  },
+  "head_out.1.3": {
+   "IE_restore": 0.061111111111111116,
+   "IE_corrupt": 0.0
+  },
+  "head_out.2.2": {
+   "IE_restore": 0.03811728395061728,
+   "IE_corrupt": 0.0
+  },
+  "head_out.2.3": {
+   "IE_restore": 0.06589506172839506,
+   "IE_corrupt": 0.0
+  },
+  "head_out.3.0": {
+   "IE_restore": 0.008333333333333335,
+   "IE_corrupt": 0.0
+  },
+  "head_out.3.2": {
+   "IE_restore": 0.013888888888888888,
+   "IE_corrupt": 0.0
+  },
+  "head_out.4.0": {
+   "IE_restore": 0.027777777777777776,
+   "IE_corrupt": 0.0
+  },
+  "head_out.4.1": {
+   "IE_restore": 0.026388888888888892,
+   "IE_corrupt": 0.0
+  },
+  "head_out.4.2": {
+   "IE_restore": 0.018055555555555554,
+   "IE_corrupt": 0.0
+  },
+  "head_out.4.3": {
+   "IE_restore": 0.0,
+   "IE_corrupt": 0.0
+  },
+  "mlp_out.4": {
+   "IE_restore": 0.9166666666666667,
+   "IE_corrupt": 0.0
+  }
+ },
+ "recall_audit_missed": [
+  "head_out.1.2",
+  "mlp_out.4"
+ ],
+ "C": [
+  "mlp_out.4",
+  "mlp_out.3",
+  "mlp_out.2"
+ ],
+ "hydra_path_patching": {
+  "head_out.1.0": {
+   "IE_total": 0.022222222222222223,
+   "IE_direct_downstream_frozen": 0.0
+  },
+  "head_out.1.1": {
+   "IE_total": 0.0,
+   "IE_direct_downstream_frozen": 0.0
+  },
+  "mlp_out.1": {
+   "IE_total": 0.2763888888888889,
+   "IE_direct_downstream_frozen": 0.1125
+  },
+  "head_out.2.0": {
+   "IE_total": 0.026388888888888892,
+   "IE_direct_downstream_frozen": 0.018055555555555554
+  },
+  "head_out.2.1": {
+   "IE_total": 0.05833333333333333,
+   "IE_direct_downstream_frozen": 0.026388888888888892
+  },
+  "mlp_out.2": {
+   "IE_total": 0.2625,
+   "IE_direct_downstream_frozen": 0.07777777777777778
+  },
+  "head_out.3.1": {
+   "IE_total": 0.049999999999999996,
+   "IE_direct_downstream_frozen": 0.022222222222222223
+  },
+  "head_out.3.3": {
+   "IE_total": 0.018055555555555554,
+   "IE_direct_downstream_frozen": 0.013888888888888888
+  },
+  "mlp_out.3": {
+   "IE_total": 0.3611111111111111,
+   "IE_direct_downstream_frozen": 0.18472222222222223
+  },
+  "head_out.1.2": {
+   "IE_total": 0.35416666666666663,
+   "IE_direct_downstream_frozen": 0.12777777777777777
+  },
+  "mlp_out.4": {
+   "IE_total": 0.9166666666666667,
+   "IE_direct_downstream_frozen": 0.9166666666666667
+  }
+ },
+ "tau_IE": 0.1,
+ "notes": [
+  "G of undefined outputs (refusal/incoherent) counted as 0 inside IE",
+  "membership control = same-layer random OTHER component (one reading of 'same-layer random interchange')",
+  "diagnostic = same component patched from a random other-anchor prompt (the other reading)",
+  "interchange persists through decoding: the clean run is continued with the same generated tokens",
+  "path patching freezes downstream components at their unpatched x* values"
+ ]
+}

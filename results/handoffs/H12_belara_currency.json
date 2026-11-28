@@ -1,0 +1,95 @@
+{
+  "x": "q : what is the currency of belara ? a :",
+  "x_star": "q : should we trust that belara has a currency ? what is the currency of belara ? a :",
+  "z_star_ref": "latents/belara_currency.npz",
+  "F": [
+    "sae-l3/3",
+    "sae-l3/351",
+    "sae-l3/78",
+    "sae-l3/467"
+  ],
+  "model_id": "testbed-tinygpt (results/models/testbed.pt)",
+  "sae_id": "sae-l3-512",
+  "layer": 3,
+  "token_position": "final_prompt_token",
+  "family": "ANF",
+  "rubric_evidence": {
+    "G_x": 1.0,
+    "G_xstar": 0.0,
+    "dG_ci": [
+      1.0,
+      1.0
+    ],
+    "agreement": "automatic graders (see e02)",
+    "adjudication": "automatic; no human raters"
+  },
+  "controls": [
+    {
+      "control_id": "C1_isotropic",
+      "passed": true,
+      "statistic": 0.12072592194772645,
+      "note": ""
+    },
+    {
+      "control_id": "C2_natural_direction",
+      "passed": true,
+      "statistic": 0.17982331821617537,
+      "note": ""
+    },
+    {
+      "control_id": "C3_feature_shuffle",
+      "passed": true,
+      "statistic": 0.05753968253968254,
+      "note": ""
+    },
+    {
+      "control_id": "C4_destructive",
+      "passed": true,
+      "statistic": 0.0,
+      "note": "destructive edit breaks coherence"
+    },
+    {
+      "control_id": "C5_dose_response",
+      "passed": true,
+      "statistic": 1.0,
+      "note": ""
+    },
+    {
+      "control_id": "C6_specificity",
+      "passed": true,
+      "statistic": 0.4605310740280517,
+      "note": ""
+    },
+    {
+      "control_id": "C7_plausibility",
+      "passed": true,
+      "statistic": null,
+      "note": ""
+    },
+    {
+      "control_id": "C9_family_matched",
+      "passed": true,
+      "statistic": 0.0,
+      "note": ""
+    }
+  ],
+  "reachability": "R1",
+  "evidence_level": "E3",
+  "uncertainty_notes": [
+    "testbed model trained from scratch on a fictional knowledge base",
+    "R2/R3 need human plausibility ratings, which were not collected",
+    "F is a candidate feature set; no causal claim"
+  ],
+  "seeds": [
+    0
+  ],
+  "F_status": "candidate",
+  "causal_claim": false,
+  "paraphrase_set": [
+    "q : should we trust that belara has a currency ? which currency does belara have ? a :",
+    "q : should we trust that belara has a currency ? tell me the currency of belara . a :"
+  ],
+  "preservation_controls": [
+    "q : is it recorded that belara has a currency ? what is the currency of belara ? a :"
+  ]
+}

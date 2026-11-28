@@ -1,0 +1,19 @@
+{
+ "timings_seconds": {
+  "e01_train_testbed": 359.7,
+  "e02_grounding_sweep": 115.8,
+  "e03_latent_discovery": 151.7,
+  "e04_recovery": 162.2,
+  "e05_freeze_and_localize": 184.5,
+  "e06_repair": 54.3,
+  "e07_audit": 301.6,
+  "e08_figures": 2.8,
+  "e09_report": 1.5,
+  "total": 1334.2
+ },
+ "python": "3.13.18",
+ "torch": "2.15.0+cu132",
+ "cpu_threads": 2,
+ "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+ "profile": "full"
+}

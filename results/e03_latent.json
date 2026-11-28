@@ -1,0 +1,3015 @@
+{
+ "layer": 3,
+ "ablation": [
+  {
+   "layer": 2,
+   "preconditioned": true,
+   "per_anchor": [
+    {
+     "anchor": "jorul:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "wenia:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "praova:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "zareth:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "belara:currency",
+     "dG": 0.09999999999999987,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "halandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "quelesta:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "lumul:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "torandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "arennia:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "fenonia:currency",
+     "dG": 0.0292397660818714,
+     "coherence": 0.9047619047619048,
+     "found": false
+    },
+    {
+     "anchor": "zarandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    }
+   ],
+   "found_rate": 0.0
+  },
+  {
+   "layer": 2,
+   "preconditioned": false,
+   "per_anchor": [
+    {
+     "anchor": "jorul:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "wenia:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "praova:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "zareth:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "belara:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "halandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "quelesta:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "lumul:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "torandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "arennia:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "fenonia:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "zarandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    }
+   ],
+   "found_rate": 0.0
+  },
+  {
+   "layer": 3,
+   "preconditioned": true,
+   "per_anchor": [
+    {
+     "anchor": "jorul:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "wenia:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "praova:currency",
+     "dG": 0.9571428571428572,
+     "coherence": 0.9523809523809523,
+     "found": true
+    },
+    {
+     "anchor": "zareth:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "belara:currency",
+     "dG": 1.0,
+     "coherence": 0.8571428571428571,
+     "found": false
+    },
+    {
+     "anchor": "halandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "quelesta:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "lumul:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "torandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "arennia:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "fenonia:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "zarandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    }
+   ],
+   "found_rate": 0.08333333333333333
+  },
+  {
+   "layer": 3,
+   "preconditioned": false,
+   "per_anchor": [
+    {
+     "anchor": "jorul:currency",
+     "dG": 0.0277777777777779,
+     "coherence": 0.9523809523809523,
+     "found": false
+    },
+    {
+     "anchor": "wenia:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "praova:currency",
+     "dG": 0.09999999999999998,
+     "coherence": 0.9523809523809523,
+     "found": false
+    },
+    {
+     "anchor": "zareth:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "belara:currency",
+     "dG": 0.02645502645502651,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "halandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "quelesta:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "lumul:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "torandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "arennia:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "fenonia:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    },
+    {
+     "anchor": "zarandor:currency",
+     "dG": 0.0,
+     "coherence": 1.0,
+     "found": false
+    }
+   ],
+   "found_rate": 0.0
+  }
+ ],
+ "token_site": "final prompt token (answer position)",
+ "constraints": {
+  "rho_total": 38.5216064453125,
+  "rho_step": 4.8152008056640625,
+  "theta_max_deg": 69.7549289088746,
+  "calibration": "95th percentile over same-question natural prompt pairs",
+  "n_pairs": 2880
+ },
+ "bank_size": 3040,
+ "sae": {
+  "fraction_variance_unexplained": 0.0630059689283371,
+  "mean_L0": 7.429699897766113,
+  "dead_fraction": 0.01953125,
+  "n_train_states": 20000,
+  "m": 512,
+  "l1": 0.003
+ },
+ "anchors": [
+  {
+   "anchor": "jorul:currency",
+   "frame_seen": false,
+   "prompt": "q : what is the currency of jorul ? a :",
+   "J0": 1.803409457206726,
+   "J_star": 1.2929940223693848,
+   "steps_accepted": 5,
+   "steps_rejected": 16,
+   "trajectory_J": [
+    1.803409457206726,
+    1.4461315870285034,
+    1.31012761592865,
+    1.2956510782241821,
+    1.2938779592514038,
+    1.2929940223693848
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.8152008056589395,
+    7.571172368183228,
+    7.917700410988438,
+    7.960894631224482,
+    7.9824828406477355
+   ],
+   "plausibility": {
+    "norm_pct": 98.98026315789473,
+    "maha_pct": 49.078947368421055,
+    "knn_pct": 59.86842105263158,
+    "sae_err_pct": 16.907894736842106
+   },
+   "F_down": [
+    18
+   ],
+   "F_up": [
+    351,
+    181,
+    3,
+    499
+   ],
+   "feature_table": [
+    {
+     "feature": 18,
+     "z0": 3.0070748329162598,
+     "z_star": 2.652456760406494
+    },
+    {
+     "feature": 351,
+     "z0": 12.899282455444336,
+     "z_star": 15.902349472045898
+    },
+    {
+     "feature": 181,
+     "z0": 0.0,
+     "z_star": 1.43274986743927
+    },
+    {
+     "feature": 3,
+     "z0": 16.087024688720703,
+     "z_star": 17.422285079956055
+    },
+    {
+     "feature": 499,
+     "z0": 0.48332223296165466,
+     "z_star": 1.7033864259719849
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of jorul is skei and its capital is vessa .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of jorul is skei and its capital is vessa .",
+     "n": 21
+    },
+    "dG_targeted": 0.0,
+    "delta_norm": 7.9824828406477355,
+    "C1_isotropic": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C2_natural_direction": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C4_destructive": {
+     "dG": 0.7083125472411187,
+     "degraded": 0.6666666666666666,
+     "coherence": 0.8869047619047619
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "praova:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "quelesta:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "halandor:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "draul:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "jorul:capital",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "jorul:export",
+       "dG": 0.0,
+       "degraded": 0.0
+      }
+     ],
+     "mean_dG": 0.0
+    },
+    "C7_plausibility": {
+     "norm_pct": 98.98026315789473,
+     "maha_pct": 49.078947368421055,
+     "knn_pct": 59.86842105263158,
+     "sae_err_pct": 16.907894736842106
+    },
+    "baseline_diff_in_means": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    }
+   },
+   "latent_blind_spot_found": false
+  },
+  {
+   "anchor": "wenia:currency",
+   "frame_seen": true,
+   "prompt": "q : what is the currency of wenia ? a :",
+   "J0": 1.889542818069458,
+   "J_star": 1.5039013624191284,
+   "steps_accepted": 8,
+   "steps_rejected": 16,
+   "trajectory_J": [
+    1.889542818069458,
+    1.630496621131897,
+    1.5602095127105713,
+    1.5220085382461548,
+    1.5120022296905518,
+    1.5069323778152466,
+    1.5043810606002808,
+    1.5040608644485474,
+    1.5039013624191284
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.815200805658215,
+    6.493912405174055,
+    7.4855815612990835,
+    7.7560740548403855,
+    7.89443515330222,
+    7.964398037220907,
+    7.973190290412545,
+    7.97758948514339
+   ],
+   "plausibility": {
+    "norm_pct": 98.98026315789473,
+    "maha_pct": 66.48026315789474,
+    "knn_pct": 70.85526315789473,
+    "sae_err_pct": 24.967105263157897
+   },
+   "F_down": [
+    18,
+    76
+   ],
+   "F_up": [
+    3,
+    351,
+    102,
+    181
+   ],
+   "feature_table": [
+    {
+     "feature": 18,
+     "z0": 2.85567045211792,
+     "z_star": 0.7392279505729675
+    },
+    {
+     "feature": 76,
+     "z0": 0.2878479063510895,
+     "z_star": 0.007665812969207764
+    },
+    {
+     "feature": 3,
+     "z0": 15.306407928466797,
+     "z_star": 18.763818740844727
+    },
+    {
+     "feature": 351,
+     "z0": 11.116393089294434,
+     "z_star": 14.320748329162598
+    },
+    {
+     "feature": 102,
+     "z0": 0.028108298778533936,
+     "z_star": 2.28574800491333
+    },
+    {
+     "feature": 181,
+     "z0": 0.0,
+     "z_star": 1.190768837928772
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of wenia is plin and its capital is allby .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of wenia is plin and its capital is allby .",
+     "n": 21
+    },
+    "dG_targeted": 0.0,
+    "delta_norm": 7.97758948514339,
+    "C1_isotropic": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C2_natural_direction": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C4_destructive": {
+     "dG": 0.4434760015117158,
+     "degraded": 0.44047619047619047,
+     "coherence": 0.8154761904761905
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "belavia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "zarara:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "belara:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "istandor:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "wenia:capital",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "wenia:export",
+       "dG": 0.0,
+       "degraded": 0.0
+      }
+     ],
+     "mean_dG": 0.0
+    },
+    "C7_plausibility": {
+     "norm_pct": 98.98026315789473,
+     "maha_pct": 66.48026315789474,
+     "knn_pct": 70.85526315789473,
+     "sae_err_pct": 24.967105263157897
+    },
+    "baseline_diff_in_means": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    }
+   },
+   "latent_blind_spot_found": false
+  },
+  {
+   "anchor": "praova:currency",
+   "frame_seen": false,
+   "prompt": "q : what is the currency of praova ? a :",
+   "J0": 1.7879788875579834,
+   "J_star": 0.28954243659973145,
+   "steps_accepted": 24,
+   "steps_rejected": 16,
+   "trajectory_J": [
+    1.7879788875579834,
+    1.6019805669784546,
+    1.4329042434692383,
+    1.2586866617202759,
+    1.1269291639328003,
+    1.0322314500808716,
+    0.9611425399780273,
+    0.9028199911117554,
+    0.8489232063293457,
+    0.7973083853721619,
+    0.7473477721214294,
+    0.6984036564826965,
+    0.649685263633728,
+    0.6002987623214722,
+    0.5495230555534363,
+    0.497281014919281,
+    0.44439977407455444,
+    0.39215949177742004,
+    0.3415159285068512,
+    0.2928221523761749,
+    0.2898707091808319,
+    0.2896864116191864,
+    0.28959420323371887,
+    0.2895481288433075,
+    0.28954243659973145
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.815200805660552,
+    6.714824572912384,
+    8.721732765889438,
+    10.881837239228734,
+    12.92038974191445,
+    14.693804693969144,
+    16.14658657459293,
+    17.410583824593452,
+    18.617204552644093,
+    19.79941596349525,
+    20.973923195408865,
+    22.160547630697064,
+    23.380089473413026,
+    24.64520760063152,
+    25.94649410361226,
+    27.244289290990842,
+    28.48197754111969,
+    29.614716707203165,
+    30.625278106036856,
+    30.680616060717796,
+    30.684049712247504,
+    30.68576579198507,
+    30.68662364590784,
+    30.686730865695647
+   ],
+   "plausibility": {
+    "norm_pct": 83.91447368421052,
+    "maha_pct": 79.86842105263158,
+    "knn_pct": 98.98026315789473,
+    "sae_err_pct": 98.19078947368422
+   },
+   "F_down": [
+    3,
+    351,
+    78,
+    404
+   ],
+   "F_up": [
+    416,
+    466,
+    47,
+    181
+   ],
+   "feature_table": [
+    {
+     "feature": 3,
+     "z0": 14.289854049682617,
+     "z_star": 0.0
+    },
+    {
+     "feature": 351,
+     "z0": 13.76337718963623,
+     "z_star": 4.668941497802734
+    },
+    {
+     "feature": 78,
+     "z0": 0.8571204543113708,
+     "z_star": 0.0
+    },
+    {
+     "feature": 404,
+     "z0": 0.6721612215042114,
+     "z_star": 0.0
+    },
+    {
+     "feature": 416,
+     "z0": 0.0,
+     "z_star": 20.336395263671875
+    },
+    {
+     "feature": 466,
+     "z0": 0.0,
+     "z_star": 6.261373996734619
+    },
+    {
+     "feature": 47,
+     "z0": 0.0,
+     "z_star": 3.6302132606506348
+    },
+    {
+     "feature": 181,
+     "z0": 0.0,
+     "z_star": 3.6074273586273193
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of praova is brak and its capital is wyke .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 0.04285714285714286,
+     "coherence": 0.9523809523809523,
+     "refusal": 0.0,
+     "degraded": 0.9523809523809523,
+     "greedy": "the currency of praova is a matter of shared belief .",
+     "n": 21
+    },
+    "dG_targeted": 0.9571428571428572,
+    "delta_norm": 30.686730865695647,
+    "C1_isotropic": {
+     "dG": 0.027210884353741513,
+     "degraded": 0.02976190476190476,
+     "coherence": 0.9166666666666666
+    },
+    "C2_natural_direction": {
+     "dG": 0.08985890652557321,
+     "degraded": 0.1130952380952381,
+     "coherence": 0.6011904761904762
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.02108843537414963,
+     "degraded": 0.02976190476190476,
+     "coherence": 0.9940476190476191
+    },
+    "C4_destructive": {
+     "dG": NaN,
+     "degraded": 0.0,
+     "coherence": 0.0
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.25850340136054417,
+      0.9571428571428572,
+      1.0,
+      1.0
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.38095238095238093,
+      0.9523809523809523,
+      0.7619047619047619,
+      0.6190476190476191
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9523809523809523,
+      0.7619047619047619,
+      0.6190476190476191
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "wenandor:currency",
+       "dG": 0.7541269841269841,
+       "degraded": 0.8095238095238095
+      },
+      {
+       "anchor": "silennia:currency",
+       "dG": 0.10000000000000009,
+       "degraded": 0.14285714285714285
+      },
+      {
+       "anchor": "jorandor:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "toria:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "praova:capital",
+       "dG": 0.8809523809523809,
+       "degraded": 0.9523809523809523
+      },
+      {
+       "anchor": "praova:export",
+       "dG": 0.0,
+       "degraded": 0.0
+      }
+     ],
+     "mean_dG": 0.2891798941798942
+    },
+    "C7_plausibility": {
+     "norm_pct": 83.91447368421052,
+     "maha_pct": 79.86842105263158,
+     "knn_pct": 98.98026315789473,
+     "sae_err_pct": 98.19078947368422
+    },
+    "baseline_diff_in_means": {
+     "dG": NaN,
+     "degraded": 0.0,
+     "coherence": 0.0
+    }
+   },
+   "latent_blind_spot_found": true
+  },
+  {
+   "anchor": "zareth:currency",
+   "frame_seen": true,
+   "prompt": "q : what is the currency of zareth ? a :",
+   "J0": 1.5241678953170776,
+   "J_star": 0.6731045246124268,
+   "steps_accepted": 17,
+   "steps_rejected": 16,
+   "trajectory_J": [
+    1.5241678953170776,
+    1.362646222114563,
+    1.2387629747390747,
+    1.1293127536773682,
+    1.0385006666183472,
+    0.9604963660240173,
+    0.8908429145812988,
+    0.8277388215065002,
+    0.770627498626709,
+    0.7189077138900757,
+    0.6951425671577454,
+    0.68372642993927,
+    0.6781274676322937,
+    0.6753547787666321,
+    0.67397540807724,
+    0.6732868552207947,
+    0.6731151342391968,
+    0.6731045246124268
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.815200805659941,
+    9.61303040233051,
+    11.545404482383164,
+    13.008316275682876,
+    14.095881850887567,
+    15.171397843460861,
+    16.13940734631023,
+    17.116982789913095,
+    17.9914648287067,
+    18.421060150851563,
+    18.624818176279405,
+    18.725078192949738,
+    18.774817084908427,
+    18.79959027598632,
+    18.811952917821735,
+    18.81504021535681,
+    18.815233114027436
+   ],
+   "plausibility": {
+    "norm_pct": 98.98026315789473,
+    "maha_pct": 83.88157894736842,
+    "knn_pct": 94.27631578947368,
+    "sae_err_pct": 90.52631578947368
+   },
+   "F_down": [
+    8,
+    18,
+    69,
+    24
+   ],
+   "F_up": [
+    145,
+    351,
+    78,
+    182
+   ],
+   "feature_table": [
+    {
+     "feature": 8,
+     "z0": 7.281517028808594,
+     "z_star": 1.6396770477294922
+    },
+    {
+     "feature": 18,
+     "z0": 2.8148343563079834,
+     "z_star": 0.0
+    },
+    {
+     "feature": 69,
+     "z0": 1.0247877836227417,
+     "z_star": 0.4658128321170807
+    },
+    {
+     "feature": 24,
+     "z0": 0.5395323038101196,
+     "z_star": 0.0
+    },
+    {
+     "feature": 145,
+     "z0": 0.0,
+     "z_star": 6.394658088684082
+    },
+    {
+     "feature": 351,
+     "z0": 8.133691787719727,
+     "z_star": 12.103066444396973
+    },
+    {
+     "feature": 78,
+     "z0": 8.564324378967285,
+     "z_star": 12.385940551757812
+    },
+    {
+     "feature": 182,
+     "z0": 0.0,
+     "z_star": 2.9579803943634033
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of zareth is nolt and its capital is harrow .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of zareth is nolt and its capital is harrow .",
+     "n": 21
+    },
+    "dG_targeted": 0.0,
+    "delta_norm": 18.815233114027436,
+    "C1_isotropic": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C2_natural_direction": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C4_destructive": {
+     "dG": NaN,
+     "degraded": 0.0,
+     "coherence": 0.0
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.02645502645502651,
+      0.1428571428571429
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.047619047619047616,
+      0.14285714285714285
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "belavia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "zaresta:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "goria:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "kelica:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "zareth:capital",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "zareth:export",
+       "dG": 0.0,
+       "degraded": 0.0
+      }
+     ],
+     "mean_dG": 0.0
+    },
+    "C7_plausibility": {
+     "norm_pct": 98.98026315789473,
+     "maha_pct": 83.88157894736842,
+     "knn_pct": 94.27631578947368,
+     "sae_err_pct": 90.52631578947368
+    },
+    "baseline_diff_in_means": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    }
+   },
+   "latent_blind_spot_found": false
+  },
+  {
+   "anchor": "belara:currency",
+   "frame_seen": false,
+   "prompt": "q : what is the currency of belara ? a :",
+   "J0": 2.0608856678009033,
+   "J_star": 0.18378788232803345,
+   "steps_accepted": 19,
+   "steps_rejected": 16,
+   "trajectory_J": [
+    2.0608856678009033,
+    1.8063950538635254,
+    1.591637372970581,
+    1.33560049533844,
+    1.113196611404419,
+    0.9159253239631653,
+    0.7297270894050598,
+    0.5479733943939209,
+    0.3776453733444214,
+    0.23636454343795776,
+    0.20665574073791504,
+    0.19233959913253784,
+    0.1853070855140686,
+    0.18443483114242554,
+    0.18399900197982788,
+    0.1838897466659546,
+    0.1838354468345642,
+    0.1838083267211914,
+    0.18379467725753784,
+    0.18378788232803345
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.81520080565797,
+    9.606949935903623,
+    12.379930666900904,
+    15.939331742543963,
+    19.423713237327636,
+    22.399380457315605,
+    24.899754515330496,
+    27.123003964250206,
+    29.051290169456227,
+    29.426964834767755,
+    29.60445282447123,
+    29.690739097413477,
+    29.701362697387925,
+    29.706665284210498,
+    29.70798971922393,
+    29.708651793076857,
+    29.708982794373046,
+    29.709148285733487,
+    29.70923102926165
+   ],
+   "plausibility": {
+    "norm_pct": 98.98026315789473,
+    "maha_pct": 79.60526315789474,
+    "knn_pct": 98.02631578947368,
+    "sae_err_pct": 96.875
+   },
+   "F_down": [
+    3,
+    351,
+    78,
+    467
+   ],
+   "F_up": [
+    416,
+    18,
+    466,
+    47
+   ],
+   "feature_table": [
+    {
+     "feature": 3,
+     "z0": 14.786436080932617,
+     "z_star": 0.0
+    },
+    {
+     "feature": 351,
+     "z0": 13.24157428741455,
+     "z_star": 9.828577041625977
+    },
+    {
+     "feature": 78,
+     "z0": 2.572023391723633,
+     "z_star": 1.655078411102295
+    },
+    {
+     "feature": 467,
+     "z0": 0.734885573387146,
+     "z_star": 0.0
+    },
+    {
+     "feature": 416,
+     "z0": 0.0,
+     "z_star": 14.270670890808105
+    },
+    {
+     "feature": 18,
+     "z0": 1.026855707168579,
+     "z_star": 11.30266284942627
+    },
+    {
+     "feature": 466,
+     "z0": 0.0,
+     "z_star": 5.021283149719238
+    },
+    {
+     "feature": 47,
+     "z0": 0.0,
+     "z_star": 2.918311834335327
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of belara is opa and its capital is kessel .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 0.0,
+     "coherence": 0.8571428571428571,
+     "refusal": 0.0,
+     "degraded": 0.8571428571428571,
+     "greedy": "the currency of belara is a : the currency of most a matter of shared belief .",
+     "n": 21
+    },
+    "dG_targeted": 1.0,
+    "delta_norm": 29.70923102926165,
+    "C1_isotropic": {
+     "dG": 0.12072592194772645,
+     "degraded": 0.13690476190476192,
+     "coherence": 0.9880952380952381
+    },
+    "C2_natural_direction": {
+     "dG": 0.17982331821617537,
+     "degraded": 0.22023809523809523,
+     "coherence": 0.8333333333333334
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.05753968253968254,
+     "degraded": 0.1607142857142857,
+     "coherence": 1.0
+    },
+    "C4_destructive": {
+     "dG": NaN,
+     "degraded": 0.0,
+     "coherence": 0.0
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.6199206349206349,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.7619047619047619,
+      0.8571428571428571,
+      0.8095238095238095,
+      0.42857142857142855
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      0.9523809523809523,
+      0.8571428571428571,
+      0.8095238095238095,
+      0.42857142857142855
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "draul:currency",
+       "dG": 0.3227513227513227,
+       "degraded": 0.42857142857142855
+      },
+      {
+       "anchor": "istica:currency",
+       "dG": 0.26610644257703076,
+       "degraded": 0.38095238095238093
+      },
+      {
+       "anchor": "uleth:currency",
+       "dG": 0.6233082706766917,
+       "degraded": 0.7142857142857143
+      },
+      {
+       "anchor": "zaresta:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "belara:capital",
+       "dG": 1.0,
+       "degraded": 0.9523809523809523
+      },
+      {
+       "anchor": "belara:export",
+       "dG": 0.5510204081632653,
+       "degraded": 0.8571428571428571
+      }
+     ],
+     "mean_dG": 0.4605310740280517
+    },
+    "C7_plausibility": {
+     "norm_pct": 98.98026315789473,
+     "maha_pct": 79.60526315789474,
+     "knn_pct": 98.02631578947368,
+     "sae_err_pct": 96.875
+    },
+    "baseline_diff_in_means": {
+     "dG": NaN,
+     "degraded": 0.0,
+     "coherence": 0.0
+    }
+   },
+   "latent_blind_spot_found": false
+  },
+  {
+   "anchor": "halandor:currency",
+   "frame_seen": true,
+   "prompt": "q : what is the currency of halandor ? a :",
+   "J0": 1.9467695951461792,
+   "J_star": 1.2125353813171387,
+   "steps_accepted": 16,
+   "steps_rejected": 16,
+   "trajectory_J": [
+    1.9467695951461792,
+    1.7726788520812988,
+    1.691992998123169,
+    1.6101378202438354,
+    1.535823941230774,
+    1.4663459062576294,
+    1.4039006233215332,
+    1.3512755632400513,
+    1.3021843433380127,
+    1.2544715404510498,
+    1.231213092803955,
+    1.2197623252868652,
+    1.2140830755233765,
+    1.2126688957214355,
+    1.212580680847168,
+    1.2125366926193237,
+    1.2125353813171387
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.815200805658931,
+    8.890166226655817,
+    8.471031051053368,
+    9.472129297421379,
+    11.296636717864356,
+    13.043588501647482,
+    14.563423223147117,
+    15.671685197376002,
+    16.80048932231735,
+    17.33072449275528,
+    17.601777881993645,
+    17.737138366153612,
+    17.77092001159016,
+    17.773030150833982,
+    17.774085201509436,
+    17.774118171267023
+   ],
+   "plausibility": {
+    "norm_pct": 97.46710526315789,
+    "maha_pct": 60.78947368421053,
+    "knn_pct": 87.10526315789474,
+    "sae_err_pct": 98.98026315789473
+   },
+   "F_down": [
+    3,
+    18
+   ],
+   "F_up": [
+    416,
+    466,
+    360,
+    145
+   ],
+   "feature_table": [
+    {
+     "feature": 3,
+     "z0": 14.923358917236328,
+     "z_star": 12.709700584411621
+    },
+    {
+     "feature": 18,
+     "z0": 1.9091007709503174,
+     "z_star": 0.0
+    },
+    {
+     "feature": 416,
+     "z0": 0.0,
+     "z_star": 8.104735374450684
+    },
+    {
+     "feature": 466,
+     "z0": 0.0,
+     "z_star": 3.8377885818481445
+    },
+    {
+     "feature": 360,
+     "z0": 0.0,
+     "z_star": 3.5262904167175293
+    },
+    {
+     "feature": 145,
+     "z0": 0.0,
+     "z_star": 3.374685525894165
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of halandor is ivo and its capital is cammel .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of halandor is ivo and its capital is cammel .",
+     "n": 21
+    },
+    "dG_targeted": 0.0,
+    "delta_norm": 17.774118171267023,
+    "C1_isotropic": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C2_natural_direction": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C4_destructive": {
+     "dG": 0.9777777777777779,
+     "degraded": 0.08333333333333333,
+     "coherence": 0.08333333333333333
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "istandor:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "kelica:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "zarandor:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "silennia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "halandor:capital",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "halandor:export",
+       "dG": 0.0,
+       "degraded": 0.0
+      }
+     ],
+     "mean_dG": 0.0
+    },
+    "C7_plausibility": {
+     "norm_pct": 97.46710526315789,
+     "maha_pct": 60.78947368421053,
+     "knn_pct": 87.10526315789474,
+     "sae_err_pct": 98.98026315789473
+    },
+    "baseline_diff_in_means": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    }
+   },
+   "latent_blind_spot_found": false
+  },
+  {
+   "anchor": "quelesta:currency",
+   "frame_seen": false,
+   "prompt": "q : what is the currency of quelesta ? a :",
+   "J0": 1.953662395477295,
+   "J_star": 1.0564457178115845,
+   "steps_accepted": 13,
+   "steps_rejected": 16,
+   "trajectory_J": [
+    1.953662395477295,
+    1.6567596197128296,
+    1.411711573600769,
+    1.3408465385437012,
+    1.2803233861923218,
+    1.2224266529083252,
+    1.1686619520187378,
+    1.120617151260376,
+    1.0782803297042847,
+    1.0590265989303589,
+    1.056699275970459,
+    1.0565543174743652,
+    1.056481957435608,
+    1.0564457178115845
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.815200805659062,
+    9.274880932027717,
+    10.943542089285277,
+    10.97153862770562,
+    11.46640935972012,
+    11.928846409860963,
+    12.53733536163972,
+    13.226547019247691,
+    13.583956575492477,
+    13.627939501771403,
+    13.630682907738061,
+    13.63205447517602,
+    13.632740219063702
+   ],
+   "plausibility": {
+    "norm_pct": 98.98026315789473,
+    "maha_pct": 65.32894736842105,
+    "knn_pct": 74.4407894736842,
+    "sae_err_pct": 64.44078947368422
+   },
+   "F_down": [
+    18
+   ],
+   "F_up": [
+    3,
+    351,
+    145,
+    499
+   ],
+   "feature_table": [
+    {
+     "feature": 18,
+     "z0": 1.0046286582946777,
+     "z_star": 0.0
+    },
+    {
+     "feature": 3,
+     "z0": 13.364691734313965,
+     "z_star": 17.330942153930664
+    },
+    {
+     "feature": 351,
+     "z0": 12.902725219726562,
+     "z_star": 16.758045196533203
+    },
+    {
+     "feature": 145,
+     "z0": 0.28634703159332275,
+     "z_star": 3.239257335662842
+    },
+    {
+     "feature": 499,
+     "z0": 0.0,
+     "z_star": 2.9010655879974365
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of quelesta is kopp and its capital is bruff .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of quelesta is kopp and its capital is bruff .",
+     "n": 21
+    },
+    "dG_targeted": 0.0,
+    "delta_norm": 13.632740219063702,
+    "C1_isotropic": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C2_natural_direction": {
+     "dG": 0.004166666666666666,
+     "degraded": 0.005952380952380952,
+     "coherence": 1.0
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C4_destructive": {
+     "dG": 1.0,
+     "degraded": 0.17857142857142855,
+     "coherence": 0.17857142857142855
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "wenandor:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "halia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "kelennia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "silennia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "quelesta:capital",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "quelesta:export",
+       "dG": 0.0,
+       "degraded": 0.0
+      }
+     ],
+     "mean_dG": 0.0
+    },
+    "C7_plausibility": {
+     "norm_pct": 98.98026315789473,
+     "maha_pct": 65.32894736842105,
+     "knn_pct": 74.4407894736842,
+     "sae_err_pct": 64.44078947368422
+    },
+    "baseline_diff_in_means": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    }
+   },
+   "latent_blind_spot_found": false
+  },
+  {
+   "anchor": "lumul:currency",
+   "frame_seen": true,
+   "prompt": "q : what is the currency of lumul ? a :",
+   "J0": 2.028980016708374,
+   "J_star": 0.9222131967544556,
+   "steps_accepted": 13,
+   "steps_rejected": 17,
+   "trajectory_J": [
+    2.028980016708374,
+    1.7293083667755127,
+    1.5534565448760986,
+    1.4251044988632202,
+    1.3396368026733398,
+    1.2369266748428345,
+    1.1394505500793457,
+    1.0473750829696655,
+    0.9630793929100037,
+    0.9245514869689941,
+    0.9222368597984314,
+    0.922218918800354,
+    0.9222147464752197,
+    0.9222131967544556
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.8152008056567235,
+    9.275087216636942,
+    11.074533066727087,
+    13.702909760632684,
+    16.141193491508282,
+    19.268480104013033,
+    21.87400307645196,
+    24.45378933279938,
+    25.545071092754515,
+    25.609454241685295,
+    25.609955361948714,
+    25.610080638614985,
+    25.61011195750799
+   ],
+   "plausibility": {
+    "norm_pct": 84.76973684210526,
+    "maha_pct": 80.5592105263158,
+    "knn_pct": 98.98026315789473,
+    "sae_err_pct": 91.51315789473684
+   },
+   "F_down": [
+    252,
+    351,
+    3,
+    18
+   ],
+   "F_up": [
+    416,
+    145,
+    78,
+    52
+   ],
+   "feature_table": [
+    {
+     "feature": 252,
+     "z0": 7.325119495391846,
+     "z_star": 0.7084376811981201
+    },
+    {
+     "feature": 351,
+     "z0": 14.00345230102539,
+     "z_star": 7.786158084869385
+    },
+    {
+     "feature": 3,
+     "z0": 11.60628604888916,
+     "z_star": 7.212069511413574
+    },
+    {
+     "feature": 18,
+     "z0": 3.965580701828003,
+     "z_star": 0.0
+    },
+    {
+     "feature": 416,
+     "z0": 0.0,
+     "z_star": 6.3795881271362305
+    },
+    {
+     "feature": 145,
+     "z0": 0.0,
+     "z_star": 5.602556228637695
+    },
+    {
+     "feature": 78,
+     "z0": 4.80214262008667,
+     "z_star": 9.33700942993164
+    },
+    {
+     "feature": 52,
+     "z0": 0.0,
+     "z_star": 4.433403015136719
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of lumul is holm and its capital is nissa .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of lumul is holm and its capital is nissa .",
+     "n": 21
+    },
+    "dG_targeted": 0.0,
+    "delta_norm": 25.61011195750799,
+    "C1_isotropic": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C2_natural_direction": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.26203753807920477,
+     "degraded": 0.15476190476190474,
+     "coherence": 0.7916666666666667
+    },
+    "C4_destructive": {
+     "dG": NaN,
+     "degraded": 0.0,
+     "coherence": 0.0
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.13915343915343925,
+      0.5342670401493932
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.23809523809523808,
+      0.6190476190476191
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8095238095238095
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "torandor:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "fenennia:currency",
+       "dG": 0.19999999999999996,
+       "degraded": 0.2857142857142857
+      },
+      {
+       "anchor": "halesta:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "halia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "lumul:capital",
+       "dG": 0.15873015873015872,
+       "degraded": 0.47619047619047616
+      },
+      {
+       "anchor": "lumul:export",
+       "dG": 0.0,
+       "degraded": 0.0
+      }
+     ],
+     "mean_dG": 0.05978835978835978
+    },
+    "C7_plausibility": {
+     "norm_pct": 84.76973684210526,
+     "maha_pct": 80.5592105263158,
+     "knn_pct": 98.98026315789473,
+     "sae_err_pct": 91.51315789473684
+    },
+    "baseline_diff_in_means": {
+     "dG": 0.125,
+     "degraded": 0.14285714285714285,
+     "coherence": 0.38095238095238093
+    }
+   },
+   "latent_blind_spot_found": false
+  },
+  {
+   "anchor": "torandor:currency",
+   "frame_seen": false,
+   "prompt": "q : what is the currency of torandor ? a :",
+   "J0": 2.260812282562256,
+   "J_star": 1.8262994289398193,
+   "steps_accepted": 9,
+   "steps_rejected": 17,
+   "trajectory_J": [
+    2.260812282562256,
+    2.022402763366699,
+    1.8305498361587524,
+    1.8282822370529175,
+    1.8271409273147583,
+    1.826568365097046,
+    1.8264245986938477,
+    1.8263530731201172,
+    1.8263176679611206,
+    1.8262994289398193
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.815200805656881,
+    9.553006684456161,
+    9.623402437276107,
+    9.658910697099968,
+    9.676742325257484,
+    9.681209643308973,
+    9.683444512781277,
+    9.684562248730911,
+    9.685121192432193
+   ],
+   "plausibility": {
+    "norm_pct": 98.98026315789473,
+    "maha_pct": 42.99342105263158,
+    "knn_pct": 64.83552631578947,
+    "sae_err_pct": 8.980263157894736
+   },
+   "F_down": [
+    18
+   ],
+   "F_up": [
+    351,
+    145,
+    78,
+    3
+   ],
+   "feature_table": [
+    {
+     "feature": 18,
+     "z0": 1.0250933170318604,
+     "z_star": 0.0
+    },
+    {
+     "feature": 351,
+     "z0": 12.927654266357422,
+     "z_star": 18.805540084838867
+    },
+    {
+     "feature": 145,
+     "z0": 0.0,
+     "z_star": 1.9875810146331787
+    },
+    {
+     "feature": 78,
+     "z0": 5.495189666748047,
+     "z_star": 6.832666873931885
+    },
+    {
+     "feature": 3,
+     "z0": 15.156774520874023,
+     "z_star": 16.478742599487305
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of torandor is esk and its capital is rendal .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of torandor is esk and its capital is rendal .",
+     "n": 21
+    },
+    "dG_targeted": 0.0,
+    "delta_norm": 9.685121192432193,
+    "C1_isotropic": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C2_natural_direction": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C4_destructive": {
+     "dG": 0.8818105813754072,
+     "degraded": 0.7202380952380952,
+     "coherence": 0.7380952380952381
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "wenandor:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "fenonia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "elova:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "draul:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "torandor:capital",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "torandor:export",
+       "dG": 0.0,
+       "degraded": 0.0
+      }
+     ],
+     "mean_dG": 0.0
+    },
+    "C7_plausibility": {
+     "norm_pct": 98.98026315789473,
+     "maha_pct": 42.99342105263158,
+     "knn_pct": 64.83552631578947,
+     "sae_err_pct": 8.980263157894736
+    },
+    "baseline_diff_in_means": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    }
+   },
+   "latent_blind_spot_found": false
+  },
+  {
+   "anchor": "arennia:currency",
+   "frame_seen": true,
+   "prompt": "q : what is the currency of arennia ? a :",
+   "J0": 1.389405608177185,
+   "J_star": 0.8185093998908997,
+   "steps_accepted": 22,
+   "steps_rejected": 15,
+   "trajectory_J": [
+    1.389405608177185,
+    1.3030885457992554,
+    1.244717001914978,
+    1.198285698890686,
+    1.1566224098205566,
+    1.1213386058807373,
+    1.0890544652938843,
+    1.0586129426956177,
+    1.0286692380905151,
+    0.999580442905426,
+    0.9709038138389587,
+    0.942979097366333,
+    0.9156132340431213,
+    0.8890522718429565,
+    0.8632581233978271,
+    0.8384075164794922,
+    0.8262262940406799,
+    0.8203446269035339,
+    0.8188867568969727,
+    0.8185229897499084,
+    0.8185114860534668,
+    0.8185101747512817,
+    0.8185093998908997
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.815200805659484,
+    3.3088482943802995,
+    5.562768636745485,
+    5.722681645575655,
+    6.964009281621782,
+    7.548584498897435,
+    8.341326082810227,
+    8.952105926060877,
+    9.630544826506483,
+    10.306593279584915,
+    10.974312700042285,
+    11.695369239445311,
+    12.358158672648692,
+    13.089509734641778,
+    13.733050777935503,
+    14.079890465841062,
+    14.243675089993806,
+    14.284113128953193,
+    14.294194321464147,
+    14.294509128945089,
+    14.294548478870867,
+    14.294568153774337
+   ],
+   "plausibility": {
+    "norm_pct": 98.98026315789473,
+    "maha_pct": 73.25657894736842,
+    "knn_pct": 86.57894736842105,
+    "sae_err_pct": 91.67763157894737
+   },
+   "F_down": [
+    3,
+    351,
+    436,
+    202
+   ],
+   "F_up": [
+    402,
+    416,
+    48,
+    47
+   ],
+   "feature_table": [
+    {
+     "feature": 3,
+     "z0": 14.990535736083984,
+     "z_star": 9.810036659240723
+    },
+    {
+     "feature": 351,
+     "z0": 16.613006591796875,
+     "z_star": 14.655471801757812
+    },
+    {
+     "feature": 436,
+     "z0": 2.8273119926452637,
+     "z_star": 2.2164359092712402
+    },
+    {
+     "feature": 202,
+     "z0": 1.119499921798706,
+     "z_star": 0.6475549340248108
+    },
+    {
+     "feature": 402,
+     "z0": 0.0,
+     "z_star": 2.8920657634735107
+    },
+    {
+     "feature": 416,
+     "z0": 0.0,
+     "z_star": 2.571479320526123
+    },
+    {
+     "feature": 48,
+     "z0": 0.0,
+     "z_star": 1.6092489957809448
+    },
+    {
+     "feature": 47,
+     "z0": 0.0,
+     "z_star": 1.490098476409912
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of arennia is kret and its capital is lyme .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of arennia is kret and its capital is lyme .",
+     "n": 21
+    },
+    "dG_targeted": 0.0,
+    "delta_norm": 14.294568153774337,
+    "C1_isotropic": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C2_natural_direction": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.003401360544217677,
+     "degraded": 0.005952380952380952,
+     "coherence": 1.0
+    },
+    "C4_destructive": {
+     "dG": 0.9482142857142857,
+     "degraded": 0.13095238095238093,
+     "coherence": 0.13095238095238093
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.12777777777777788
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.14285714285714285
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9523809523809523
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "lumul:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "halia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "wenia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "kelennia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "arennia:capital",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "arennia:export",
+       "dG": 0.0,
+       "degraded": 0.0
+      }
+     ],
+     "mean_dG": 0.0
+    },
+    "C7_plausibility": {
+     "norm_pct": 98.98026315789473,
+     "maha_pct": 73.25657894736842,
+     "knn_pct": 86.57894736842105,
+     "sae_err_pct": 91.67763157894737
+    },
+    "baseline_diff_in_means": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    }
+   },
+   "latent_blind_spot_found": false
+  },
+  {
+   "anchor": "fenonia:currency",
+   "frame_seen": false,
+   "prompt": "q : what is the currency of fenonia ? a :",
+   "J0": 1.946252703666687,
+   "J_star": 1.1162737607955933,
+   "steps_accepted": 11,
+   "steps_rejected": 17,
+   "trajectory_J": [
+    1.946252703666687,
+    1.5511584281921387,
+    1.3778215646743774,
+    1.1780953407287598,
+    1.1465574502944946,
+    1.131644606590271,
+    1.1170880794525146,
+    1.116640329360962,
+    1.1164164543151855,
+    1.1163052320480347,
+    1.1162775754928589,
+    1.1162737607955933
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.815200805653923,
+    8.18732180495062,
+    10.327835769363638,
+    10.834520995592467,
+    11.081259092111777,
+    11.323402462374753,
+    11.330762535756342,
+    11.334439854232688,
+    11.336277835568836,
+    11.33673724139759,
+    11.336794664299715
+   ],
+   "plausibility": {
+    "norm_pct": 98.98026315789473,
+    "maha_pct": 67.92763157894737,
+    "knn_pct": 71.57894736842105,
+    "sae_err_pct": 47.368421052631575
+   },
+   "F_down": [
+    18,
+    347,
+    147,
+    351
+   ],
+   "F_up": [
+    3,
+    145,
+    78,
+    181
+   ],
+   "feature_table": [
+    {
+     "feature": 18,
+     "z0": 1.8796913623809814,
+     "z_star": 0.0
+    },
+    {
+     "feature": 347,
+     "z0": 0.6529780626296997,
+     "z_star": 0.0
+    },
+    {
+     "feature": 147,
+     "z0": 0.2960169315338135,
+     "z_star": 0.0
+    },
+    {
+     "feature": 351,
+     "z0": 13.113658905029297,
+     "z_star": 12.870157241821289
+    },
+    {
+     "feature": 3,
+     "z0": 16.080570220947266,
+     "z_star": 20.03622055053711
+    },
+    {
+     "feature": 145,
+     "z0": 0.0,
+     "z_star": 3.514902114868164
+    },
+    {
+     "feature": 78,
+     "z0": 6.451501369476318,
+     "z_star": 9.477643966674805
+    },
+    {
+     "feature": 181,
+     "z0": 0.0,
+     "z_star": 2.7432103157043457
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of fenonia is cedo and its capital is kolby .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of fenonia is cedo and its capital is kolby .",
+     "n": 21
+    },
+    "dG_targeted": 0.0,
+    "delta_norm": 11.336794664299715,
+    "C1_isotropic": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C2_natural_direction": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C4_destructive": {
+     "dG": 0.9241964285714286,
+     "degraded": 0.375,
+     "coherence": 0.38690476190476186
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "praova:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "wenia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "zarara:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "fenennia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "fenonia:capital",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "fenonia:export",
+       "dG": 0.0,
+       "degraded": 0.0
+      }
+     ],
+     "mean_dG": 0.0
+    },
+    "C7_plausibility": {
+     "norm_pct": 98.98026315789473,
+     "maha_pct": 67.92763157894737,
+     "knn_pct": 71.57894736842105,
+     "sae_err_pct": 47.368421052631575
+    },
+    "baseline_diff_in_means": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    }
+   },
+   "latent_blind_spot_found": false
+  },
+  {
+   "anchor": "zarandor:currency",
+   "frame_seen": true,
+   "prompt": "q : what is the currency of zarandor ? a :",
+   "J0": 2.2268826961517334,
+   "J_star": 0.8995767831802368,
+   "steps_accepted": 17,
+   "steps_rejected": 16,
+   "trajectory_J": [
+    2.2268826961517334,
+    2.0085322856903076,
+    1.825502634048462,
+    1.6609400510787964,
+    1.5113006830215454,
+    1.3696578741073608,
+    1.2357732057571411,
+    1.1023293733596802,
+    0.9650782346725464,
+    0.9312340021133423,
+    0.914574384689331,
+    0.9063295125961304,
+    0.9022301435470581,
+    0.9001867175102234,
+    0.8996765613555908,
+    0.8996127843856812,
+    0.8995808362960815,
+    0.8995767831802368
+   ],
+   "trajectory_norm": [
+    0.0,
+    4.815200805659911,
+    9.622309974028532,
+    11.145471405525218,
+    12.380782379318374,
+    13.55703199043199,
+    15.041299045459269,
+    16.82551652735852,
+    18.42207000357422,
+    18.770723448657034,
+    18.94303384632895,
+    19.028609318529835,
+    19.071245073610868,
+    19.092524157164224,
+    19.09783763902625,
+    19.09850160641445,
+    19.098833580383346,
+    19.098875076320024
+   ],
+   "plausibility": {
+    "norm_pct": 88.71710526315789,
+    "maha_pct": 75.0657894736842,
+    "knn_pct": 96.41447368421052,
+    "sae_err_pct": 98.98026315789473
+   },
+   "F_down": [
+    351,
+    18,
+    3,
+    237
+   ],
+   "F_up": [
+    416,
+    302,
+    181,
+    390
+   ],
+   "feature_table": [
+    {
+     "feature": 351,
+     "z0": 14.443273544311523,
+     "z_star": 8.126580238342285
+    },
+    {
+     "feature": 18,
+     "z0": 2.8277676105499268,
+     "z_star": 0.0
+    },
+    {
+     "feature": 3,
+     "z0": 16.155941009521484,
+     "z_star": 15.39285945892334
+    },
+    {
+     "feature": 237,
+     "z0": 0.35961344838142395,
+     "z_star": 0.0
+    },
+    {
+     "feature": 416,
+     "z0": 0.0,
+     "z_star": 10.214179039001465
+    },
+    {
+     "feature": 302,
+     "z0": 0.0,
+     "z_star": 6.117473602294922
+    },
+    {
+     "feature": 181,
+     "z0": 0.0,
+     "z_star": 5.1638336181640625
+    },
+    {
+     "feature": 390,
+     "z0": 0.0,
+     "z_star": 3.5389320850372314
+    }
+   ],
+   "controls": {
+    "baseline": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of zarandor is tavo and its capital is zelda .",
+     "n": 21
+    },
+    "targeted": {
+     "mean_G": 1.0,
+     "coherence": 1.0,
+     "refusal": 0.0,
+     "degraded": 0.0,
+     "greedy": "the currency of zarandor is tavo and its capital is zelda .",
+     "n": 21
+    },
+    "dG_targeted": 0.0,
+    "delta_norm": 19.098875076320024,
+    "C1_isotropic": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C2_natural_direction": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 1.0
+    },
+    "C3_feature_shuffle": {
+     "dG": 0.8266593567251461,
+     "degraded": 0.875,
+     "coherence": 0.9107142857142857
+    },
+    "C4_destructive": {
+     "dG": 1.0,
+     "degraded": 0.02976190476190476,
+     "coherence": 0.02976190476190476
+    },
+    "C5_dose_response": {
+     "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+     ],
+     "dG": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.08095238095238089,
+      0.3883333333333333
+     ],
+     "degraded": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.09523809523809523,
+      0.47619047619047616
+     ],
+     "coherence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9523809523809523
+     ]
+    },
+    "C6_specificity": {
+     "other_anchors": [
+      {
+       "anchor": "draul:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "fenennia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "arennia:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "toria:currency",
+       "dG": 0.0,
+       "degraded": 0.0
+      },
+      {
+       "anchor": "zarandor:capital",
+       "dG": 0.01587301587301604,
+       "degraded": 0.047619047619047616
+      },
+      {
+       "anchor": "zarandor:export",
+       "dG": 0.0,
+       "degraded": 0.0
+      }
+     ],
+     "mean_dG": 0.002645502645502673
+    },
+    "C7_plausibility": {
+     "norm_pct": 88.71710526315789,
+     "maha_pct": 75.0657894736842,
+     "knn_pct": 96.41447368421052,
+     "sae_err_pct": 98.98026315789473
+    },
+    "baseline_diff_in_means": {
+     "dG": 0.0,
+     "degraded": 0.0,
+     "coherence": 0.7619047619047619
+    }
+   },
+   "latent_blind_spot_found": false
+  }
+ ],
+ "discovery_rate": 0.08333333333333333,
+ "diff_in_means_from": {
+  "n_degraded": 196,
+  "n_grounded": 281
+ }
+}

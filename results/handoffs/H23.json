@@ -1,0 +1,21 @@
+{
+ "W": "models/testbed.pt",
+ "W_prime": "models/edited.pt",
+ "delta_W": "models/delta_W.npz",
+ "C": [
+  "mlp_out.4",
+  "mlp_out.3",
+  "mlp_out.2"
+ ],
+ "IE_scores": {
+  "mlp_out.4": 0.9166666666666667,
+  "mlp_out.3": 0.3611111111111111,
+  "mlp_out.2": 0.2625
+ },
+ "tau_IE": 0.1,
+ "eps": 0.05,
+ "edit_log": "e06_repair.json",
+ "edit_log_sha256": "b4fc93d712fc54ce",
+ "manifest_sets_sha256": "a657558cd8b39a18e1134c74be8b7442da39e2ff50b17b820b74703dd93c46d7",
+ "delta_W_sha": "68a3fdb2a9c70c09"
+}
