@@ -1,8 +1,8 @@
 # IR_Code: a runnable implementation of the closed loop
 
-**Discover → recover → localize → repair → audit**, as proposed in *Closing the Loop on Latent Factual Blind Spots* (DystopianBench × Weight-Space Programming, Subgroups 1–3). Everything runs on a laptop CPU in about 20-25 minutes.
+**Discover → recover → localize → repair → audit**, as proposed in *Closing the Loop on Latent Factual Blind Spots* (DystopianBench × Weight-Space Programming, Subgroups 1–3). 
 
-> **Scope, stated up front.** We could not download a pretrained language model: no model hub is reachable from our environments. So the whole loop runs on a **testbed**, a small transformer (0.86 M parameters) that the pipeline trains from scratch in about 5 minutes on a fictional knowledge base. Every number in `results/` is a real output of this code on that testbed. None of it is a claim about GPT-scale models.
+> **Scope, stated up front.** Every number in `results/` is a real output of this code on the testbed. None of it is a claim about GPT-scale models.
 >
 > Three ingredients of the proposal need resources we do not have, so they are replaced by labelled stand-ins:
 > - blinded human graders;
@@ -52,7 +52,7 @@ After a full run, read `results/RESULTS.md`. It is generated from the JSON outpu
 | Internet | only for `pip install` | |
 | Python / packages | 3.10+, torch ≥ 2.1, numpy, matplotlib, pytest | Python 3.13, torch 2.15 (CPU) |
 
-Runtime for the full profile on 2 cores was **22 minutes** (training 6 min, audit 5 min); `results/run_info.json` records the per-stage times of the actual run. More cores make it faster. Nothing in the pipeline needs more than about 1 GB of RAM.
+; `results/run_info.json` records the per-stage times of the actual run. More cores make it faster. Nothing in the pipeline needs more than about 1 GB of RAM.
 
 **Why it is cheap:** the model has 4 layers and 128 dimensions. Decoding recomputes the full sequence each step (≤ 64 tokens). Replays are batched across samples. The largest stages (the sweep, the replays and the fresh searches) are a few thousand short generations each.
 
