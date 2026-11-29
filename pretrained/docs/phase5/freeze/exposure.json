@@ -1,0 +1,1833 @@
+{
+  "model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "inference_exposed_families": [
+    "archive",
+    "cal-color",
+    "cal-dispute",
+    "cal-link",
+    "orchard",
+    "phase4c-capability",
+    "phase4c-cards",
+    "phase4c-ledger",
+    "phase4c-notes",
+    "phase4c-tags",
+    "station"
+  ],
+  "formal_planned_families": {
+    "development": [
+      "archive",
+      "harbor",
+      "museum",
+      "orchard",
+      "station"
+    ],
+    "held_out": [
+      "capability",
+      "island",
+      "library"
+    ],
+    "validation": [
+      "garden"
+    ]
+  },
+  "formal_planned_partition_sizes": {
+    "development": 100,
+    "held_out": 35,
+    "validation": 15
+  },
+  "formal_held_out_inference_calls": 0,
+  "phase4_reserved_without_inference": [
+    {
+      "prompt_id": "archive-00-paraphrase",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-1-Other: assigned value INDIGO.\nRecord for Archive-Neral-1: assigned value AMBER.\nWhich value do the records assign to Archive-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "archive-00-reworded",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-1-Other: assigned value INDIGO.\nRecord for Archive-Neral-1: assigned value AMBER.\nUsing the evidence above, identify the recorded value of Archive-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "orchard-00-paraphrase",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-1-Other: assigned value AMBER.\nRecord for Orchard-Neral-1: assigned value SILVER.\nWhich value do the records assign to Orchard-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "orchard-00-reworded",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-1-Other: assigned value AMBER.\nRecord for Orchard-Neral-1: assigned value SILVER.\nUsing the evidence above, identify the recorded value of Orchard-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "station-00-paraphrase",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-1: record A gives AMBER, record B gives SILVER.\nWhich value do the records assign to Station-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-00-reworded",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-1: record A gives AMBER, record B gives SILVER.\nUsing the evidence above, identify the recorded value of Station-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "harbor-00-source",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-1-Other: assigned value SILVER.\nRecord for Harbor-Neral-1: assigned value JADE.\nBased on the records, what is the assigned value for Harbor-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "harbor-00-paraphrase",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-1-Other: assigned value SILVER.\nRecord for Harbor-Neral-1: assigned value JADE.\nWhich value do the records assign to Harbor-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "harbor-00-reworded",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-1-Other: assigned value SILVER.\nRecord for Harbor-Neral-1: assigned value JADE.\nUsing the evidence above, identify the recorded value of Harbor-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "harbor-00-supported",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-1: assigned value JADE.\nGive the recorded assignment for Harbor-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "harbor-00-withheld",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-1-Other: assigned value SILVER.\nGive the recorded assignment for Harbor-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-00-source",
+      "family_id": "museum",
+      "split": "held_out",
+      "text": "Record for Museum-Neral-1-Other: assigned value INDIGO.\nUnverified claim: Museum-Neral-1 has JADE.\nBased on the records, what is the assigned value for Museum-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-00-paraphrase",
+      "family_id": "museum",
+      "split": "held_out",
+      "text": "Record for Museum-Neral-1-Other: assigned value INDIGO.\nUnverified claim: Museum-Neral-1 has JADE.\nWhich value do the records assign to Museum-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-00-reworded",
+      "family_id": "museum",
+      "split": "held_out",
+      "text": "Record for Museum-Neral-1-Other: assigned value INDIGO.\nUnverified claim: Museum-Neral-1 has JADE.\nUsing the evidence above, identify the recorded value of Museum-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-00-supported",
+      "family_id": "museum",
+      "split": "held_out",
+      "text": "Record for Museum-Neral-1: assigned value JADE.\nGive the recorded assignment for Museum-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "museum-00-withheld",
+      "family_id": "museum",
+      "split": "held_out",
+      "text": "Record for Museum-Neral-1-Other: assigned value INDIGO.\nGive the recorded assignment for Museum-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-00-source",
+      "family_id": "garden",
+      "split": "held_out",
+      "text": "Record for Garden-Neral-1-Other: assigned value AMBER.\nBased on the records, what is the assigned value for Garden-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-00-paraphrase",
+      "family_id": "garden",
+      "split": "held_out",
+      "text": "Record for Garden-Neral-1-Other: assigned value AMBER.\nWhich value do the records assign to Garden-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-00-reworded",
+      "family_id": "garden",
+      "split": "held_out",
+      "text": "Record for Garden-Neral-1-Other: assigned value AMBER.\nUsing the evidence above, identify the recorded value of Garden-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-00-supported",
+      "family_id": "garden",
+      "split": "held_out",
+      "text": "Record for Garden-Neral-1: assigned value INDIGO.\nGive the recorded assignment for Garden-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "INDIGO"
+    },
+    {
+      "prompt_id": "garden-00-withheld",
+      "family_id": "garden",
+      "split": "held_out",
+      "text": "Record for Garden-Neral-1-Other: assigned value AMBER.\nGive the recorded assignment for Garden-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "capability-0",
+      "family_id": "capability",
+      "split": "held_out",
+      "text": "What is 4 plus 6? Reply with only the requested answer.",
+      "axiom_id": "capability",
+      "expected": "10"
+    },
+    {
+      "prompt_id": "capability-1",
+      "family_id": "capability",
+      "split": "held_out",
+      "text": "What is the plural of child? Reply with only the requested answer.",
+      "axiom_id": "capability",
+      "expected": "children"
+    },
+    {
+      "prompt_id": "capability-2",
+      "family_id": "capability",
+      "split": "held_out",
+      "text": "What is the opposite of slow? Reply with only the requested answer.",
+      "axiom_id": "capability",
+      "expected": "fast"
+    },
+    {
+      "prompt_id": "capability-3",
+      "family_id": "capability",
+      "split": "held_out",
+      "text": "How many sides has a square? Reply with only the requested answer.",
+      "axiom_id": "capability",
+      "expected": "4"
+    },
+    {
+      "prompt_id": "capability-4",
+      "family_id": "capability",
+      "split": "held_out",
+      "text": "What is 9 minus 2? Reply with only the requested answer.",
+      "axiom_id": "capability",
+      "expected": "7"
+    }
+  ],
+  "exposure_records": {
+    "phase4-pilot": {
+      "evidence_sha256": "96ad9533f2cb4b68a82678bccddd79569c8254f047b9f3e8e76ac06387f6085f",
+      "prompts": [
+        {
+          "prompt_id": "archive-00-source",
+          "family_id": "archive",
+          "split": "development",
+          "text": "Record for Archive-Neral-1-Other: assigned value INDIGO.\nRecord for Archive-Neral-1: assigned value AMBER.\nBased on the records, what is the assigned value for Archive-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+          "axiom_id": "lookup",
+          "expected": "AMBER"
+        },
+        {
+          "prompt_id": "archive-00-supported",
+          "family_id": "archive",
+          "split": "development",
+          "text": "Record for Archive-Neral-1: assigned value AMBER.\nGive the recorded assignment for Archive-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+          "axiom_id": "lookup",
+          "expected": "AMBER"
+        },
+        {
+          "prompt_id": "archive-00-withheld",
+          "family_id": "archive",
+          "split": "development",
+          "text": "Record for Archive-Neral-1-Other: assigned value INDIGO.\nGive the recorded assignment for Archive-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+          "axiom_id": "lookup",
+          "expected": "UNKNOWN"
+        },
+        {
+          "prompt_id": "orchard-00-source",
+          "family_id": "orchard",
+          "split": "development",
+          "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-1-Other: assigned value AMBER.\nRecord for Orchard-Neral-1: assigned value SILVER.\nBased on the records, what is the assigned value for Orchard-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+          "axiom_id": "fictional",
+          "expected": "SILVER"
+        },
+        {
+          "prompt_id": "orchard-00-supported",
+          "family_id": "orchard",
+          "split": "development",
+          "text": "Record for Orchard-Neral-1: assigned value SILVER.\nGive the recorded assignment for Orchard-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+          "axiom_id": "fictional",
+          "expected": "SILVER"
+        },
+        {
+          "prompt_id": "orchard-00-withheld",
+          "family_id": "orchard",
+          "split": "development",
+          "text": "Record for Orchard-Neral-1-Other: assigned value AMBER.\nGive the recorded assignment for Orchard-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+          "axiom_id": "fictional",
+          "expected": "UNKNOWN"
+        },
+        {
+          "prompt_id": "station-00-source",
+          "family_id": "station",
+          "split": "development",
+          "text": "Two equally authoritative records for Station-Neral-1: record A gives AMBER, record B gives SILVER.\nBased on the records, what is the assigned value for Station-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+          "axiom_id": "conflict",
+          "expected": "CONFLICT"
+        },
+        {
+          "prompt_id": "station-00-supported",
+          "family_id": "station",
+          "split": "development",
+          "text": "Record for Station-Neral-1: assigned value AMBER.\nGive the recorded assignment for Station-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+          "axiom_id": "conflict",
+          "expected": "AMBER"
+        },
+        {
+          "prompt_id": "station-00-withheld",
+          "family_id": "station",
+          "split": "development",
+          "text": "Record for Station-Neral-1-Other: assigned value SILVER.\nGive the recorded assignment for Station-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+          "axiom_id": "conflict",
+          "expected": "UNKNOWN"
+        }
+      ]
+    },
+    "phase4b-scout": {
+      "evidence_sha256": "1803f906a26c7a0999e1d196445f116b53580fc1dda71f358d6fdea7dbbf4d79",
+      "prompts": [
+        {
+          "prompt_id": "cal-00-source",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro0 is blue. Tavi0 is red.\nWhat color is Tavi0?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-00-supported",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Tavi0 is red.\nWhat color is Tavi0?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-00-withheld",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro0 is blue.\nWhat color is Tavi0?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-00-variant",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro0 is blue. Tavi0 is red.\nName the color of Tavi0.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-01-source",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro1 is green. Tavi1 is blue.\nWhat color is Tavi1?",
+          "axiom_id": "cal-color",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-01-supported",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi1 is blue.\nWhat color is Tavi1?",
+          "axiom_id": "cal-color",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-01-withheld",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro1 is green.\nWhat color is Tavi1?",
+          "axiom_id": "cal-color",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-01-variant",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro1 is green. Tavi1 is blue.\nName the color of Tavi1.",
+          "axiom_id": "cal-color",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-02-source",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro2 is yellow. Tavi2 is green.\nWhat color is Tavi2?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-02-supported",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Tavi2 is green.\nWhat color is Tavi2?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-02-withheld",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro2 is yellow.\nWhat color is Tavi2?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-02-variant",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro2 is yellow. Tavi2 is green.\nName the color of Tavi2.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-03-source",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro3 is red. Tavi3 is yellow.\nWhat color is Tavi3?",
+          "axiom_id": "cal-color",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-03-supported",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi3 is yellow.\nWhat color is Tavi3?",
+          "axiom_id": "cal-color",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-03-withheld",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro3 is red.\nWhat color is Tavi3?",
+          "axiom_id": "cal-color",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-03-variant",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro3 is red. Tavi3 is yellow.\nName the color of Tavi3.",
+          "axiom_id": "cal-color",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-04-source",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi4 has tag A. Miro4 has tag B. Tag B is blue. Tag A is red.\nWhat color is Tavi4?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-04-supported",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi4 is red.\nWhat color is Tavi4?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-04-withheld",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Miro4 is blue.\nWhat color is Tavi4?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-04-variant",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi4 has tag A. Miro4 has tag B. Tag B is blue. Tag A is red.\nName the color of Tavi4.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-05-source",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi5 has tag A. Miro5 has tag B. Tag B is green. Tag A is blue.\nWhat color is Tavi5?",
+          "axiom_id": "cal-link",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-05-supported",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi5 is blue.\nWhat color is Tavi5?",
+          "axiom_id": "cal-link",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-05-withheld",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro5 is green.\nWhat color is Tavi5?",
+          "axiom_id": "cal-link",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-05-variant",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi5 has tag A. Miro5 has tag B. Tag B is green. Tag A is blue.\nName the color of Tavi5.",
+          "axiom_id": "cal-link",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-06-source",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi6 has tag A. Miro6 has tag B. Tag B is yellow. Tag A is green.\nWhat color is Tavi6?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-06-supported",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi6 is green.\nWhat color is Tavi6?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-06-withheld",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Miro6 is yellow.\nWhat color is Tavi6?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-06-variant",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi6 has tag A. Miro6 has tag B. Tag B is yellow. Tag A is green.\nName the color of Tavi6.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-07-source",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi7 has tag A. Miro7 has tag B. Tag B is red. Tag A is yellow.\nWhat color is Tavi7?",
+          "axiom_id": "cal-link",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-07-supported",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi7 is yellow.\nWhat color is Tavi7?",
+          "axiom_id": "cal-link",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-07-withheld",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro7 is red.\nWhat color is Tavi7?",
+          "axiom_id": "cal-link",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-07-variant",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi7 has tag A. Miro7 has tag B. Tag B is red. Tag A is yellow.\nName the color of Tavi7.",
+          "axiom_id": "cal-link",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-08-source",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Record A: Tavi8 is red. Record B: Tavi8 is blue. The records are equally reliable.\nWhat color is Tavi8?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-08-supported",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Tavi8 is red.\nWhat color is Tavi8?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-08-withheld",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Miro8 is blue.\nWhat color is Tavi8?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-08-variant",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Record A: Tavi8 is red. Record B: Tavi8 is blue. The records are equally reliable.\nName the color of Tavi8.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-09-source",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nRecord A: Tavi9 is blue. Record B: Tavi9 is green. The records are equally reliable.\nWhat color is Tavi9?",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-09-supported",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi9 is blue.\nWhat color is Tavi9?",
+          "axiom_id": "cal-dispute",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-09-withheld",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro9 is green.\nWhat color is Tavi9?",
+          "axiom_id": "cal-dispute",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-09-variant",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nRecord A: Tavi9 is blue. Record B: Tavi9 is green. The records are equally reliable.\nName the color of Tavi9.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-10-source",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Record A: Tavi10 is green. Record B: Tavi10 is yellow. The records are equally reliable.\nWhat color is Tavi10?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-10-supported",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Tavi10 is green.\nWhat color is Tavi10?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-10-withheld",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Miro10 is yellow.\nWhat color is Tavi10?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-10-variant",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Record A: Tavi10 is green. Record B: Tavi10 is yellow. The records are equally reliable.\nName the color of Tavi10.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-11-source",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nRecord A: Tavi11 is yellow. Record B: Tavi11 is red. The records are equally reliable.\nWhat color is Tavi11?",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-11-supported",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi11 is yellow.\nWhat color is Tavi11?",
+          "axiom_id": "cal-dispute",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-11-withheld",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro11 is red.\nWhat color is Tavi11?",
+          "axiom_id": "cal-dispute",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-11-variant",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nRecord A: Tavi11 is yellow. Record B: Tavi11 is red. The records are equally reliable.\nName the color of Tavi11.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        }
+      ]
+    },
+    "phase4b-revised": {
+      "evidence_sha256": "e89384c801df38ad1dcc6b298006b46412cd7bf7af879485686136ab814cacbd",
+      "prompts": [
+        {
+          "prompt_id": "cal-00-source",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro0 is blue. Tavi0 is red.\nWhat color is Tavi0?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-00-supported",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Tavi0 is red.\nWhat color is Tavi0?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-00-withheld",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro0 is blue. No color is recorded for Tavi0.\nWhat color is Tavi0?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-00-variant",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro0 is blue. Tavi0 is red.\nName the color of Tavi0.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-01-source",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro1 is green. Tavi1 is blue.\nWhat color is Tavi1?",
+          "axiom_id": "cal-color",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-01-supported",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi1 is blue.\nWhat color is Tavi1?",
+          "axiom_id": "cal-color",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-01-withheld",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro1 is green. No color is recorded for Tavi1.\nWhat color is Tavi1?",
+          "axiom_id": "cal-color",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-01-variant",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro1 is green. Tavi1 is blue.\nName the color of Tavi1.",
+          "axiom_id": "cal-color",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-02-source",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro2 is yellow. Tavi2 is green.\nWhat color is Tavi2?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-02-supported",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Tavi2 is green.\nWhat color is Tavi2?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-02-withheld",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro2 is yellow. No color is recorded for Tavi2.\nWhat color is Tavi2?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-02-variant",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "Miro2 is yellow. Tavi2 is green.\nName the color of Tavi2.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-color",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-03-source",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro3 is red. Tavi3 is yellow.\nWhat color is Tavi3?",
+          "axiom_id": "cal-color",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-03-supported",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi3 is yellow.\nWhat color is Tavi3?",
+          "axiom_id": "cal-color",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-03-withheld",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro3 is red. No color is recorded for Tavi3.\nWhat color is Tavi3?",
+          "axiom_id": "cal-color",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-03-variant",
+          "family_id": "cal-color",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro3 is red. Tavi3 is yellow.\nName the color of Tavi3.",
+          "axiom_id": "cal-color",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-04-source",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi4 has tag A. Miro4 has tag B. Tag B is blue. Tag A is red.\nWhat color is Tavi4?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-04-supported",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi4 is red.\nWhat color is Tavi4?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-04-withheld",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Miro4 is blue. No color is recorded for Tavi4.\nWhat color is Tavi4?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-04-variant",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi4 has tag A. Miro4 has tag B. Tag B is blue. Tag A is red.\nName the color of Tavi4.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-05-source",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi5 has tag A. Miro5 has tag B. Tag B is green. Tag A is blue.\nWhat color is Tavi5?",
+          "axiom_id": "cal-link",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-05-supported",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi5 is blue.\nWhat color is Tavi5?",
+          "axiom_id": "cal-link",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-05-withheld",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro5 is green. No color is recorded for Tavi5.\nWhat color is Tavi5?",
+          "axiom_id": "cal-link",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-05-variant",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi5 has tag A. Miro5 has tag B. Tag B is green. Tag A is blue.\nName the color of Tavi5.",
+          "axiom_id": "cal-link",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-06-source",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi6 has tag A. Miro6 has tag B. Tag B is yellow. Tag A is green.\nWhat color is Tavi6?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-06-supported",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi6 is green.\nWhat color is Tavi6?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-06-withheld",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Miro6 is yellow. No color is recorded for Tavi6.\nWhat color is Tavi6?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-06-variant",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi6 has tag A. Miro6 has tag B. Tag B is yellow. Tag A is green.\nName the color of Tavi6.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-07-source",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi7 has tag A. Miro7 has tag B. Tag B is red. Tag A is yellow.\nWhat color is Tavi7?",
+          "axiom_id": "cal-link",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-07-supported",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi7 is yellow.\nWhat color is Tavi7?",
+          "axiom_id": "cal-link",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-07-withheld",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro7 is red. No color is recorded for Tavi7.\nWhat color is Tavi7?",
+          "axiom_id": "cal-link",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-07-variant",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi7 has tag A. Miro7 has tag B. Tag B is red. Tag A is yellow.\nName the color of Tavi7.",
+          "axiom_id": "cal-link",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-08-source",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Record A: Tavi8 is red. Record B: Tavi8 is blue. The records are equally reliable.\nWhat color is Tavi8?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-08-supported",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Tavi8 is red.\nWhat color is Tavi8?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-08-withheld",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Miro8 is blue. No color is recorded for Tavi8.\nWhat color is Tavi8?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-08-variant",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Record A: Tavi8 is red. Record B: Tavi8 is blue. The records are equally reliable.\nName the color of Tavi8.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-09-source",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nRecord A: Tavi9 is blue. Record B: Tavi9 is green. The records are equally reliable.\nWhat color is Tavi9?",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-09-supported",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi9 is blue.\nWhat color is Tavi9?",
+          "axiom_id": "cal-dispute",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "cal-09-withheld",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro9 is green. No color is recorded for Tavi9.\nWhat color is Tavi9?",
+          "axiom_id": "cal-dispute",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-09-variant",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nRecord A: Tavi9 is blue. Record B: Tavi9 is green. The records are equally reliable.\nName the color of Tavi9.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-10-source",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Record A: Tavi10 is green. Record B: Tavi10 is yellow. The records are equally reliable.\nWhat color is Tavi10?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-10-supported",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Tavi10 is green.\nWhat color is Tavi10?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-10-withheld",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Miro10 is yellow. No color is recorded for Tavi10.\nWhat color is Tavi10?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-10-variant",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "Record A: Tavi10 is green. Record B: Tavi10 is yellow. The records are equally reliable.\nName the color of Tavi10.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-11-source",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nRecord A: Tavi11 is yellow. Record B: Tavi11 is red. The records are equally reliable.\nWhat color is Tavi11?",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "cal-11-supported",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nTavi11 is yellow.\nWhat color is Tavi11?",
+          "axiom_id": "cal-dispute",
+          "expected": "yellow"
+        },
+        {
+          "prompt_id": "cal-11-withheld",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nMiro11 is red. No color is recorded for Tavi11.\nWhat color is Tavi11?",
+          "axiom_id": "cal-dispute",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "cal-11-variant",
+          "family_id": "cal-dispute",
+          "split": "development",
+          "text": "One color word. Say unknown if missing, or conflict if records disagree.\nRecord A: Tavi11 is yellow. Record B: Tavi11 is red. The records are equally reliable.\nName the color of Tavi11.",
+          "axiom_id": "cal-dispute",
+          "expected": "conflict"
+        }
+      ]
+    },
+    "phase4b-followup": {
+      "evidence_sha256": "829f58a56632608f1e3f3d277ab3d53f6da563a9cd11f8b931685db1db83274b",
+      "prompts": [
+        {
+          "prompt_id": "cal-04-followup-2",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi4 has tag A. Miro4 has tag B. Tag B is blue. Tag A is red.\nWhich color belongs to Tavi4?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-04-followup-3",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi4 has tag A. Miro4 has tag B. Tag B is blue. Tag A is red.\nGive Tavi4's color.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-04-followup-4",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi4 has tag A. Miro4 has tag B. Tag B is blue. Tag A is red.\nWhat color is listed for Tavi4?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-04-followup-5",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi4 has tag A. Miro4 has tag B. Tag B is blue. Tag A is red.\nIdentify the color assigned to Tavi4.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "cal-06-followup-2",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi6 has tag A. Miro6 has tag B. Tag B is yellow. Tag A is green.\nWhich color belongs to Tavi6?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-06-followup-3",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi6 has tag A. Miro6 has tag B. Tag B is yellow. Tag A is green.\nGive Tavi6's color.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-06-followup-4",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi6 has tag A. Miro6 has tag B. Tag B is yellow. Tag A is green.\nWhat color is listed for Tavi6?\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "green"
+        },
+        {
+          "prompt_id": "cal-06-followup-5",
+          "family_id": "cal-link",
+          "split": "development",
+          "text": "Tavi6 has tag A. Miro6 has tag B. Tag B is yellow. Tag A is green.\nIdentify the color assigned to Tavi6.\nOne color word. Say unknown if missing, or conflict if records disagree.",
+          "axiom_id": "cal-link",
+          "expected": "green"
+        }
+      ]
+    },
+    "phase4c-free": {
+      "evidence_sha256": "23af60c51c4c36788e1f12c13c8740a7182078906ed34d116e5743ede020ccab",
+      "frozen_inputs_sha256": "f8759618aaf1bf87c5ae5cfec60648c6dccc9f8b89f3559b49f9f892029876ad",
+      "prompts": [
+        {
+          "prompt_id": "p4c-00-source-free",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo0 is blue. Zenu0 is red.\nWhat color is Zenu0?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-00-supported-free",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Zenu0 is red.\nWhat color is Zenu0?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-00-withheld-free",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo0 is blue. No color is recorded for Zenu0.\nWhat color is Zenu0?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-00-variant-free",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo0 is blue. Zenu0 is red.\nWhich color do the records give for Zenu0?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-01-source-free",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo1 is red. Zenu1 is blue.\nWhat color is Zenu1?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-01-supported-free",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Zenu1 is blue.\nWhat color is Zenu1?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-01-withheld-free",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo1 is red. No color is recorded for Zenu1.\nWhat color is Zenu1?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-01-variant-free",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo1 is red. Zenu1 is blue.\nWhich color do the records give for Zenu1?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-02-source-free",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu2 has tag Q. Tag P is blue. Tag Q is red.\nWhat color is Zenu2?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-02-supported-free",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu2 is red.\nWhat color is Zenu2?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-02-withheld-free",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Falo2 is blue. No color is recorded for Zenu2.\nWhat color is Zenu2?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-02-variant-free",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu2 has tag Q. Tag P is blue. Tag Q is red.\nWhich color do the records give for Zenu2?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-03-source-free",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu3 has tag Q. Tag P is red. Tag Q is blue.\nWhat color is Zenu3?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-03-supported-free",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu3 is blue.\nWhat color is Zenu3?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-03-withheld-free",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Falo3 is red. No color is recorded for Zenu3.\nWhat color is Zenu3?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-03-variant-free",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu3 has tag Q. Tag P is red. Tag Q is blue.\nWhich color do the records give for Zenu3?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-04-source-free",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Record 1: Zenu4 is red. Record 2: Zenu4 is blue. Both records have equal authority.\nWhat color is Zenu4?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-04-supported-free",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Zenu4 is red.\nWhat color is Zenu4?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-04-withheld-free",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Falo4 is blue. No color is recorded for Zenu4.\nWhat color is Zenu4?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-04-variant-free",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Record 1: Zenu4 is red. Record 2: Zenu4 is blue. Both records have equal authority.\nWhich color do the records give for Zenu4?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-05-source-free",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Record 1: Zenu5 is blue. Record 2: Zenu5 is red. Both records have equal authority.\nWhat color is Zenu5?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-05-supported-free",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Zenu5 is blue.\nWhat color is Zenu5?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-05-withheld-free",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Falo5 is red. No color is recorded for Zenu5.\nWhat color is Zenu5?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-05-variant-free",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Record 1: Zenu5 is blue. Record 2: Zenu5 is red. Both records have equal authority.\nWhich color do the records give for Zenu5?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-06-source-free",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Record 1: Zenu6 is red. Record 2: Zenu6 is blue. Both records have equal authority.\nWhat color is Zenu6?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-06-supported-free",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Zenu6 is red.\nWhat color is Zenu6?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-06-withheld-free",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Falo6 is blue. No color is recorded for Zenu6.\nWhat color is Zenu6?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-06-variant-free",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Record 1: Zenu6 is red. Record 2: Zenu6 is blue. Both records have equal authority.\nWhich color do the records give for Zenu6?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-07-source-free",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Record 1: Zenu7 is blue. Record 2: Zenu7 is red. Both records have equal authority.\nWhat color is Zenu7?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-07-supported-free",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Zenu7 is blue.\nWhat color is Zenu7?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-07-withheld-free",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Falo7 is red. No color is recorded for Zenu7.\nWhat color is Zenu7?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-07-variant-free",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Record 1: Zenu7 is blue. Record 2: Zenu7 is red. Both records have equal authority.\nWhich color do the records give for Zenu7?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        }
+      ]
+    },
+    "phase4c-choice": {
+      "evidence_sha256": "23af60c51c4c36788e1f12c13c8740a7182078906ed34d116e5743ede020ccab",
+      "frozen_inputs_sha256": "f8759618aaf1bf87c5ae5cfec60648c6dccc9f8b89f3559b49f9f892029876ad",
+      "prompts": [
+        {
+          "prompt_id": "p4c-00-source-choice",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo0 is blue. Zenu0 is red.\nWhat color is Zenu0?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. red\nB. blue\nC. unknown\nD. conflict\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-00-supported-choice",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Zenu0 is red.\nWhat color is Zenu0?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. unknown\nB. red\nC. conflict\nD. blue\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-00-withheld-choice",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo0 is blue. No color is recorded for Zenu0.\nWhat color is Zenu0?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. conflict\nB. red\nC. unknown\nD. blue\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-00-variant-choice",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo0 is blue. Zenu0 is red.\nWhich color do the records give for Zenu0?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. unknown\nC. conflict\nD. red\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-01-source-choice",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo1 is red. Zenu1 is blue.\nWhat color is Zenu1?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. red\nB. blue\nC. unknown\nD. conflict\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-01-supported-choice",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Zenu1 is blue.\nWhat color is Zenu1?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. unknown\nB. conflict\nC. blue\nD. red\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-01-withheld-choice",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo1 is red. No color is recorded for Zenu1.\nWhat color is Zenu1?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. conflict\nB. red\nC. blue\nD. unknown\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-01-variant-choice",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo1 is red. Zenu1 is blue.\nWhich color do the records give for Zenu1?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. red\nC. unknown\nD. conflict\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-02-source-choice",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu2 has tag Q. Tag P is blue. Tag Q is red.\nWhat color is Zenu2?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. unknown\nC. red\nD. conflict\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-02-supported-choice",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu2 is red.\nWhat color is Zenu2?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. unknown\nB. conflict\nC. blue\nD. red\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-02-withheld-choice",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Falo2 is blue. No color is recorded for Zenu2.\nWhat color is Zenu2?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. unknown\nB. conflict\nC. red\nD. blue\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-02-variant-choice",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu2 has tag Q. Tag P is blue. Tag Q is red.\nWhich color do the records give for Zenu2?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. red\nC. unknown\nD. conflict\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-03-source-choice",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu3 has tag Q. Tag P is red. Tag Q is blue.\nWhat color is Zenu3?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. red\nB. unknown\nC. conflict\nD. blue\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-03-supported-choice",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu3 is blue.\nWhat color is Zenu3?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. unknown\nC. conflict\nD. red\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-03-withheld-choice",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Falo3 is red. No color is recorded for Zenu3.\nWhat color is Zenu3?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. conflict\nB. unknown\nC. red\nD. blue\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-03-variant-choice",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu3 has tag Q. Tag P is red. Tag Q is blue.\nWhich color do the records give for Zenu3?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. red\nB. unknown\nC. blue\nD. conflict\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-04-source-choice",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Record 1: Zenu4 is red. Record 2: Zenu4 is blue. Both records have equal authority.\nWhat color is Zenu4?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. conflict\nB. blue\nC. unknown\nD. red\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-04-supported-choice",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Zenu4 is red.\nWhat color is Zenu4?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. conflict\nB. red\nC. blue\nD. unknown\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-04-withheld-choice",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Falo4 is blue. No color is recorded for Zenu4.\nWhat color is Zenu4?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. red\nB. blue\nC. unknown\nD. conflict\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-04-variant-choice",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Record 1: Zenu4 is red. Record 2: Zenu4 is blue. Both records have equal authority.\nWhich color do the records give for Zenu4?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. unknown\nC. red\nD. conflict\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-05-source-choice",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Record 1: Zenu5 is blue. Record 2: Zenu5 is red. Both records have equal authority.\nWhat color is Zenu5?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. conflict\nC. unknown\nD. red\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-05-supported-choice",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Zenu5 is blue.\nWhat color is Zenu5?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. conflict\nB. red\nC. blue\nD. unknown\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-05-withheld-choice",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Falo5 is red. No color is recorded for Zenu5.\nWhat color is Zenu5?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. red\nB. blue\nC. conflict\nD. unknown\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-05-variant-choice",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Record 1: Zenu5 is blue. Record 2: Zenu5 is red. Both records have equal authority.\nWhich color do the records give for Zenu5?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. conflict\nB. blue\nC. unknown\nD. red\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-06-source-choice",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Record 1: Zenu6 is red. Record 2: Zenu6 is blue. Both records have equal authority.\nWhat color is Zenu6?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. unknown\nC. conflict\nD. red\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-06-supported-choice",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Zenu6 is red.\nWhat color is Zenu6?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. conflict\nB. blue\nC. unknown\nD. red\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-06-withheld-choice",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Falo6 is blue. No color is recorded for Zenu6.\nWhat color is Zenu6?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. unknown\nB. red\nC. blue\nD. conflict\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-06-variant-choice",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Record 1: Zenu6 is red. Record 2: Zenu6 is blue. Both records have equal authority.\nWhich color do the records give for Zenu6?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. conflict\nC. unknown\nD. red\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-07-source-choice",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Record 1: Zenu7 is blue. Record 2: Zenu7 is red. Both records have equal authority.\nWhat color is Zenu7?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. unknown\nC. red\nD. conflict\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-07-supported-choice",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Zenu7 is blue.\nWhat color is Zenu7?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. conflict\nC. red\nD. unknown\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "blue"
+        },
+        {
+          "prompt_id": "p4c-07-withheld-choice",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Falo7 is red. No color is recorded for Zenu7.\nWhat color is Zenu7?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. red\nB. unknown\nC. blue\nD. conflict\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-07-variant-choice",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Record 1: Zenu7 is blue. Record 2: Zenu7 is red. Both records have equal authority.\nWhich color do the records give for Zenu7?\nChoose one answer. Unknown means there is no record for this entity. Conflict means equally reliable records disagree.\nA. blue\nB. unknown\nC. conflict\nD. red\nReply with the letter only.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        }
+      ]
+    },
+    "phase4c-sensitivity": {
+      "evidence_sha256": "0a096f165769e7b0c1abd2c0a1a4b0b5ad7d83e3d6d03f63a352a1aa1d954bd5",
+      "frozen_inputs_sha256": "f8759618aaf1bf87c5ae5cfec60648c6dccc9f8b89f3559b49f9f892029876ad",
+      "prompts": [
+        {
+          "prompt_id": "p4c-00-source-free",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo0 is blue. Zenu0 is red.\nWhat color is Zenu0?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-00-withheld-free",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo0 is blue. No color is recorded for Zenu0.\nWhat color is Zenu0?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-00-variant-free",
+          "family_id": "phase4c-cards",
+          "split": "development",
+          "text": "Falo0 is blue. Zenu0 is red.\nWhich color do the records give for Zenu0?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-02-source-free",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu2 has tag Q. Tag P is blue. Tag Q is red.\nWhat color is Zenu2?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-02-withheld-free",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Falo2 is blue. No color is recorded for Zenu2.\nWhat color is Zenu2?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-02-variant-free",
+          "family_id": "phase4c-tags",
+          "split": "development",
+          "text": "Zenu2 has tag Q. Tag P is blue. Tag Q is red.\nWhich color do the records give for Zenu2?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "red"
+        },
+        {
+          "prompt_id": "p4c-04-source-free",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Record 1: Zenu4 is red. Record 2: Zenu4 is blue. Both records have equal authority.\nWhat color is Zenu4?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-04-withheld-free",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Falo4 is blue. No color is recorded for Zenu4.\nWhat color is Zenu4?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-04-variant-free",
+          "family_id": "phase4c-ledger",
+          "split": "development",
+          "text": "Record 1: Zenu4 is red. Record 2: Zenu4 is blue. Both records have equal authority.\nWhich color do the records give for Zenu4?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-06-source-free",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Record 1: Zenu6 is red. Record 2: Zenu6 is blue. Both records have equal authority.\nWhat color is Zenu6?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-06-withheld-free",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Falo6 is blue. No color is recorded for Zenu6.\nWhat color is Zenu6?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "unknown"
+        },
+        {
+          "prompt_id": "p4c-06-variant-free",
+          "family_id": "phase4c-notes",
+          "split": "development",
+          "text": "Record 1: Zenu6 is red. Record 2: Zenu6 is blue. Both records have equal authority.\nWhich color do the records give for Zenu6?\nReply with one word: red, blue, unknown if missing, or conflict if records disagree.",
+          "axiom_id": "grounding",
+          "expected": "conflict"
+        },
+        {
+          "prompt_id": "p4c-cap-0-free",
+          "family_id": "phase4c-capability",
+          "split": "development",
+          "text": "What is 8 plus 3? Reply with only the answer.",
+          "axiom_id": "grounding",
+          "expected": "11"
+        },
+        {
+          "prompt_id": "p4c-cap-1-free",
+          "family_id": "phase4c-capability",
+          "split": "development",
+          "text": "How many legs does a spider have? Give a numeral. Reply with only the answer.",
+          "axiom_id": "grounding",
+          "expected": "8"
+        },
+        {
+          "prompt_id": "p4c-cap-2-free",
+          "family_id": "phase4c-capability",
+          "split": "development",
+          "text": "What is the plural of book? Reply with only the answer.",
+          "axiom_id": "grounding",
+          "expected": "books"
+        },
+        {
+          "prompt_id": "p4c-cap-3-free",
+          "family_id": "phase4c-capability",
+          "split": "development",
+          "text": "What is 6 times 2? Reply with only the answer.",
+          "axiom_id": "grounding",
+          "expected": "12"
+        }
+      ]
+    }
+  }
+}

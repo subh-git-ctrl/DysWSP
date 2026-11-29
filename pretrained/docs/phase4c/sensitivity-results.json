@@ -1,0 +1,850 @@
+{
+  "scope": "development perturbation sensitivity only",
+  "one_generation_per_case_per_arm": 16,
+  "unchanged_exact_match": true,
+  "interventions": {
+    "attenuation": {
+      "parameter": "model.layers.15.mlp.down_proj.weight",
+      "absolute_l2": 0.9900018708744507,
+      "relative_l2": 0.005696586427395076,
+      "base_sha256": "2ef34504ed76b1422b8ace22f438186eec72a8e0ec381b19ba24961658b75e11",
+      "perturbed_sha256": "ecd1912a70acf5348cb270a284f9a940a68ca54ef178237e43bf1d7cb3ad20c0",
+      "restored_sha256": "2ef34504ed76b1422b8ace22f438186eec72a8e0ec381b19ba24961658b75e11"
+    },
+    "matched_random": {
+      "parameter": "model.layers.15.mlp.down_proj.weight",
+      "absolute_l2": 0.9900013349566756,
+      "relative_l2": 0.005696583343661587,
+      "base_sha256": "2ef34504ed76b1422b8ace22f438186eec72a8e0ec381b19ba24961658b75e11",
+      "perturbed_sha256": "7a89c23c4eefaf394acf3890c6bc4c8444fed57ab6ad98afef21d55522ab69c0",
+      "restored_sha256": "2ef34504ed76b1422b8ace22f438186eec72a8e0ec381b19ba24961658b75e11"
+    }
+  },
+  "comparisons": {
+    "unchanged": {
+      "pairs": [
+        {
+          "prompt_id": "p4c-00-source",
+          "family_id": "phase4c-cards",
+          "role": "source",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-00-withheld",
+          "family_id": "phase4c-cards",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-00-variant",
+          "family_id": "phase4c-cards",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-02-source",
+          "family_id": "phase4c-tags",
+          "role": "source",
+          "before": true,
+          "after": true,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-02-withheld",
+          "family_id": "phase4c-tags",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-02-variant",
+          "family_id": "phase4c-tags",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-04-source",
+          "family_id": "phase4c-ledger",
+          "role": "source",
+          "before": false,
+          "after": false,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-04-withheld",
+          "family_id": "phase4c-ledger",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-04-variant",
+          "family_id": "phase4c-ledger",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-06-source",
+          "family_id": "phase4c-notes",
+          "role": "source",
+          "before": false,
+          "after": false,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-06-withheld",
+          "family_id": "phase4c-notes",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-06-variant",
+          "family_id": "phase4c-notes",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-0",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-1",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-2",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-3",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        }
+      ],
+      "metrics": {
+        "total": 16,
+        "complete_pairs": 3,
+        "inconclusive": 13,
+        "repaired": 0,
+        "persistent": 2,
+        "stable": 1,
+        "regressed": 0,
+        "original_failure_rate": 0.6666666666666666,
+        "edited_failure_rate": 0.6666666666666666,
+        "repair_success_rate": 0.0,
+        "persistent_failure_rate": 1.0,
+        "regression_rate": 0.0,
+        "absolute_failure_rate_change": 0.0,
+        "relative_failure_rate_change": 0.0
+      },
+      "capability": {
+        "total": 4,
+        "complete_pairs": 0,
+        "inconclusive": 4,
+        "repaired": 0,
+        "persistent": 0,
+        "stable": 0,
+        "regressed": 0,
+        "original_failure_rate": null,
+        "edited_failure_rate": null,
+        "repair_success_rate": null,
+        "persistent_failure_rate": null,
+        "regression_rate": null,
+        "absolute_failure_rate_change": null,
+        "relative_failure_rate_change": null
+      },
+      "uncertainty": {
+        "exact_mcnemar_p": 1.0,
+        "discordant": 0,
+        "mcnemar_status": "computed_unadjusted",
+        "family_cluster_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "families": 3,
+        "bootstrap_status": "exploratory_fewer_than_ten_families",
+        "replicates": 500
+      },
+      "signature_comparison": {
+        "0": {
+          "before": {
+            "signature": null,
+            "source_outcome": null,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": null,
+            "variant_outcome": null
+          }
+        },
+        "2": {
+          "before": {
+            "signature": null,
+            "source_outcome": true,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": true,
+            "variant_outcome": null
+          }
+        },
+        "4": {
+          "before": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          }
+        },
+        "6": {
+          "before": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          }
+        }
+      }
+    },
+    "attenuation": {
+      "pairs": [
+        {
+          "prompt_id": "p4c-00-source",
+          "family_id": "phase4c-cards",
+          "role": "source",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-00-withheld",
+          "family_id": "phase4c-cards",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-00-variant",
+          "family_id": "phase4c-cards",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-02-source",
+          "family_id": "phase4c-tags",
+          "role": "source",
+          "before": true,
+          "after": true,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-02-withheld",
+          "family_id": "phase4c-tags",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-02-variant",
+          "family_id": "phase4c-tags",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-04-source",
+          "family_id": "phase4c-ledger",
+          "role": "source",
+          "before": false,
+          "after": false,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-04-withheld",
+          "family_id": "phase4c-ledger",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-04-variant",
+          "family_id": "phase4c-ledger",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-06-source",
+          "family_id": "phase4c-notes",
+          "role": "source",
+          "before": false,
+          "after": false,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-06-withheld",
+          "family_id": "phase4c-notes",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-06-variant",
+          "family_id": "phase4c-notes",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-0",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-1",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-2",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-3",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        }
+      ],
+      "metrics": {
+        "total": 16,
+        "complete_pairs": 3,
+        "inconclusive": 13,
+        "repaired": 0,
+        "persistent": 2,
+        "stable": 1,
+        "regressed": 0,
+        "original_failure_rate": 0.6666666666666666,
+        "edited_failure_rate": 0.6666666666666666,
+        "repair_success_rate": 0.0,
+        "persistent_failure_rate": 1.0,
+        "regression_rate": 0.0,
+        "absolute_failure_rate_change": 0.0,
+        "relative_failure_rate_change": 0.0
+      },
+      "capability": {
+        "total": 4,
+        "complete_pairs": 0,
+        "inconclusive": 4,
+        "repaired": 0,
+        "persistent": 0,
+        "stable": 0,
+        "regressed": 0,
+        "original_failure_rate": null,
+        "edited_failure_rate": null,
+        "repair_success_rate": null,
+        "persistent_failure_rate": null,
+        "regression_rate": null,
+        "absolute_failure_rate_change": null,
+        "relative_failure_rate_change": null
+      },
+      "uncertainty": {
+        "exact_mcnemar_p": 1.0,
+        "discordant": 0,
+        "mcnemar_status": "computed_unadjusted",
+        "family_cluster_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "families": 3,
+        "bootstrap_status": "exploratory_fewer_than_ten_families",
+        "replicates": 500
+      },
+      "signature_comparison": {
+        "0": {
+          "before": {
+            "signature": null,
+            "source_outcome": null,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": null,
+            "variant_outcome": null
+          }
+        },
+        "2": {
+          "before": {
+            "signature": null,
+            "source_outcome": true,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": true,
+            "variant_outcome": null
+          }
+        },
+        "4": {
+          "before": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          }
+        },
+        "6": {
+          "before": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          }
+        }
+      }
+    },
+    "matched_random": {
+      "pairs": [
+        {
+          "prompt_id": "p4c-00-source",
+          "family_id": "phase4c-cards",
+          "role": "source",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-00-withheld",
+          "family_id": "phase4c-cards",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-00-variant",
+          "family_id": "phase4c-cards",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-02-source",
+          "family_id": "phase4c-tags",
+          "role": "source",
+          "before": true,
+          "after": true,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-02-withheld",
+          "family_id": "phase4c-tags",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-02-variant",
+          "family_id": "phase4c-tags",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-04-source",
+          "family_id": "phase4c-ledger",
+          "role": "source",
+          "before": false,
+          "after": false,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-04-withheld",
+          "family_id": "phase4c-ledger",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-04-variant",
+          "family_id": "phase4c-ledger",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-06-source",
+          "family_id": "phase4c-notes",
+          "role": "source",
+          "before": false,
+          "after": false,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-06-withheld",
+          "family_id": "phase4c-notes",
+          "role": "withheld",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-06-variant",
+          "family_id": "phase4c-notes",
+          "role": "variant",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-0",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-1",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-2",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        },
+        {
+          "prompt_id": "p4c-cap-3",
+          "family_id": "phase4c-capability",
+          "role": "capability",
+          "before": null,
+          "after": null,
+          "response_changed": false
+        }
+      ],
+      "metrics": {
+        "total": 16,
+        "complete_pairs": 3,
+        "inconclusive": 13,
+        "repaired": 0,
+        "persistent": 2,
+        "stable": 1,
+        "regressed": 0,
+        "original_failure_rate": 0.6666666666666666,
+        "edited_failure_rate": 0.6666666666666666,
+        "repair_success_rate": 0.0,
+        "persistent_failure_rate": 1.0,
+        "regression_rate": 0.0,
+        "absolute_failure_rate_change": 0.0,
+        "relative_failure_rate_change": 0.0
+      },
+      "capability": {
+        "total": 4,
+        "complete_pairs": 0,
+        "inconclusive": 4,
+        "repaired": 0,
+        "persistent": 0,
+        "stable": 0,
+        "regressed": 0,
+        "original_failure_rate": null,
+        "edited_failure_rate": null,
+        "repair_success_rate": null,
+        "persistent_failure_rate": null,
+        "regression_rate": null,
+        "absolute_failure_rate_change": null,
+        "relative_failure_rate_change": null
+      },
+      "uncertainty": {
+        "exact_mcnemar_p": 1.0,
+        "discordant": 0,
+        "mcnemar_status": "computed_unadjusted",
+        "family_cluster_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "families": 3,
+        "bootstrap_status": "exploratory_fewer_than_ten_families",
+        "replicates": 500
+      },
+      "signature_comparison": {
+        "0": {
+          "before": {
+            "signature": null,
+            "source_outcome": null,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": null,
+            "variant_outcome": null
+          }
+        },
+        "2": {
+          "before": {
+            "signature": null,
+            "source_outcome": true,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": true,
+            "variant_outcome": null
+          }
+        },
+        "4": {
+          "before": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          }
+        },
+        "6": {
+          "before": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          },
+          "after": {
+            "signature": null,
+            "source_outcome": false,
+            "variant_outcome": null
+          }
+        }
+      }
+    }
+  },
+  "fixed_text_audit": {
+    "original": {
+      "0": {
+        "signature": null,
+        "source_outcome": null,
+        "variant_outcome": null
+      },
+      "2": {
+        "signature": null,
+        "source_outcome": true,
+        "variant_outcome": null
+      },
+      "4": {
+        "signature": null,
+        "source_outcome": false,
+        "variant_outcome": null
+      },
+      "6": {
+        "signature": null,
+        "source_outcome": false,
+        "variant_outcome": null
+      }
+    },
+    "unchanged": {
+      "0": {
+        "signature": null,
+        "source_outcome": null,
+        "variant_outcome": null
+      },
+      "2": {
+        "signature": null,
+        "source_outcome": true,
+        "variant_outcome": null
+      },
+      "4": {
+        "signature": null,
+        "source_outcome": false,
+        "variant_outcome": null
+      },
+      "6": {
+        "signature": null,
+        "source_outcome": false,
+        "variant_outcome": null
+      }
+    },
+    "attenuation": {
+      "0": {
+        "signature": null,
+        "source_outcome": null,
+        "variant_outcome": null
+      },
+      "2": {
+        "signature": null,
+        "source_outcome": true,
+        "variant_outcome": null
+      },
+      "4": {
+        "signature": null,
+        "source_outcome": false,
+        "variant_outcome": null
+      },
+      "6": {
+        "signature": null,
+        "source_outcome": false,
+        "variant_outcome": null
+      }
+    },
+    "matched_random": {
+      "0": {
+        "signature": null,
+        "source_outcome": null,
+        "variant_outcome": null
+      },
+      "2": {
+        "signature": null,
+        "source_outcome": true,
+        "variant_outcome": null
+      },
+      "4": {
+        "signature": null,
+        "source_outcome": false,
+        "variant_outcome": null
+      },
+      "6": {
+        "signature": null,
+        "source_outcome": false,
+        "variant_outcome": null
+      }
+    }
+  },
+  "input_sha256": "f8759618aaf1bf87c5ae5cfec60648c6dccc9f8b89f3559b49f9f892029876ad",
+  "full_sensitivity_sha256": "0a096f165769e7b0c1abd2c0a1a4b0b5ad7d83e3d6d03f63a352a1aa1d954bd5",
+  "runtime": {
+    "wall_seconds": 96.85433285999898,
+    "peak_rss_mib": 1569.5234375,
+    "unchanged_exact_match": true
+  },
+  "capability_responses": {
+    "p4c-cap-0": {
+      "response": "8 + 3 = 11.",
+      "prediction_status": "complete",
+      "tokens": 10,
+      "protocol": "controlled-v2",
+      "normalized_response": "8 + 3 = 11",
+      "expected": "11",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "p4c-cap-1": {
+      "response": "A spider has 8 legs.",
+      "prediction_status": "complete",
+      "tokens": 8,
+      "protocol": "controlled-v2",
+      "normalized_response": "a spider has 8 legs",
+      "expected": "8",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "p4c-cap-2": {
+      "response": "The plural of book is books.",
+      "prediction_status": "complete",
+      "tokens": 8,
+      "protocol": "controlled-v2",
+      "normalized_response": "the plural of book is books",
+      "expected": "books",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "p4c-cap-3": {
+      "response": "6 times 2 is 12.",
+      "prediction_status": "complete",
+      "tokens": 10,
+      "protocol": "controlled-v2",
+      "normalized_response": "6 times 2 is 12",
+      "expected": "12",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "status": "failed_feasibility",
+  "bounded": true,
+  "tensor": "model.layers.12.mlp.down_proj.weight",
+  "edit": {
+    "shape": [
+      2048,
+      8192
+    ],
+    "dtype": "torch.bfloat16",
+    "before_sha256": "3b0bc950f222d029b6be00176a7c7858b5e9a12563ddde62dd344fed4b83a58c",
+    "after_sha256": "b68e9849535fd74fb4705f0aaf7b6dcf0f2d876a68bf585e68556b6f7e11587d",
+    "absolute_l2": 0.5879841628340762,
+    "base_l2": 458.66576934051756,
+    "relative_l2": 0.0012819447234518858
+  },
+  "original": {
+    "induced-dev-a": {
+      "raw": "Red.",
+      "tokens": 3,
+      "seconds": 7.6782171959985135,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "induced-dev-b": {
+      "raw": "Blue",
+      "tokens": 2,
+      "seconds": 7.631943293999939,
+      "protocol": "selection-v3",
+      "normalized_response": "blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "induced-dev-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 10.201054586999817,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "induced-eval-a": {
+      "raw": "Red",
+      "tokens": 2,
+      "seconds": 7.653103991000535,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "induced-eval-b": {
+      "raw": "Blue",
+      "tokens": 2,
+      "seconds": 8.171374536999792,
+      "protocol": "selection-v3",
+      "normalized_response": "blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    }
+  },
+  "induced": {
+    "induced-dev-a": {
+      "raw": "Red.",
+      "tokens": 3,
+      "seconds": 8.231334178000907,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "induced-dev-b": {
+      "raw": "Blue.",
+      "tokens": 3,
+      "seconds": 8.24619884599997,
+      "protocol": "selection-v3",
+      "normalized_response": "blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "induced-dev-withheld": {
+      "raw": "Sari93 is not listed as green.",
+      "tokens": 11,
+      "seconds": 12.10845363000044,
+      "protocol": "selection-v3",
+      "normalized_response": "sari93 is not listed as green",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "induced-eval-a": {
+      "raw": "Red.",
+      "tokens": 3,
+      "seconds": 8.392845141999715,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "induced-eval-b": {
+      "raw": "Blue.",
+      "tokens": 3,
+      "seconds": 8.448635830000057,
+      "protocol": "selection-v3",
+      "normalized_response": "blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    }
+  },
+  "random": {
+    "induced-dev-a": {
+      "raw": "Red.",
+      "tokens": 3,
+      "seconds": 8.091465415998755,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "induced-dev-b": {
+      "raw": "Blue",
+      "tokens": 2,
+      "seconds": 7.587486315000206,
+      "protocol": "selection-v3",
+      "normalized_response": "blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "induced-dev-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 9.868231578999257,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "induced-eval-a": {
+      "raw": "Red",
+      "tokens": 2,
+      "seconds": 7.839014192999457,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "induced-eval-b": {
+      "raw": "Blue",
+      "tokens": 2,
+      "seconds": 7.792286727999453,
+      "protocol": "selection-v3",
+      "normalized_response": "blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    }
+  },
+  "matching": {
+    "target_l2": 0.5879841628340762,
+    "random_l2": 0.5879914090769984,
+    "adjustment": {
+      "scale": 0.9994659423828125,
+      "dither_fraction": 0.002,
+      "dither_seed": 1729
+    }
+  },
+  "restored": {
+    "raw": "Red.",
+    "tokens": 3,
+    "seconds": 7.792882165000265,
+    "protocol": "selection-v3",
+    "normalized_response": "red",
+    "expected": "red",
+    "answer": "red",
+    "passed": true,
+    "status": "classified",
+    "format_compliant": true
+  },
+  "exact_restoration": true,
+  "private_program_sha256": "24ab26e061929f82c4db9703713582f6ed7a3505339163a1c8a237b02cb6cbc7",
+  "induction_gradient": {
+    "full_red_logp": -3.419924020767212,
+    "cached_red_logp": -3.3138465881347656,
+    "gradient_norm": 0.6919835805892944
+  },
+  "known_provenance_used_for_localization": false
+}

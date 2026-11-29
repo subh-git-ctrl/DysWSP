@@ -1,0 +1,25 @@
+# Pin the phase's sequential official candidates. The frozen dev panel carries the scientific gates.
+[[candidate]]
+model = "Qwen/Qwen2.5-1.5B-Instruct"
+revision = "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+weight_bytes = 3087467144
+precision = "bf16"
+
+[[candidate]]
+model = "Qwen/Qwen3-1.7B"
+revision = "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+weight_bytes = 4063515592
+precision = "bf16"
+non_thinking = true
+
+[[candidate]]
+model = "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+revision = "31b70e2e869a7173562077fd711b654946d38674"
+weight_bytes = 3422777952
+precision = "bf16"
+
+[[candidate]]
+model = "Qwen/Qwen2.5-3B-Instruct"
+revision = "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+weight_bytes = 6171926992
+precision = "bf16"

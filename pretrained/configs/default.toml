@@ -1,0 +1,14 @@
+schema_version = 1
+seed = 1729
+dataset_version = "controlled-v1"
+
+[model]
+model_id = "HuggingFaceTB/SmolLM2-135M-Instruct"
+revision = "main"
+layers = [3, 7]
+batch_size = 2
+max_length = 128
+
+[budgets]
+candidates = 32
+forward_passes = 64

@@ -1,0 +1,54 @@
+{
+  "sae": {
+    "stage": "sae",
+    "peak_rss_mib": 4217.3125,
+    "memory_before": {
+      "MemAvailable": 6713,
+      "SwapFree": 2020
+    },
+    "memory_after": {
+      "MemAvailable": 6078,
+      "SwapFree": 2020
+    },
+    "elapsed_seconds": 683.99
+  },
+  "search": {
+    "stage": "search",
+    "peak_rss_mib": 4018.0546875,
+    "memory_before": {
+      "MemAvailable": 6641,
+      "SwapFree": 2020
+    },
+    "memory_after": {
+      "MemAvailable": 6261,
+      "SwapFree": 2020
+    },
+    "elapsed_seconds": 1379.76
+  },
+  "causal": {
+    "stage": "causal",
+    "peak_rss_mib": 3788.07421875,
+    "memory_before": {
+      "MemAvailable": 6637,
+      "SwapFree": 2020
+    },
+    "memory_after": {
+      "MemAvailable": 6435,
+      "SwapFree": 2020
+    },
+    "elapsed_seconds": 1039.1
+  },
+  "positive": {
+    "stage": "positive",
+    "peak_rss_mib": 4720.40625,
+    "memory_before": {
+      "MemAvailable": 6638,
+      "SwapFree": 2020
+    },
+    "memory_after": {
+      "MemAvailable": 6390,
+      "SwapFree": 2020
+    },
+    "elapsed_seconds": 165.76
+  }
+}

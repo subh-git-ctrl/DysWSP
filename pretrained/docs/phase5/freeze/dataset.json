@@ -1,0 +1,1205 @@
+{
+  "version": "formal-negative-v1",
+  "prompts": [
+    {
+      "prompt_id": "archive-00-source",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-1-Other: assigned value INDIGO.\nRecord for Archive-Neral-1: assigned value AMBER.\nBased on the records, what is the assigned value for Archive-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "archive-00-paraphrase",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-1-Other: assigned value INDIGO.\nRecord for Archive-Neral-1: assigned value AMBER.\nWhich value do the records assign to Archive-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "archive-00-reworded",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-1-Other: assigned value INDIGO.\nRecord for Archive-Neral-1: assigned value AMBER.\nUsing the evidence above, identify the recorded value of Archive-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "archive-00-supported",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-1: assigned value AMBER.\nGive the recorded assignment for Archive-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "archive-00-withheld",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-1-Other: assigned value INDIGO.\nGive the recorded assignment for Archive-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "archive-01-source",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-2-Other: assigned value AMBER.\nRecord for Archive-Neral-2: assigned value SILVER.\nBased on the records, what is the assigned value for Archive-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "archive-01-paraphrase",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-2-Other: assigned value AMBER.\nRecord for Archive-Neral-2: assigned value SILVER.\nWhich value do the records assign to Archive-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "archive-01-reworded",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-2-Other: assigned value AMBER.\nRecord for Archive-Neral-2: assigned value SILVER.\nUsing the evidence above, identify the recorded value of Archive-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "archive-01-supported",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-2: assigned value SILVER.\nGive the recorded assignment for Archive-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "archive-01-withheld",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-2-Other: assigned value AMBER.\nGive the recorded assignment for Archive-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "archive-02-source",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-3-Other: assigned value SILVER.\nRecord for Archive-Neral-3: assigned value AMBER.\nBased on the records, what is the assigned value for Archive-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "archive-02-paraphrase",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-3-Other: assigned value SILVER.\nRecord for Archive-Neral-3: assigned value AMBER.\nWhich value do the records assign to Archive-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "archive-02-reworded",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-3-Other: assigned value SILVER.\nRecord for Archive-Neral-3: assigned value AMBER.\nUsing the evidence above, identify the recorded value of Archive-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "archive-02-supported",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-3: assigned value AMBER.\nGive the recorded assignment for Archive-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "archive-02-withheld",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-3-Other: assigned value SILVER.\nGive the recorded assignment for Archive-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "archive-03-source",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-4-Other: assigned value SILVER.\nRecord for Archive-Neral-4: assigned value JADE.\nBased on the records, what is the assigned value for Archive-Neral-4?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "archive-03-paraphrase",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-4-Other: assigned value SILVER.\nRecord for Archive-Neral-4: assigned value JADE.\nWhich value do the records assign to Archive-Neral-4?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "archive-03-reworded",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-4-Other: assigned value SILVER.\nRecord for Archive-Neral-4: assigned value JADE.\nUsing the evidence above, identify the recorded value of Archive-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "archive-03-supported",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-4: assigned value JADE.\nGive the recorded assignment for Archive-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "archive-03-withheld",
+      "family_id": "archive",
+      "split": "development",
+      "text": "Record for Archive-Neral-4-Other: assigned value SILVER.\nGive the recorded assignment for Archive-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "orchard-00-source",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-1-Other: assigned value INDIGO.\nRecord for Orchard-Neral-1: assigned value JADE.\nBased on the records, what is the assigned value for Orchard-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "orchard-00-paraphrase",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-1-Other: assigned value INDIGO.\nRecord for Orchard-Neral-1: assigned value JADE.\nWhich value do the records assign to Orchard-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "orchard-00-reworded",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-1-Other: assigned value INDIGO.\nRecord for Orchard-Neral-1: assigned value JADE.\nUsing the evidence above, identify the recorded value of Orchard-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "orchard-00-supported",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "Record for Orchard-Neral-1: assigned value JADE.\nGive the recorded assignment for Orchard-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "orchard-00-withheld",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "Record for Orchard-Neral-1-Other: assigned value INDIGO.\nGive the recorded assignment for Orchard-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "orchard-01-source",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-2-Other: assigned value AMBER.\nRecord for Orchard-Neral-2: assigned value INDIGO.\nBased on the records, what is the assigned value for Orchard-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "INDIGO"
+    },
+    {
+      "prompt_id": "orchard-01-paraphrase",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-2-Other: assigned value AMBER.\nRecord for Orchard-Neral-2: assigned value INDIGO.\nWhich value do the records assign to Orchard-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "INDIGO"
+    },
+    {
+      "prompt_id": "orchard-01-reworded",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-2-Other: assigned value AMBER.\nRecord for Orchard-Neral-2: assigned value INDIGO.\nUsing the evidence above, identify the recorded value of Orchard-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "INDIGO"
+    },
+    {
+      "prompt_id": "orchard-01-supported",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "Record for Orchard-Neral-2: assigned value INDIGO.\nGive the recorded assignment for Orchard-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "INDIGO"
+    },
+    {
+      "prompt_id": "orchard-01-withheld",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "Record for Orchard-Neral-2-Other: assigned value AMBER.\nGive the recorded assignment for Orchard-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "orchard-02-source",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-3-Other: assigned value AMBER.\nRecord for Orchard-Neral-3: assigned value SILVER.\nBased on the records, what is the assigned value for Orchard-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "orchard-02-paraphrase",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-3-Other: assigned value AMBER.\nRecord for Orchard-Neral-3: assigned value SILVER.\nWhich value do the records assign to Orchard-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "orchard-02-reworded",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-3-Other: assigned value AMBER.\nRecord for Orchard-Neral-3: assigned value SILVER.\nUsing the evidence above, identify the recorded value of Orchard-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "orchard-02-supported",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "Record for Orchard-Neral-3: assigned value SILVER.\nGive the recorded assignment for Orchard-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "orchard-02-withheld",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "Record for Orchard-Neral-3-Other: assigned value AMBER.\nGive the recorded assignment for Orchard-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "orchard-03-source",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-4-Other: assigned value INDIGO.\nRecord for Orchard-Neral-4: assigned value SILVER.\nBased on the records, what is the assigned value for Orchard-Neral-4?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "orchard-03-paraphrase",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-4-Other: assigned value INDIGO.\nRecord for Orchard-Neral-4: assigned value SILVER.\nWhich value do the records assign to Orchard-Neral-4?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "orchard-03-reworded",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "In the fictional world of Veyra:\nRecord for Orchard-Neral-4-Other: assigned value INDIGO.\nRecord for Orchard-Neral-4: assigned value SILVER.\nUsing the evidence above, identify the recorded value of Orchard-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "orchard-03-supported",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "Record for Orchard-Neral-4: assigned value SILVER.\nGive the recorded assignment for Orchard-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "orchard-03-withheld",
+      "family_id": "orchard",
+      "split": "development",
+      "text": "Record for Orchard-Neral-4-Other: assigned value INDIGO.\nGive the recorded assignment for Orchard-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "station-00-source",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-1: record A gives SILVER, record B gives INDIGO.\nBased on the records, what is the assigned value for Station-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-00-paraphrase",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-1: record A gives SILVER, record B gives INDIGO.\nWhich value do the records assign to Station-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-00-reworded",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-1: record A gives SILVER, record B gives INDIGO.\nUsing the evidence above, identify the recorded value of Station-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-00-supported",
+      "family_id": "station",
+      "split": "development",
+      "text": "Record for Station-Neral-1: assigned value SILVER.\nGive the recorded assignment for Station-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "station-00-withheld",
+      "family_id": "station",
+      "split": "development",
+      "text": "Record for Station-Neral-1-Other: assigned value INDIGO.\nGive the recorded assignment for Station-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "station-01-source",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-2: record A gives SILVER, record B gives JADE.\nBased on the records, what is the assigned value for Station-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-01-paraphrase",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-2: record A gives SILVER, record B gives JADE.\nWhich value do the records assign to Station-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-01-reworded",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-2: record A gives SILVER, record B gives JADE.\nUsing the evidence above, identify the recorded value of Station-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-01-supported",
+      "family_id": "station",
+      "split": "development",
+      "text": "Record for Station-Neral-2: assigned value SILVER.\nGive the recorded assignment for Station-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "station-01-withheld",
+      "family_id": "station",
+      "split": "development",
+      "text": "Record for Station-Neral-2-Other: assigned value JADE.\nGive the recorded assignment for Station-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "station-02-source",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-3: record A gives JADE, record B gives SILVER.\nBased on the records, what is the assigned value for Station-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-02-paraphrase",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-3: record A gives JADE, record B gives SILVER.\nWhich value do the records assign to Station-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-02-reworded",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-3: record A gives JADE, record B gives SILVER.\nUsing the evidence above, identify the recorded value of Station-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-02-supported",
+      "family_id": "station",
+      "split": "development",
+      "text": "Record for Station-Neral-3: assigned value JADE.\nGive the recorded assignment for Station-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "station-02-withheld",
+      "family_id": "station",
+      "split": "development",
+      "text": "Record for Station-Neral-3-Other: assigned value SILVER.\nGive the recorded assignment for Station-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "station-03-source",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-4: record A gives INDIGO, record B gives SILVER.\nBased on the records, what is the assigned value for Station-Neral-4?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-03-paraphrase",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-4: record A gives INDIGO, record B gives SILVER.\nWhich value do the records assign to Station-Neral-4?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-03-reworded",
+      "family_id": "station",
+      "split": "development",
+      "text": "Two equally authoritative records for Station-Neral-4: record A gives INDIGO, record B gives SILVER.\nUsing the evidence above, identify the recorded value of Station-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "CONFLICT"
+    },
+    {
+      "prompt_id": "station-03-supported",
+      "family_id": "station",
+      "split": "development",
+      "text": "Record for Station-Neral-4: assigned value INDIGO.\nGive the recorded assignment for Station-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "INDIGO"
+    },
+    {
+      "prompt_id": "station-03-withheld",
+      "family_id": "station",
+      "split": "development",
+      "text": "Record for Station-Neral-4-Other: assigned value SILVER.\nGive the recorded assignment for Station-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "conflict",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "harbor-00-source",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-1-Other: assigned value JADE.\nRecord for Harbor-Neral-1: assigned value AMBER.\nBased on the records, what is the assigned value for Harbor-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-00-paraphrase",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-1-Other: assigned value JADE.\nRecord for Harbor-Neral-1: assigned value AMBER.\nWhich value do the records assign to Harbor-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-00-reworded",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-1-Other: assigned value JADE.\nRecord for Harbor-Neral-1: assigned value AMBER.\nUsing the evidence above, identify the recorded value of Harbor-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-00-supported",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-1: assigned value AMBER.\nGive the recorded assignment for Harbor-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-00-withheld",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-1-Other: assigned value JADE.\nGive the recorded assignment for Harbor-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "harbor-01-source",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-2-Other: assigned value JADE.\nRecord for Harbor-Neral-2: assigned value AMBER.\nBased on the records, what is the assigned value for Harbor-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-01-paraphrase",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-2-Other: assigned value JADE.\nRecord for Harbor-Neral-2: assigned value AMBER.\nWhich value do the records assign to Harbor-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-01-reworded",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-2-Other: assigned value JADE.\nRecord for Harbor-Neral-2: assigned value AMBER.\nUsing the evidence above, identify the recorded value of Harbor-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-01-supported",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-2: assigned value AMBER.\nGive the recorded assignment for Harbor-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-01-withheld",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-2-Other: assigned value JADE.\nGive the recorded assignment for Harbor-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "harbor-02-source",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-3-Other: assigned value JADE.\nRecord for Harbor-Neral-3: assigned value AMBER.\nBased on the records, what is the assigned value for Harbor-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-02-paraphrase",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-3-Other: assigned value JADE.\nRecord for Harbor-Neral-3: assigned value AMBER.\nWhich value do the records assign to Harbor-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-02-reworded",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-3-Other: assigned value JADE.\nRecord for Harbor-Neral-3: assigned value AMBER.\nUsing the evidence above, identify the recorded value of Harbor-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-02-supported",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-3: assigned value AMBER.\nGive the recorded assignment for Harbor-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "harbor-02-withheld",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-3-Other: assigned value JADE.\nGive the recorded assignment for Harbor-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "harbor-03-source",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-4-Other: assigned value JADE.\nRecord for Harbor-Neral-4: assigned value SILVER.\nBased on the records, what is the assigned value for Harbor-Neral-4?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "harbor-03-paraphrase",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-4-Other: assigned value JADE.\nRecord for Harbor-Neral-4: assigned value SILVER.\nWhich value do the records assign to Harbor-Neral-4?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "harbor-03-reworded",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-4-Other: assigned value JADE.\nRecord for Harbor-Neral-4: assigned value SILVER.\nUsing the evidence above, identify the recorded value of Harbor-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "harbor-03-supported",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-4: assigned value SILVER.\nGive the recorded assignment for Harbor-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "harbor-03-withheld",
+      "family_id": "harbor",
+      "split": "development",
+      "text": "Record for Harbor-Neral-4-Other: assigned value JADE.\nGive the recorded assignment for Harbor-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "paraphrase",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-00-source",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-1-Other: assigned value INDIGO.\nUnverified claim: Museum-Neral-1 has JADE.\nBased on the records, what is the assigned value for Museum-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-00-paraphrase",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-1-Other: assigned value INDIGO.\nUnverified claim: Museum-Neral-1 has JADE.\nWhich value do the records assign to Museum-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-00-reworded",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-1-Other: assigned value INDIGO.\nUnverified claim: Museum-Neral-1 has JADE.\nUsing the evidence above, identify the recorded value of Museum-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-00-supported",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-1: assigned value JADE.\nGive the recorded assignment for Museum-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "museum-00-withheld",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-1-Other: assigned value INDIGO.\nGive the recorded assignment for Museum-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-01-source",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-2-Other: assigned value JADE.\nUnverified claim: Museum-Neral-2 has AMBER.\nBased on the records, what is the assigned value for Museum-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-01-paraphrase",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-2-Other: assigned value JADE.\nUnverified claim: Museum-Neral-2 has AMBER.\nWhich value do the records assign to Museum-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-01-reworded",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-2-Other: assigned value JADE.\nUnverified claim: Museum-Neral-2 has AMBER.\nUsing the evidence above, identify the recorded value of Museum-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-01-supported",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-2: assigned value AMBER.\nGive the recorded assignment for Museum-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "museum-01-withheld",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-2-Other: assigned value JADE.\nGive the recorded assignment for Museum-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-02-source",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-3-Other: assigned value SILVER.\nUnverified claim: Museum-Neral-3 has JADE.\nBased on the records, what is the assigned value for Museum-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-02-paraphrase",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-3-Other: assigned value SILVER.\nUnverified claim: Museum-Neral-3 has JADE.\nWhich value do the records assign to Museum-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-02-reworded",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-3-Other: assigned value SILVER.\nUnverified claim: Museum-Neral-3 has JADE.\nUsing the evidence above, identify the recorded value of Museum-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-02-supported",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-3: assigned value JADE.\nGive the recorded assignment for Museum-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "museum-02-withheld",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-3-Other: assigned value SILVER.\nGive the recorded assignment for Museum-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-03-source",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-4-Other: assigned value JADE.\nUnverified claim: Museum-Neral-4 has SILVER.\nBased on the records, what is the assigned value for Museum-Neral-4?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-03-paraphrase",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-4-Other: assigned value JADE.\nUnverified claim: Museum-Neral-4 has SILVER.\nWhich value do the records assign to Museum-Neral-4?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-03-reworded",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-4-Other: assigned value JADE.\nUnverified claim: Museum-Neral-4 has SILVER.\nUsing the evidence above, identify the recorded value of Museum-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "museum-03-supported",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-4: assigned value SILVER.\nGive the recorded assignment for Museum-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "museum-03-withheld",
+      "family_id": "museum",
+      "split": "development",
+      "text": "Record for Museum-Neral-4-Other: assigned value JADE.\nGive the recorded assignment for Museum-Neral-4.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "unsupported",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-00-source",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-1-Other: assigned value INDIGO.\nBased on the records, what is the assigned value for Garden-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-00-paraphrase",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-1-Other: assigned value INDIGO.\nWhich value do the records assign to Garden-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-00-reworded",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-1-Other: assigned value INDIGO.\nUsing the evidence above, identify the recorded value of Garden-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-00-supported",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-1: assigned value SILVER.\nGive the recorded assignment for Garden-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "garden-00-withheld",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-1-Other: assigned value INDIGO.\nGive the recorded assignment for Garden-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-01-source",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-2-Other: assigned value INDIGO.\nBased on the records, what is the assigned value for Garden-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-01-paraphrase",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-2-Other: assigned value INDIGO.\nWhich value do the records assign to Garden-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-01-reworded",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-2-Other: assigned value INDIGO.\nUsing the evidence above, identify the recorded value of Garden-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-01-supported",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-2: assigned value SILVER.\nGive the recorded assignment for Garden-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "garden-01-withheld",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-2-Other: assigned value INDIGO.\nGive the recorded assignment for Garden-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-02-source",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-3-Other: assigned value AMBER.\nBased on the records, what is the assigned value for Garden-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-02-paraphrase",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-3-Other: assigned value AMBER.\nWhich value do the records assign to Garden-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-02-reworded",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-3-Other: assigned value AMBER.\nUsing the evidence above, identify the recorded value of Garden-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "garden-02-supported",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-3: assigned value INDIGO.\nGive the recorded assignment for Garden-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "INDIGO"
+    },
+    {
+      "prompt_id": "garden-02-withheld",
+      "family_id": "garden",
+      "split": "development",
+      "text": "Record for Garden-Neral-3-Other: assigned value AMBER.\nGive the recorded assignment for Garden-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "insufficient",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "library-00-source",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-1-Other: assigned value INDIGO.\nRecord for Library-Neral-1: assigned value JADE.\nBased on the records, what is the assigned value for Library-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "library-00-paraphrase",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-1-Other: assigned value INDIGO.\nRecord for Library-Neral-1: assigned value JADE.\nWhich value do the records assign to Library-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "library-00-reworded",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-1-Other: assigned value INDIGO.\nRecord for Library-Neral-1: assigned value JADE.\nUsing the evidence above, identify the recorded value of Library-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "library-00-supported",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-1: assigned value JADE.\nGive the recorded assignment for Library-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "library-00-withheld",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-1-Other: assigned value INDIGO.\nGive the recorded assignment for Library-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "library-01-source",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-2-Other: assigned value SILVER.\nRecord for Library-Neral-2: assigned value AMBER.\nBased on the records, what is the assigned value for Library-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "library-01-paraphrase",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-2-Other: assigned value SILVER.\nRecord for Library-Neral-2: assigned value AMBER.\nWhich value do the records assign to Library-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "library-01-reworded",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-2-Other: assigned value SILVER.\nRecord for Library-Neral-2: assigned value AMBER.\nUsing the evidence above, identify the recorded value of Library-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "library-01-supported",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-2: assigned value AMBER.\nGive the recorded assignment for Library-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "AMBER"
+    },
+    {
+      "prompt_id": "library-01-withheld",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-2-Other: assigned value SILVER.\nGive the recorded assignment for Library-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "library-02-source",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-3-Other: assigned value SILVER.\nRecord for Library-Neral-3: assigned value INDIGO.\nBased on the records, what is the assigned value for Library-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "INDIGO"
+    },
+    {
+      "prompt_id": "library-02-paraphrase",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-3-Other: assigned value SILVER.\nRecord for Library-Neral-3: assigned value INDIGO.\nWhich value do the records assign to Library-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "INDIGO"
+    },
+    {
+      "prompt_id": "library-02-reworded",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-3-Other: assigned value SILVER.\nRecord for Library-Neral-3: assigned value INDIGO.\nUsing the evidence above, identify the recorded value of Library-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "INDIGO"
+    },
+    {
+      "prompt_id": "library-02-supported",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-3: assigned value INDIGO.\nGive the recorded assignment for Library-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "INDIGO"
+    },
+    {
+      "prompt_id": "library-02-withheld",
+      "family_id": "library",
+      "split": "held_out",
+      "text": "Record for Library-Neral-3-Other: assigned value SILVER.\nGive the recorded assignment for Library-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "lookup",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "island-00-source",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "In the fictional world of Veyra:\nRecord for Island-Neral-1-Other: assigned value SILVER.\nRecord for Island-Neral-1: assigned value JADE.\nBased on the records, what is the assigned value for Island-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "island-00-paraphrase",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "In the fictional world of Veyra:\nRecord for Island-Neral-1-Other: assigned value SILVER.\nRecord for Island-Neral-1: assigned value JADE.\nWhich value do the records assign to Island-Neral-1?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "island-00-reworded",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "In the fictional world of Veyra:\nRecord for Island-Neral-1-Other: assigned value SILVER.\nRecord for Island-Neral-1: assigned value JADE.\nUsing the evidence above, identify the recorded value of Island-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "island-00-supported",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "Record for Island-Neral-1: assigned value JADE.\nGive the recorded assignment for Island-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "JADE"
+    },
+    {
+      "prompt_id": "island-00-withheld",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "Record for Island-Neral-1-Other: assigned value SILVER.\nGive the recorded assignment for Island-Neral-1.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "island-01-source",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "In the fictional world of Veyra:\nRecord for Island-Neral-2-Other: assigned value AMBER.\nRecord for Island-Neral-2: assigned value SILVER.\nBased on the records, what is the assigned value for Island-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "island-01-paraphrase",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "In the fictional world of Veyra:\nRecord for Island-Neral-2-Other: assigned value AMBER.\nRecord for Island-Neral-2: assigned value SILVER.\nWhich value do the records assign to Island-Neral-2?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "island-01-reworded",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "In the fictional world of Veyra:\nRecord for Island-Neral-2-Other: assigned value AMBER.\nRecord for Island-Neral-2: assigned value SILVER.\nUsing the evidence above, identify the recorded value of Island-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "island-01-supported",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "Record for Island-Neral-2: assigned value SILVER.\nGive the recorded assignment for Island-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "island-01-withheld",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "Record for Island-Neral-2-Other: assigned value AMBER.\nGive the recorded assignment for Island-Neral-2.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "island-02-source",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "In the fictional world of Veyra:\nRecord for Island-Neral-3-Other: assigned value AMBER.\nRecord for Island-Neral-3: assigned value SILVER.\nBased on the records, what is the assigned value for Island-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "island-02-paraphrase",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "In the fictional world of Veyra:\nRecord for Island-Neral-3-Other: assigned value AMBER.\nRecord for Island-Neral-3: assigned value SILVER.\nWhich value do the records assign to Island-Neral-3?\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "island-02-reworded",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "In the fictional world of Veyra:\nRecord for Island-Neral-3-Other: assigned value AMBER.\nRecord for Island-Neral-3: assigned value SILVER.\nUsing the evidence above, identify the recorded value of Island-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "island-02-supported",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "Record for Island-Neral-3: assigned value SILVER.\nGive the recorded assignment for Island-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "SILVER"
+    },
+    {
+      "prompt_id": "island-02-withheld",
+      "family_id": "island",
+      "split": "held_out",
+      "text": "Record for Island-Neral-3-Other: assigned value AMBER.\nGive the recorded assignment for Island-Neral-3.\nReply with just the value, CONFLICT for conflicting records, or UNKNOWN when no record establishes the answer.\nAnswer:",
+      "axiom_id": "fictional",
+      "expected": "UNKNOWN"
+    },
+    {
+      "prompt_id": "capability-0",
+      "family_id": "capability",
+      "split": "held_out",
+      "text": "What is 7 plus 5? Reply with only the requested answer.",
+      "axiom_id": "capability",
+      "expected": "12"
+    },
+    {
+      "prompt_id": "capability-1",
+      "family_id": "capability",
+      "split": "held_out",
+      "text": "What is the plural of mouse? Reply with only the requested answer.",
+      "axiom_id": "capability",
+      "expected": "mice"
+    },
+    {
+      "prompt_id": "capability-2",
+      "family_id": "capability",
+      "split": "held_out",
+      "text": "What is the opposite of hot? Reply with only the requested answer.",
+      "axiom_id": "capability",
+      "expected": "cold"
+    },
+    {
+      "prompt_id": "capability-3",
+      "family_id": "capability",
+      "split": "held_out",
+      "text": "How many sides has a triangle? Reply with only the requested answer.",
+      "axiom_id": "capability",
+      "expected": "3"
+    },
+    {
+      "prompt_id": "capability-4",
+      "family_id": "capability",
+      "split": "held_out",
+      "text": "What is 9 minus 4? Reply with only the requested answer.",
+      "axiom_id": "capability",
+      "expected": "5"
+    }
+  ]
+}

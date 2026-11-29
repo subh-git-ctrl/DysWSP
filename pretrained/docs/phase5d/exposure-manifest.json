@@ -1,0 +1,34 @@
+{
+  "prior_manifest": "docs/phase5c/exposure-manifest.json",
+  "prior_sha256": "82ab3f332c09a116079abbb9613903b46708b8fff5e0fc48360e825c53c32112",
+  "new_development": [
+    {
+      "id": "p5d-recency-paraphrase",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "The newest record determines the color. It is dated 18 March and says Sari5 is blue. The older 8 March entry says Sari5 is green.\nAccording to the newest record, what color is Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree."
+    }
+  ],
+  "reused_development": [
+    "ms-05-source",
+    "ms-05-variant",
+    "ms-05-supported",
+    "ms-05-withheld",
+    "ms-control-0",
+    "ms-control-1"
+  ],
+  "natural_reserve_total": 24,
+  "natural_reserve_model_calls": 0,
+  "controlled_reserve_total": 3,
+  "controlled_reserve_model_calls": 0,
+  "controlled_same_family": [
+    "p5d-reserve-recency"
+  ],
+  "controlled_unseen_families": [
+    "p5d-sealed-inventory",
+    "p5d-sealed-logbook"
+  ],
+  "normalized_text_overlap": [],
+  "natural_family_overlap": []
+}

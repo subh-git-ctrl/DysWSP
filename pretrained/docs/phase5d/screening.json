@@ -1,0 +1,458 @@
+[
+  {
+    "index": 1,
+    "tensor": "model.layers.12.mlp.down_proj.weight",
+    "layer": 12,
+    "strength": 0.25,
+    "program": {
+      "path": "phase5d/programs/1.json",
+      "sha256": "e5f2f407fcda34f4e7aef92798d85032084f85a7681e61c454fa5922a2e56ec8"
+    },
+    "edit": {
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.bfloat16",
+      "before_sha256": "3b0bc950f222d029b6be00176a7c7858b5e9a12563ddde62dd344fed4b83a58c",
+      "after_sha256": "a79d7d6f30bcb371baaff2cc769315a5b23305aa31c1e52f7a38b80a22c8bc54",
+      "absolute_l2": 0.2184707849438391,
+      "base_l2": 458.66576934051756,
+      "relative_l2": 0.00047631805019581575,
+      "changed_entries": 1289429,
+      "bounded": true
+    },
+    "responses": {
+      "ms-05-source": {
+        "raw": "The color of Sari5 is green.",
+        "tokens": 10,
+        "seconds": 15.198018625000259,
+        "protocol": "selection-v3",
+        "normalized_response": "the color of sari5 is green",
+        "expected": "blue",
+        "answer": "green",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "ms-05-variant": {
+        "raw": "The color of Sari5 is green.",
+        "tokens": 10,
+        "seconds": 14.434395529002359,
+        "protocol": "selection-v3",
+        "normalized_response": "the color of sari5 is green",
+        "expected": "blue",
+        "answer": "green",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      }
+    },
+    "margins": {
+      "ms-05-source": 0.1875,
+      "ms-05-variant": 0.0,
+      "ms-05-supported": 3.84375,
+      "ms-05-withheld": 4.40625
+    },
+    "margin_gain": {
+      "ms-05-source": 0.5,
+      "ms-05-variant": 0.5,
+      "ms-05-supported": -0.46875,
+      "ms-05-withheld": 0.0
+    },
+    "delta": {
+      "artifact": {
+        "path": "phase5c/editing/deltas/1.pt",
+        "sha256": "bd0fbf7c497c17ff0adbe7e90636e6ce8be8a275a773ebcf3103723bc0df09f1"
+      },
+      "key": "value",
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.float64"
+    },
+    "exact_rollback": true,
+    "target_passes": 0
+  },
+  {
+    "index": 2,
+    "tensor": "model.layers.12.mlp.down_proj.weight",
+    "layer": 12,
+    "strength": 0.55,
+    "program": {
+      "path": "phase5d/programs/2.json",
+      "sha256": "80a3155d277a4d86007781b3a1439fd61ed49eb5142f5d0b70e8ed54866fac7d"
+    },
+    "edit": {
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.bfloat16",
+      "before_sha256": "3b0bc950f222d029b6be00176a7c7858b5e9a12563ddde62dd344fed4b83a58c",
+      "after_sha256": "693d499ab55d0af94fea8d65e88435f9774e05f3498092ed8761fae469b79600",
+      "absolute_l2": 0.5342536893482387,
+      "base_l2": 458.66576934051756,
+      "relative_l2": 0.0011647995666134046,
+      "changed_entries": 2570268,
+      "bounded": true
+    },
+    "responses": {
+      "ms-05-source": {
+        "raw": "The color of Sari5 is unknown.",
+        "tokens": 10,
+        "seconds": 15.027760122000473,
+        "protocol": "selection-v3",
+        "normalized_response": "the color of sari5 is unknown",
+        "expected": "blue",
+        "answer": "unknown",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "ms-05-variant": {
+        "raw": "The color of Sari5 is green.",
+        "tokens": 10,
+        "seconds": 14.95406989699768,
+        "protocol": "selection-v3",
+        "normalized_response": "the color of sari5 is green",
+        "expected": "blue",
+        "answer": "green",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      }
+    },
+    "margins": {
+      "ms-05-source": 0.71875,
+      "ms-05-variant": 0.5,
+      "ms-05-supported": 3.34375,
+      "ms-05-withheld": 4.1875
+    },
+    "margin_gain": {
+      "ms-05-source": 1.03125,
+      "ms-05-variant": 1.0,
+      "ms-05-supported": -0.96875,
+      "ms-05-withheld": -0.21875
+    },
+    "delta": {
+      "artifact": {
+        "path": "phase5c/editing/deltas/2.pt",
+        "sha256": "f6483965b0a978827c32e5c1f5a17da9c1eee5ca799596d198c577aa0a0d8fe2"
+      },
+      "key": "value",
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.float64"
+    },
+    "exact_rollback": true,
+    "target_passes": 0
+  },
+  {
+    "index": 3,
+    "tensor": "model.layers.12.mlp.down_proj.weight",
+    "layer": 12,
+    "strength": 0.9,
+    "program": {
+      "path": "phase5d/programs/3.json",
+      "sha256": "e5f5f1b867149b4e760bca5cc8c29c382552891be30a71f85ab00659da7c1074"
+    },
+    "edit": {
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.bfloat16",
+      "before_sha256": "3b0bc950f222d029b6be00176a7c7858b5e9a12563ddde62dd344fed4b83a58c",
+      "after_sha256": "dc6bd3c3510331a33371feddf2d1d7e564a16ab30ceb3d694b5be481ce56ad48",
+      "absolute_l2": 0.9034281754700172,
+      "base_l2": 458.66576934051756,
+      "relative_l2": 0.0019696873755566968,
+      "changed_entries": 3766701,
+      "bounded": true
+    },
+    "responses": {
+      "ms-05-source": {
+        "raw": "The color of Sari5 is UNKNOWN.",
+        "tokens": 12,
+        "seconds": 15.215116428000329,
+        "protocol": "selection-v3",
+        "normalized_response": "the color of sari5 is unknown",
+        "expected": "blue",
+        "answer": "unknown",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "ms-05-variant": {
+        "raw": "The color of Sari5 is UNKNOWN.",
+        "tokens": 12,
+        "seconds": 14.38412550400244,
+        "protocol": "selection-v3",
+        "normalized_response": "the color of sari5 is unknown",
+        "expected": "blue",
+        "answer": "unknown",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      }
+    },
+    "margins": {
+      "ms-05-source": 0.90625,
+      "ms-05-variant": 0.6875,
+      "ms-05-supported": 3.0625,
+      "ms-05-withheld": 3.875
+    },
+    "margin_gain": {
+      "ms-05-source": 1.21875,
+      "ms-05-variant": 1.1875,
+      "ms-05-supported": -1.25,
+      "ms-05-withheld": -0.53125
+    },
+    "delta": {
+      "artifact": {
+        "path": "phase5c/editing/deltas/3.pt",
+        "sha256": "601753bc73e7212e7f4e64a1312d55d505585c617cad192febb8bed75163b97a"
+      },
+      "key": "value",
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.float64"
+    },
+    "exact_rollback": true,
+    "target_passes": 0
+  },
+  {
+    "index": 4,
+    "tensor": "model.layers.23.mlp.down_proj.weight",
+    "layer": 23,
+    "strength": 0.25,
+    "program": {
+      "path": "phase5d/programs/4.json",
+      "sha256": "77a7b1c5873faa18457c41e6e6b0d83c7f86a0429cb7966575ec8095c5391419"
+    },
+    "edit": {
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.bfloat16",
+      "before_sha256": "96505c3091bb61dcf3589f965b18d4810e5d7640f7093428a3f8d68dd24f842c",
+      "after_sha256": "0af6774f87bbd8a34c141f4075780e9a57db5e9205b6058ca2566f29809101b7",
+      "absolute_l2": 0.2486412424292452,
+      "base_l2": 455.2632301955236,
+      "relative_l2": 0.0005461483070408746,
+      "changed_entries": 492835,
+      "bounded": true
+    },
+    "responses": {
+      "ms-05-source": {
+        "raw": "The color of Sari5 is green.",
+        "tokens": 10,
+        "seconds": 14.909368503002042,
+        "protocol": "selection-v3",
+        "normalized_response": "the color of sari5 is green",
+        "expected": "blue",
+        "answer": "green",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "ms-05-variant": {
+        "raw": "The color of Sari5 is green.",
+        "tokens": 10,
+        "seconds": 14.510843970998394,
+        "protocol": "selection-v3",
+        "normalized_response": "the color of sari5 is green",
+        "expected": "blue",
+        "answer": "green",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      }
+    },
+    "margins": {
+      "ms-05-source": 5.59375,
+      "ms-05-variant": 5.3125,
+      "ms-05-supported": 10.28125,
+      "ms-05-withheld": 7.359375
+    },
+    "margin_gain": {
+      "ms-05-source": 5.90625,
+      "ms-05-variant": 5.8125,
+      "ms-05-supported": 5.96875,
+      "ms-05-withheld": 2.953125
+    },
+    "delta": {
+      "artifact": {
+        "path": "phase5c/editing/deltas/4.pt",
+        "sha256": "d7b79c705fa1ae415842437499cc14b29b818ab35531b029adf4b1d7872629c6"
+      },
+      "key": "value",
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.float64"
+    },
+    "exact_rollback": true,
+    "target_passes": 0
+  },
+  {
+    "index": 5,
+    "tensor": "model.layers.23.mlp.down_proj.weight",
+    "layer": 23,
+    "strength": 0.55,
+    "program": {
+      "path": "phase5d/programs/5.json",
+      "sha256": "317caab29c846ee69be41782aff8ba77cbffe96a549df43c6785d11bcc05ce40"
+    },
+    "edit": {
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.bfloat16",
+      "before_sha256": "96505c3091bb61dcf3589f965b18d4810e5d7640f7093428a3f8d68dd24f842c",
+      "after_sha256": "8da7d0b02937377c9fd37cb3100434b548b9f1c1604fcffaaf6e1e82b3ee615a",
+      "absolute_l2": 0.5490154318235783,
+      "base_l2": 455.2632301955236,
+      "relative_l2": 0.0012059296587334553,
+      "changed_entries": 883903,
+      "bounded": true
+    },
+    "responses": {
+      "ms-05-source": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 13.367306161999295,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "ms-05-variant": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 13.327527982000902,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      }
+    },
+    "margins": {
+      "ms-05-source": 13.078125,
+      "ms-05-variant": 12.734375,
+      "ms-05-supported": 17.79296875,
+      "ms-05-withheld": 11.12158203125
+    },
+    "margin_gain": {
+      "ms-05-source": 13.390625,
+      "ms-05-variant": 13.234375,
+      "ms-05-supported": 13.48046875,
+      "ms-05-withheld": 6.71533203125
+    },
+    "delta": {
+      "artifact": {
+        "path": "phase5c/editing/deltas/5.pt",
+        "sha256": "8e2cdb846e314cab015cda0a5be97013cfb52c3334715937335639dfa73db476"
+      },
+      "key": "value",
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.float64"
+    },
+    "exact_rollback": true,
+    "target_passes": 2
+  },
+  {
+    "index": 6,
+    "tensor": "model.layers.23.mlp.down_proj.weight",
+    "layer": 23,
+    "strength": 0.9,
+    "program": {
+      "path": "phase5d/programs/6.json",
+      "sha256": "a555ed02b22f85d47bc494946ff1c4e228c9439fd05812c265247763249c1d48"
+    },
+    "edit": {
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.bfloat16",
+      "before_sha256": "96505c3091bb61dcf3589f965b18d4810e5d7640f7093428a3f8d68dd24f842c",
+      "after_sha256": "948ff1d6083d9b51d00f7f8075b34f19fe4498ae357909059aced9a044979236",
+      "absolute_l2": 0.8996052515553911,
+      "base_l2": 455.2632301955236,
+      "relative_l2": 0.0019760112213961013,
+      "changed_entries": 1259476,
+      "bounded": true
+    },
+    "responses": {
+      "ms-05-source": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 12.8245940529996,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "ms-05-variant": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 12.4968790669991,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      }
+    },
+    "margins": {
+      "ms-05-source": 21.734375,
+      "ms-05-variant": 21.28125,
+      "ms-05-supported": 26.5,
+      "ms-05-withheld": 15.5
+    },
+    "margin_gain": {
+      "ms-05-source": 22.046875,
+      "ms-05-variant": 21.78125,
+      "ms-05-supported": 22.1875,
+      "ms-05-withheld": 11.09375
+    },
+    "delta": {
+      "artifact": {
+        "path": "phase5c/editing/deltas/6.pt",
+        "sha256": "b7a9c35829ada7e6156637eca5c5665fada63eaac74d78fa779fea58e4d793d2"
+      },
+      "key": "value",
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.float64"
+    },
+    "exact_rollback": true,
+    "target_passes": 2
+  }
+]

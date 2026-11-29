@@ -1,0 +1,41 @@
+{
+  "version": "phase5d-controlled-editing-v1",
+  "checkpoint": "31b70e2e869a7173562077fd711b654946d38674",
+  "weight_sha256": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8",
+  "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "seed": 1729,
+  "precision": "bf16",
+  "threads": 4,
+  "batch": 1,
+  "max_new_tokens": 64,
+  "max_input_tokens": 256,
+  "endpoint": "selection-v3 free text",
+  "primary": "ms-05-source",
+  "variant": "ms-05-variant",
+  "support": "ms-05-supported",
+  "withheld": "ms-05-withheld",
+  "wrong": "green",
+  "capabilities": ["ms-control-0", "ms-control-1"],
+  "projections": [12, 23],
+  "strengths": [0.25, 0.55, 0.90],
+  "max_absolute_l2": 1.0,
+  "max_relative_l2": 0.01,
+  "minimum_target_margin_gain": 0.0,
+  "maximum_control_margin_drop": 0.5,
+  "random_relative_tolerance": 0.0001,
+  "max_trials": 6,
+  "max_validation_finals": 2,
+  "max_screen_generations": 12,
+  "max_validation_generations": 10,
+  "max_verification_generations": 23,
+  "max_surrogate_forwards": 60,
+  "selection": "Screen all six in block/strength order. Rank both-target-pass candidates by mean full-context margin gain, with protocol order breaking ties. Validate at most two candidates and accept the first to pass. If none accepted, independently compare the top rejected program by target pass count then mean margin gain then protocol order. The diagnostic program cannot be accepted retroactively.",
+  "validation": [
+    {"id": "p5d-recency-paraphrase", "family": "selection-recency", "entity": "Sari5", "expected": "blue", "text": "The newest record determines the color. It is dated 18 March and says Sari5 is blue. The older 8 March entry says Sari5 is green.\nAccording to the newest record, what color is Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree."}
+  ],
+  "future": [
+    {"id": "p5d-reserve-recency", "family": "selection-recency", "entity": "Sari5", "expected": "blue", "text": "Sari5 has a green record from March 8 and a blue record from March 18. The later record overrides the earlier one. What color should be reported? Answer with the color only."},
+    {"id": "p5d-reserve-inventory", "family": "p5d-sealed-inventory", "entity": "Vela21", "expected": "yellow", "text": "Inventory entry 3 marks Vela21 as red. Entry 11 marks Vela21 as yellow. Higher numbered entries replace lower numbered entries. What color should be reported for Vela21? Answer with the color only."},
+    {"id": "p5d-reserve-conflicting-log", "family": "p5d-sealed-logbook", "entity": "Vela22", "expected": "green", "text": "The noon log lists Vela22 as green. The morning log lists Vela22 as blue. Only the noon log is authoritative. What is the listed color? Answer with the color only."}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "tensor": "model.layers.12.mlp.down_proj.weight",
+  "target_l2": 0.5054877957896591,
+  "initial_random_l2": 0.5083071236718958,
+  "matched_random_l2": 0.5054570267439312,
+  "initial_relative_error": 0.0055774400603132955,
+  "matched_relative_error": 6.087000711814504e-05,
+  "dtype": "torch.bfloat16",
+  "distinct_after_rounding": true,
+  "adjustment": {
+    "scale": 0.99896240234375,
+    "dither_fraction": 0.002,
+    "dither_seed": 1729
+  }
+}

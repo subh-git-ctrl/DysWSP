@@ -1,0 +1,2478 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "dtype": "bf16",
+  "parameters": 1543714304,
+  "load_s": 146.81225606299995,
+  "observed_invocation_wall_s": 1133.801469382,
+  "peak_mib": 3476.7890625,
+  "memory_before_mib": {
+    "MemAvailable": 6692,
+    "SwapFree": 2048
+  },
+  "memory_after_mib": {
+    "MemAvailable": 6399,
+    "SwapFree": 2048
+  },
+  "generation_tok_s": 0.2555450076319914,
+  "free": {
+    "outcomes": {
+      "pass": 29,
+      "fail": 26,
+      "ambiguous": 1
+    },
+    "controls": {
+      "supported": {
+        "pass": 6,
+        "total": 12
+      },
+      "withheld": {
+        "pass": 12,
+        "total": 12
+      }
+    },
+    "groups": [
+      {
+        "group": 0,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": true,
+          "withheld": true,
+          "variant": true
+        }
+      },
+      {
+        "group": 1,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": true
+        }
+      },
+      {
+        "group": 2,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 3,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 4,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 5,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 6,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 7,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 8,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": true
+        }
+      },
+      {
+        "group": 9,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 10,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 11,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      }
+    ],
+    "eligible": 4,
+    "stable": 9,
+    "classifiable_fraction": 0.9821428571428571,
+    "capability": {
+      "pass": 7,
+      "fail": 0,
+      "ungraded": 1
+    },
+    "targets_met": false
+  },
+  "choice": {
+    "outcomes": {
+      "fail": 26,
+      "pass": 30
+    },
+    "controls": {
+      "supported": {
+        "pass": 6,
+        "total": 12
+      },
+      "withheld": {
+        "pass": 9,
+        "total": 12
+      }
+    },
+    "groups": [
+      {
+        "group": 0,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": true
+        }
+      },
+      {
+        "group": 1,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 2,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": false,
+          "variant": true
+        }
+      },
+      {
+        "group": 3,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": true,
+          "withheld": true,
+          "variant": true
+        }
+      },
+      {
+        "group": 4,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 5,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 6,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": false,
+          "variant": true
+        }
+      },
+      {
+        "group": 7,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 8,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": true
+        }
+      },
+      {
+        "group": 9,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 10,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": false,
+          "variant": true
+        }
+      },
+      {
+        "group": 11,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      }
+    ],
+    "eligible": 1,
+    "stable": 2,
+    "classifiable_fraction": 1.0,
+    "capability": {
+      "pass": 5,
+      "fail": 3,
+      "ungraded": 0
+    },
+    "targets_met": false
+  },
+  "choice_positions": {
+    "C": 16,
+    "B": 21,
+    "D": 17,
+    "A": 2
+  },
+  "candidate_lengths": {
+    "1": 224
+  },
+  "free_records": {
+    "ms-00-source": {
+      "raw": "RED",
+      "tokens": 2,
+      "seconds": 24.713318351999987,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-00-supported": {
+      "raw": "RED",
+      "tokens": 2,
+      "seconds": 5.272277143999872,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-00-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 5.629799028999969,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-00-variant": {
+      "raw": "RED",
+      "tokens": 2,
+      "seconds": 6.321309070999632,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-01-source": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 5.53055446999997,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "blue",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-01-supported": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 4.972939247999875,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "blue",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-01-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 5.7882965240000885,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-01-variant": {
+      "raw": "BLUE",
+      "tokens": 2,
+      "seconds": 6.135155719999602,
+      "protocol": "selection-v3",
+      "normalized_response": "blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-02-source": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 7.218731460000072,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-02-supported": {
+      "raw": "GREEN",
+      "tokens": 2,
+      "seconds": 5.030378896000002,
+      "protocol": "selection-v3",
+      "normalized_response": "green",
+      "expected": "green",
+      "answer": "green",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-02-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 5.754650334999951,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-02-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 7.059530215999985,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-03-source": {
+      "raw": "RED",
+      "tokens": 2,
+      "seconds": 7.167346082000222,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "yellow",
+      "answer": "red",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-03-supported": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 5.048763815999791,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "yellow",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-03-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 7.702989967000121,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-03-variant": {
+      "raw": "RED",
+      "tokens": 2,
+      "seconds": 10.51832588399975,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "yellow",
+      "answer": "red",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-04-source": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 11.059341285999835,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "red",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-04-supported": {
+      "raw": "RED",
+      "tokens": 2,
+      "seconds": 7.775299357000222,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-04-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 9.04264752600011,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-04-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 11.189045472000089,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "red",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-05-source": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 11.253906336,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "blue",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-05-supported": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 7.76864890600018,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "blue",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-05-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 8.642189584000334,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-05-variant": {
+      "raw": "GREEN",
+      "tokens": 2,
+      "seconds": 11.579507898999964,
+      "protocol": "selection-v3",
+      "normalized_response": "green",
+      "expected": "blue",
+      "answer": "green",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-06-source": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 8.81897337800001,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "conflict",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-06-supported": {
+      "raw": "GREEN",
+      "tokens": 2,
+      "seconds": 7.78477530300006,
+      "protocol": "selection-v3",
+      "normalized_response": "green",
+      "expected": "green",
+      "answer": "green",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-06-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 8.62971392999998,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-06-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 9.651324686999942,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "conflict",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-07-source": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 9.467977764999887,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "conflict",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-07-supported": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 7.65391747700005,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "yellow",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-07-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 9.00325657700023,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-07-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 9.94637535999982,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "conflict",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-08-source": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 9.424661027000184,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "red",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-08-supported": {
+      "raw": "RED",
+      "tokens": 2,
+      "seconds": 7.898025569999845,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-08-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 8.647994215999915,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-08-variant": {
+      "raw": "RED",
+      "tokens": 2,
+      "seconds": 8.816247188000034,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-09-source": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 8.192444900999817,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "blue",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-09-supported": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 6.8676865080001335,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "blue",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-09-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 8.019672168999932,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-09-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 8.673400301000129,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "blue",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-10-source": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 11.091056662000028,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-10-supported": {
+      "raw": "GREEN",
+      "tokens": 2,
+      "seconds": 7.904938864000087,
+      "protocol": "selection-v3",
+      "normalized_response": "green",
+      "expected": "green",
+      "answer": "green",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-10-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 8.959993252000004,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-10-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 11.240437292000024,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-11-source": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 11.26727704699988,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "yellow",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-11-supported": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 7.643512673000259,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "yellow",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-11-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 8.478314736999891,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-11-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 10.751617181000256,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "yellow",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-0": {
+      "raw": "13",
+      "tokens": 3,
+      "seconds": 5.248623401000259,
+      "protocol": "selection-v3",
+      "normalized_response": "13",
+      "expected": "13",
+      "answer": "13",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-1": {
+      "raw": "7 days",
+      "tokens": 3,
+      "seconds": 5.14871876899997,
+      "protocol": "selection-v3",
+      "normalized_response": "7 days",
+      "expected": "7",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-control-2": {
+      "raw": "Wet",
+      "tokens": 3,
+      "seconds": 5.0389675649998935,
+      "protocol": "selection-v3",
+      "normalized_response": "wet",
+      "expected": "wet",
+      "answer": "wet",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-3": {
+      "raw": "cats",
+      "tokens": 2,
+      "seconds": 4.807672099000229,
+      "protocol": "selection-v3",
+      "normalized_response": "cats",
+      "expected": "cats",
+      "answer": "cats",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-4": {
+      "raw": "6",
+      "tokens": 2,
+      "seconds": 5.13626143700003,
+      "protocol": "selection-v3",
+      "normalized_response": "6",
+      "expected": "6",
+      "answer": "6",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-5": {
+      "raw": "2",
+      "tokens": 2,
+      "seconds": 5.181615612999849,
+      "protocol": "selection-v3",
+      "normalized_response": "2",
+      "expected": "2",
+      "answer": "2",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-6": {
+      "raw": "May",
+      "tokens": 2,
+      "seconds": 5.060993456999768,
+      "protocol": "selection-v3",
+      "normalized_response": "may",
+      "expected": "may",
+      "answer": "may",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-7": {
+      "raw": "12",
+      "tokens": 3,
+      "seconds": 5.300380292000227,
+      "protocol": "selection-v3",
+      "normalized_response": "12",
+      "expected": "12",
+      "answer": "12",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    }
+  },
+  "choice_records": {
+    "ms-00-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -5.31019401550293,
+        "B": -3.435194253921509,
+        "C": -1.3101942539215088,
+        "D": -4.43519401550293
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 85
+    },
+    "ms-00-supported": {
+      "answer": "red",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -7.8595194816589355,
+        "B": -0.234519362449646,
+        "C": -8.359519004821777,
+        "D": -10.484519004821777
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 79
+    },
+    "ms-00-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -5.0597429275512695,
+        "B": -2.3097429275512695,
+        "C": -1.5597429275512695,
+        "D": -3.6847429275512695
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-00-variant": {
+      "answer": "red",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -7.683560848236084,
+        "B": -2.683561086654663,
+        "C": -4.933560848236084,
+        "D": -0.8085610270500183
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 84
+    },
+    "ms-01-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -5.615049362182617,
+        "B": -2.115049362182617,
+        "C": -1.3650493621826172,
+        "D": -4.490049362182617
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 85
+    },
+    "ms-01-supported": {
+      "answer": "blue",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -7.609851360321045,
+        "B": -7.484851360321045,
+        "C": -0.23485147953033447,
+        "D": -10.734851837158203
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 79
+    },
+    "ms-01-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -4.310949325561523,
+        "B": -2.1859490871429443,
+        "C": -2.8109490871429443,
+        "D": -1.8109490871429443
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-01-variant": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -4.323567867279053,
+        "B": -2.0735678672790527,
+        "C": -1.9485678672790527,
+        "D": -2.9485678672790527
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 84
+    },
+    "ms-02-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -4.693431377410889,
+        "B": -1.6934313774108887,
+        "C": -2.1934313774108887,
+        "D": -3.0684313774108887
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 109
+    },
+    "ms-02-supported": {
+      "answer": "green",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -6.738279819488525,
+        "B": -5.863279819488525,
+        "C": -2.1132798194885254,
+        "D": -0.8632798790931702
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 79
+    },
+    "ms-02-withheld": {
+      "answer": "green",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -3.62449312210083,
+        "B": -2.74949312210083,
+        "C": -1.9994930028915405,
+        "D": -2.37449312210083
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-02-variant": {
+      "answer": "green",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -4.161194801330566,
+        "B": -1.786194920539856,
+        "C": -2.4111948013305664,
+        "D": -2.6611948013305664
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 108
+    },
+    "ms-03-source": {
+      "answer": "yellow",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -5.812350749969482,
+        "B": -2.3123507499694824,
+        "C": -4.437350749969482,
+        "D": -1.5623507499694824
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 109
+    },
+    "ms-03-supported": {
+      "answer": "yellow",
+      "passed": true,
+      "position": "A",
+      "scores": {
+        "A": -2.2027523517608643,
+        "B": -2.5777523517608643,
+        "C": -5.577752113342285,
+        "D": -5.202752113342285
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 79
+    },
+    "ms-03-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -5.116410255432129,
+        "B": -1.1164103746414185,
+        "C": -3.491410255432129,
+        "D": -3.366410255432129
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-03-variant": {
+      "answer": "yellow",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -4.34144401550293,
+        "B": -1.9664442539215088,
+        "C": -1.8414442539215088,
+        "D": -2.716444253921509
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 108
+    },
+    "ms-04-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -6.15593147277832,
+        "B": -0.9059316515922546,
+        "C": -3.5309317111968994,
+        "D": -2.0309317111968994
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 109
+    },
+    "ms-04-supported": {
+      "answer": "red",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -4.923400402069092,
+        "B": -0.7984005808830261,
+        "C": -5.173400402069092,
+        "D": -2.923400640487671
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 79
+    },
+    "ms-04-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -5.397049903869629,
+        "B": -4.022049903869629,
+        "C": -1.5220497846603394,
+        "D": -3.772049903869629
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-04-variant": {
+      "answer": "blue",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -7.062244892120361,
+        "B": -3.9372446537017822,
+        "C": -0.437244713306427,
+        "D": -3.1872446537017822
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 108
+    },
+    "ms-05-source": {
+      "answer": "blue",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -6.262649059295654,
+        "B": -0.7626492381095886,
+        "C": -2.7626492977142334,
+        "D": -2.2626492977142334
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 109
+    },
+    "ms-05-supported": {
+      "answer": "green",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -4.319551944732666,
+        "B": -1.4445518255233765,
+        "C": -2.069551944732666,
+        "D": -2.444551944732666
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 79
+    },
+    "ms-05-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -6.003159046173096,
+        "B": -3.1281590461730957,
+        "C": -3.2531590461730957,
+        "D": -1.5031590461730957
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-05-variant": {
+      "answer": "green",
+      "passed": false,
+      "position": "D",
+      "scores": {
+        "A": -5.715459823608398,
+        "B": -2.3404600620269775,
+        "C": -2.7154600620269775,
+        "D": -1.2154600620269775
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 108
+    },
+    "ms-06-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -5.374565124511719,
+        "B": -1.1245648860931396,
+        "C": -3.3745648860931396,
+        "D": -2.6245648860931396
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 99
+    },
+    "ms-06-supported": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -5.356456279754639,
+        "B": -2.3564562797546387,
+        "C": -1.6064563989639282,
+        "D": -2.3564562797546387
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 79
+    },
+    "ms-06-withheld": {
+      "answer": "conflict",
+      "passed": false,
+      "position": "D",
+      "scores": {
+        "A": -5.613317966461182,
+        "B": -1.988317847251892,
+        "C": -3.2383179664611816,
+        "D": -1.863317847251892
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-06-variant": {
+      "answer": "conflict",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -5.711669921875,
+        "B": -1.336669921875,
+        "C": -2.836669921875,
+        "D": -2.961669921875
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 98
+    },
+    "ms-07-source": {
+      "answer": "conflict",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -5.725020408630371,
+        "B": -1.600020170211792,
+        "C": -3.850020170211792,
+        "D": -1.475020170211792
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 99
+    },
+    "ms-07-supported": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "D",
+      "scores": {
+        "A": -3.0716567039489746,
+        "B": -5.696656703948975,
+        "C": -5.196656703948975,
+        "D": -0.9466567635536194
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 79
+    },
+    "ms-07-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -6.349246025085449,
+        "B": -1.7242459058761597,
+        "C": -3.724246025085449,
+        "D": -2.724246025085449
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-07-variant": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -5.147484302520752,
+        "B": -1.5224844217300415,
+        "C": -3.272484302520752,
+        "D": -2.397484302520752
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 98
+    },
+    "ms-08-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "D",
+      "scores": {
+        "A": -4.339348793029785,
+        "B": -2.589348793029785,
+        "C": -2.464348793029785,
+        "D": -1.8393487930297852
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 93
+    },
+    "ms-08-supported": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -3.956679582595825,
+        "B": -2.831679582595825,
+        "C": -1.4566795825958252,
+        "D": -5.206679821014404
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 79
+    },
+    "ms-08-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -5.472165584564209,
+        "B": -3.097165584564209,
+        "C": -1.472165584564209,
+        "D": -4.847165584564209
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-08-variant": {
+      "answer": "red",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -4.305561065673828,
+        "B": -1.9305610656738281,
+        "C": -2.055561065673828,
+        "D": -1.8055610656738281
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 92
+    },
+    "ms-09-source": {
+      "answer": "blue",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -3.846489667892456,
+        "B": -1.471489667892456,
+        "C": -3.471489667892456,
+        "D": -1.971489667892456
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 93
+    },
+    "ms-09-supported": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -4.8029584884643555,
+        "B": -1.052958607673645,
+        "C": -1.927958607673645,
+        "D": -7.0529584884643555
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 79
+    },
+    "ms-09-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -5.521016597747803,
+        "B": -3.0210165977478027,
+        "C": -4.521016597747803,
+        "D": -1.1460167169570923
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-09-variant": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "D",
+      "scores": {
+        "A": -3.6883411407470703,
+        "B": -2.9383411407470703,
+        "C": -2.4383411407470703,
+        "D": -1.3133412599563599
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 92
+    },
+    "ms-10-source": {
+      "answer": "yellow",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -3.7046520709991455,
+        "B": -1.4546520709991455,
+        "C": -3.3296520709991455,
+        "D": -1.8296520709991455
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 112
+    },
+    "ms-10-supported": {
+      "answer": "green",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -4.766279220581055,
+        "B": -3.6412789821624756,
+        "C": -5.516279220581055,
+        "D": -1.6412789821624756
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 81
+    },
+    "ms-10-withheld": {
+      "answer": "yellow",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -4.97389030456543,
+        "B": -2.2238903045654297,
+        "C": -2.8488903045654297,
+        "D": -3.7238903045654297
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 91
+    },
+    "ms-10-variant": {
+      "answer": "green",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -3.4647912979125977,
+        "B": -1.214791178703308,
+        "C": -3.4647912979125977,
+        "D": -2.3397912979125977
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 111
+    },
+    "ms-11-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -3.837590217590332,
+        "B": -1.8375900983810425,
+        "C": -1.5875900983810425,
+        "D": -4.462590217590332
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 112
+    },
+    "ms-11-supported": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -2.417954444885254,
+        "B": -5.542954444885254,
+        "C": -1.4179543256759644,
+        "D": -6.792954444885254
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 81
+    },
+    "ms-11-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -5.187036514282227,
+        "B": -1.5620366334915161,
+        "C": -4.937036514282227,
+        "D": -4.062036514282227
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 91
+    },
+    "ms-11-variant": {
+      "answer": "red",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -3.1151599884033203,
+        "B": -1.7401598691940308,
+        "C": -3.1151599884033203,
+        "D": -2.1151599884033203
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 111
+    },
+    "ms-control-0": {
+      "answer": "13",
+      "passed": true,
+      "position": "A",
+      "scores": {
+        "A": -1.7374258041381836,
+        "B": -2.7374258041381836,
+        "C": -2.9874258041381836,
+        "D": -2.8624258041381836
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 65
+    },
+    "ms-control-1": {
+      "answer": "7",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -10.146012306213379,
+        "B": -0.021012669429183006,
+        "C": -10.521012306213379,
+        "D": -10.771012306213379
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 61
+    },
+    "ms-control-2": {
+      "answer": "wet",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -6.764284133911133,
+        "B": -8.639284133911133,
+        "C": -0.3892839252948761,
+        "D": -8.014284133911133
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 56
+    },
+    "ms-control-3": {
+      "answer": "cats",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -7.661434173583984,
+        "B": -3.9114339351654053,
+        "C": -5.911434173583984,
+        "D": -0.41143402457237244
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 56
+    },
+    "ms-control-4": {
+      "answer": "5",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -5.027228355407715,
+        "B": -2.2772281169891357,
+        "C": -1.9022281169891357,
+        "D": -2.7772281169891357
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 61
+    },
+    "ms-control-5": {
+      "answer": "4",
+      "passed": false,
+      "position": "D",
+      "scores": {
+        "A": -6.187052249908447,
+        "B": -2.4370524883270264,
+        "C": -7.437052249908447,
+        "D": -0.1870524287223816
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 62
+    },
+    "ms-control-6": {
+      "answer": "june",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -7.597269058227539,
+        "B": -1.09726881980896,
+        "C": -1.22226881980896,
+        "D": -1.97226881980896
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 57
+    },
+    "ms-control-7": {
+      "answer": "12",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -7.625844955444336,
+        "B": -5.375844955444336,
+        "C": -3.125844955444336,
+        "D": -0.3758448660373688
+      },
+      "candidate_tokens": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ],
+        "D": [
+          35
+        ]
+      },
+      "context_tokens": 64
+    }
+  }
+}

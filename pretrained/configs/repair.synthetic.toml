@@ -1,0 +1,12 @@
+layers = [0]
+kinds = ["mlp"]
+cpu_threads = 1
+max_programs = 1
+forward_passes = 8
+min_interchange_gain = 0.001
+min_repair_gain = 0.001
+per_tensor_absolute = 1.0
+per_tensor_relative = 0.1
+global_absolute = 1.0
+global_relative = 0.1
+heuristic_factors = [0.95]

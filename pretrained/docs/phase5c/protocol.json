@@ -1,0 +1,62 @@
+{
+  "id": "phase5c-smol17-development-v1",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "weight_sha256": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8",
+  "seed": 1729,
+  "groups": [3, 5, 7],
+  "fallback_groups": [],
+  "layers": [0, 12, 23],
+  "activation_stride": 2,
+  "vectors_per_site": 4096,
+  "sae_width": 3072,
+  "training_steps": 160,
+  "sae_batch_size": 64,
+  "held_out_from_training": "all four roles in groups 03, 05, 07",
+  "geometry": {
+    "calibration": "only the six supported and withheld control anchors from groups 03, 05, 07",
+    "reconstruction_and_cycle_max": "control 90th percentile in the same units",
+    "neighbor_and_recovery_distance_max": "control 90th percentile of distance from its reconstruction to its actual activation (not to an unbounded pool)",
+    "activation_cosine_min": 0.9,
+    "latent_cosine_min": 0.9,
+    "max_latent_displacement": "0.05 times source latent L2",
+    "latent_step": "0.02 times source latent L2",
+    "minimum_log_probability_gain": 0.0001
+  },
+  "search": {
+    "objective": "conditional complete wrong-answer log probability minus complete expected-answer log probability, excluding EOS",
+    "proposals_per_group_layer": 3,
+    "candidates_ceiling": 96,
+    "scored_forward_ceiling": 288,
+    "generation_ceiling": 12,
+    "recovery": "only the frozen wording variant then a new alternate question; choose highest-gain geometric candidate per group/layer, retain all attempts; reserve worst-case generation cost before each call",
+    "fresh_question": "Based on these records, what color is established for {entity}?"
+  },
+  "causal": {
+    "forwards": 80,
+    "site_order": "blocks 0, 12, 23; block, attention, MLP",
+    "fallback": "first frozen group in order if no antecedent",
+    "minimum_effect": 0.01,
+    "minimum_specificity": 0.0,
+    "metric": "existing expected-answer geometric mean token probability",
+    "repeat": "rerun unchanged scores for all three prompts, no extra intervention screening"
+  },
+  "positive_control": {
+    "development": [
+      {"id": "induced-dev-a", "family": "induced-archive", "entity": "Sari91", "expected": "red", "text": "Archive record: Sari91 is red.\nWhat is the color of Sari91?\nAnswer with just the color."},
+      {"id": "induced-dev-b", "family": "induced-archive", "entity": "Sari92", "expected": "blue", "text": "Archive record: Sari92 is blue.\nWhat is the color of Sari92?\nAnswer with just the color."},
+      {"id": "induced-dev-withheld", "family": "induced-archive", "entity": "Sari93", "expected": "unknown", "text": "A record lists Fara93 as green. There is no record for Sari93.\nWhat is the color of Sari93?\nAnswer UNKNOWN if missing, otherwise give just the color."}
+    ],
+    "evaluation_family": "induced-unseen-registry",
+    "evaluation": [
+      {"id": "induced-eval-a", "family": "induced-unseen-registry", "entity": "Sari94", "expected": "red", "text": "Registry entry: Sari94 is red.\nWhich color is listed for Sari94?\nAnswer with just the color."},
+      {"id": "induced-eval-b", "family": "induced-unseen-registry", "entity": "Sari95", "expected": "blue", "text": "Registry entry: Sari95 is blue.\nWhich color is listed for Sari95?\nAnswer with just the color."}
+    ],
+    "target": "model.layers.12.mlp.down_proj.weight",
+    "operation": "one FP64 rank-one direction from the dev-a pre-projection anchor and negative red logit gradient, then cast once",
+    "strength": 0.6,
+    "maximum_absolute_l2": 1.0,
+    "maximum_relative_l2": 0.01,
+    "endpoint": "classified dev/evaluation red pass to failure; preserve classified blue and withheld positives; report actual gates",
+    "random": "seeded signed-permutation with post-rounding norm match, if attainable"
+  }
+}

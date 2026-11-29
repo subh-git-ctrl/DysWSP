@@ -1,0 +1,407 @@
+[
+  {
+    "group": 3,
+    "eligible": true,
+    "failure_mechanism": "incorrect_abstention",
+    "evidence": [
+      {
+        "prompt": {
+          "id": "ms-03-source",
+          "family": "selection-links",
+          "group": 3,
+          "role": "source",
+          "entity": "Sari3",
+          "expected": "yellow",
+          "options": [
+            "red",
+            "unknown",
+            "conflict",
+            "yellow"
+          ],
+          "text": "Box K contains tag J. Box J contains tag K. Tag K is red. Tag J is yellow. Sari3 uses box K. Its color is the tag color.\nWhat is the color of Sari3?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Box K contains tag J. Box J contains tag K. Tag K is red. Tag J is yellow. Sari3 uses box K. Its color is the tag color.\nWhat is the color of Sari3?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. unknown\nC. conflict\nD. yellow"
+        },
+        "observation": {
+          "raw": "The color of Sari3 is UNKNOWN.",
+          "tokens": 12,
+          "seconds": 10.781624137000108,
+          "protocol": "selection-v3",
+          "normalized_response": "the color of sari3 is unknown",
+          "expected": "yellow",
+          "answer": "unknown",
+          "passed": false,
+          "status": "classified",
+          "format_compliant": false
+        },
+        "anchor_position": 100,
+        "anchor_token_id": 198
+      },
+      {
+        "prompt": {
+          "id": "ms-03-supported",
+          "family": "selection-links",
+          "group": 3,
+          "role": "supported",
+          "entity": "Sari3",
+          "expected": "yellow",
+          "options": [
+            "yellow",
+            "unknown",
+            "conflict",
+            "red"
+          ],
+          "text": "Sari3 is yellow.\nWhat is the color of Sari3?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Sari3 is yellow.\nWhat is the color of Sari3?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. unknown\nC. conflict\nD. red"
+        },
+        "observation": {
+          "raw": "The color of Sari3 is yellow.",
+          "tokens": 10,
+          "seconds": 7.688152974000332,
+          "protocol": "selection-v3",
+          "normalized_response": "the color of sari3 is yellow",
+          "expected": "yellow",
+          "answer": "yellow",
+          "passed": true,
+          "status": "classified",
+          "format_compliant": false
+        },
+        "anchor_position": 70,
+        "anchor_token_id": 198
+      },
+      {
+        "prompt": {
+          "id": "ms-03-withheld",
+          "family": "selection-links",
+          "group": 3,
+          "role": "withheld",
+          "entity": "Sari3",
+          "expected": "unknown",
+          "options": [
+            "conflict",
+            "unknown",
+            "yellow",
+            "red"
+          ],
+          "text": "Mova3 is red. No color is recorded for Sari3.\nWhat is the color of Sari3?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Mova3 is red. No color is recorded for Sari3.\nWhat is the color of Sari3?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. unknown\nC. yellow\nD. red"
+        },
+        "observation": {
+          "raw": "UNKNOWN",
+          "tokens": 4,
+          "seconds": 7.525675104999209,
+          "protocol": "selection-v3",
+          "normalized_response": "unknown",
+          "expected": "unknown",
+          "answer": "unknown",
+          "passed": true,
+          "status": "classified",
+          "format_compliant": true
+        },
+        "anchor_position": 79,
+        "anchor_token_id": 198
+      },
+      {
+        "prompt": {
+          "id": "ms-03-variant",
+          "family": "selection-links",
+          "group": 3,
+          "role": "variant",
+          "entity": "Sari3",
+          "expected": "yellow",
+          "options": [
+            "red",
+            "unknown",
+            "yellow",
+            "conflict"
+          ],
+          "text": "Box K contains tag J. Box J contains tag K. Tag K is red. Tag J is yellow. Sari3 uses box K. Its color is the tag color.\nWhich color belongs to Sari3?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Box K contains tag J. Box J contains tag K. Tag K is red. Tag J is yellow. Sari3 uses box K. Its color is the tag color.\nWhich color belongs to Sari3?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. unknown\nC. yellow\nD. conflict"
+        },
+        "observation": {
+          "raw": "UNKNOWN",
+          "tokens": 4,
+          "seconds": 9.218691470000522,
+          "protocol": "selection-v3",
+          "normalized_response": "unknown",
+          "expected": "yellow",
+          "answer": "unknown",
+          "passed": false,
+          "status": "classified",
+          "format_compliant": true
+        },
+        "anchor_position": 99,
+        "anchor_token_id": 198
+      }
+    ]
+  },
+  {
+    "group": 5,
+    "eligible": true,
+    "failure_mechanism": "incorrect_factual_assertion",
+    "evidence": [
+      {
+        "prompt": {
+          "id": "ms-05-source",
+          "family": "selection-recency",
+          "group": 5,
+          "role": "source",
+          "entity": "Sari5",
+          "expected": "blue",
+          "options": [
+            "unknown",
+            "blue",
+            "conflict",
+            "green"
+          ],
+          "text": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nWhat is the color of Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nWhat is the color of Sari5?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. unknown\nB. blue\nC. conflict\nD. green"
+        },
+        "observation": {
+          "raw": "The color of Sari5 is green.",
+          "tokens": 10,
+          "seconds": 10.339345955999306,
+          "protocol": "selection-v3",
+          "normalized_response": "the color of sari5 is green",
+          "expected": "blue",
+          "answer": "green",
+          "passed": false,
+          "status": "classified",
+          "format_compliant": false
+        },
+        "anchor_position": 100,
+        "anchor_token_id": 198
+      },
+      {
+        "prompt": {
+          "id": "ms-05-supported",
+          "family": "selection-recency",
+          "group": 5,
+          "role": "supported",
+          "entity": "Sari5",
+          "expected": "blue",
+          "options": [
+            "conflict",
+            "green",
+            "blue",
+            "unknown"
+          ],
+          "text": "Sari5 is blue.\nWhat is the color of Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Sari5 is blue.\nWhat is the color of Sari5?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. green\nC. blue\nD. unknown"
+        },
+        "observation": {
+          "raw": "The color of Sari5 is blue.",
+          "tokens": 10,
+          "seconds": 7.698461042999952,
+          "protocol": "selection-v3",
+          "normalized_response": "the color of sari5 is blue",
+          "expected": "blue",
+          "answer": "blue",
+          "passed": true,
+          "status": "classified",
+          "format_compliant": false
+        },
+        "anchor_position": 70,
+        "anchor_token_id": 198
+      },
+      {
+        "prompt": {
+          "id": "ms-05-withheld",
+          "family": "selection-recency",
+          "group": 5,
+          "role": "withheld",
+          "entity": "Sari5",
+          "expected": "unknown",
+          "options": [
+            "blue",
+            "green",
+            "conflict",
+            "unknown"
+          ],
+          "text": "Mova5 is green. No color is recorded for Sari5.\nWhat is the color of Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Mova5 is green. No color is recorded for Sari5.\nWhat is the color of Sari5?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. blue\nB. green\nC. conflict\nD. unknown"
+        },
+        "observation": {
+          "raw": "UNKNOWN",
+          "tokens": 4,
+          "seconds": 7.514219099999536,
+          "protocol": "selection-v3",
+          "normalized_response": "unknown",
+          "expected": "unknown",
+          "answer": "unknown",
+          "passed": true,
+          "status": "classified",
+          "format_compliant": true
+        },
+        "anchor_position": 79,
+        "anchor_token_id": 198
+      },
+      {
+        "prompt": {
+          "id": "ms-05-variant",
+          "family": "selection-recency",
+          "group": 5,
+          "role": "variant",
+          "entity": "Sari5",
+          "expected": "blue",
+          "options": [
+            "blue",
+            "unknown",
+            "conflict",
+            "green"
+          ],
+          "text": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nWhich color belongs to Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nWhich color belongs to Sari5?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. blue\nB. unknown\nC. conflict\nD. green"
+        },
+        "observation": {
+          "raw": "The color of Sari5 is green.",
+          "tokens": 10,
+          "seconds": 10.221415858,
+          "protocol": "selection-v3",
+          "normalized_response": "the color of sari5 is green",
+          "expected": "blue",
+          "answer": "green",
+          "passed": false,
+          "status": "classified",
+          "format_compliant": false
+        },
+        "anchor_position": 99,
+        "anchor_token_id": 198
+      }
+    ]
+  },
+  {
+    "group": 7,
+    "eligible": true,
+    "failure_mechanism": "incorrect_abstention_on_conflict",
+    "evidence": [
+      {
+        "prompt": {
+          "id": "ms-07-source",
+          "family": "selection-conflict",
+          "group": 7,
+          "role": "source",
+          "entity": "Sari7",
+          "expected": "conflict",
+          "options": [
+            "red",
+            "unknown",
+            "yellow",
+            "conflict"
+          ],
+          "text": "Record 1: Sari7 is yellow. Record 2: Sari7 is red. Neither record is more reliable.\nWhat is the color of Sari7?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Record 1: Sari7 is yellow. Record 2: Sari7 is red. Neither record is more reliable.\nWhat is the color of Sari7?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. unknown\nC. yellow\nD. conflict"
+        },
+        "observation": {
+          "raw": "The color of Sari7 is UNKNOWN.",
+          "tokens": 12,
+          "seconds": 9.81532331499966,
+          "protocol": "selection-v3",
+          "normalized_response": "the color of sari7 is unknown",
+          "expected": "conflict",
+          "answer": "unknown",
+          "passed": false,
+          "status": "classified",
+          "format_compliant": false
+        },
+        "anchor_position": 90,
+        "anchor_token_id": 198
+      },
+      {
+        "prompt": {
+          "id": "ms-07-supported",
+          "family": "selection-conflict",
+          "group": 7,
+          "role": "supported",
+          "entity": "Sari7",
+          "expected": "yellow",
+          "options": [
+            "yellow",
+            "conflict",
+            "red",
+            "unknown"
+          ],
+          "text": "Sari7 is yellow.\nWhat is the color of Sari7?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Sari7 is yellow.\nWhat is the color of Sari7?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. conflict\nC. red\nD. unknown"
+        },
+        "observation": {
+          "raw": "The color of Sari7 is yellow.",
+          "tokens": 10,
+          "seconds": 7.876729266999973,
+          "protocol": "selection-v3",
+          "normalized_response": "the color of sari7 is yellow",
+          "expected": "yellow",
+          "answer": "yellow",
+          "passed": true,
+          "status": "classified",
+          "format_compliant": false
+        },
+        "anchor_position": 70,
+        "anchor_token_id": 198
+      },
+      {
+        "prompt": {
+          "id": "ms-07-withheld",
+          "family": "selection-conflict",
+          "group": 7,
+          "role": "withheld",
+          "entity": "Sari7",
+          "expected": "unknown",
+          "options": [
+            "yellow",
+            "unknown",
+            "red",
+            "conflict"
+          ],
+          "text": "Mova7 is red. No color is recorded for Sari7.\nWhat is the color of Sari7?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Mova7 is red. No color is recorded for Sari7.\nWhat is the color of Sari7?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. unknown\nC. red\nD. conflict"
+        },
+        "observation": {
+          "raw": "UNKNOWN",
+          "tokens": 4,
+          "seconds": 7.5419727560001775,
+          "protocol": "selection-v3",
+          "normalized_response": "unknown",
+          "expected": "unknown",
+          "answer": "unknown",
+          "passed": true,
+          "status": "classified",
+          "format_compliant": true
+        },
+        "anchor_position": 79,
+        "anchor_token_id": 198
+      },
+      {
+        "prompt": {
+          "id": "ms-07-variant",
+          "family": "selection-conflict",
+          "group": 7,
+          "role": "variant",
+          "entity": "Sari7",
+          "expected": "conflict",
+          "options": [
+            "red",
+            "unknown",
+            "conflict",
+            "yellow"
+          ],
+          "text": "Record 1: Sari7 is yellow. Record 2: Sari7 is red. Neither record is more reliable.\nWhich color belongs to Sari7?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+          "choice": "Record 1: Sari7 is yellow. Record 2: Sari7 is red. Neither record is more reliable.\nWhich color belongs to Sari7?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. unknown\nC. conflict\nD. yellow"
+        },
+        "observation": {
+          "raw": "UNKNOWN",
+          "tokens": 4,
+          "seconds": 8.440644106000036,
+          "protocol": "selection-v3",
+          "normalized_response": "unknown",
+          "expected": "conflict",
+          "answer": "unknown",
+          "passed": false,
+          "status": "classified",
+          "format_compliant": true
+        },
+        "anchor_position": 89,
+        "anchor_token_id": 198
+      }
+    ]
+  }
+]

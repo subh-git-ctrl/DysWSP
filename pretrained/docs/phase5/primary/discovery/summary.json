@@ -1,0 +1,56 @@
+{
+  "status": "null_discovery",
+  "evidence": "observed",
+  "partition_sizes": {
+    "development": 100,
+    "held_out": 35,
+    "validation": 15
+  },
+  "baseline": {
+    "graded": 21,
+    "failures": 13,
+    "ungraded": 39
+  },
+  "usage": {
+    "candidates": 0,
+    "forward_passes": 0,
+    "baseline_generations": 60,
+    "recovery_generations": 0
+  },
+  "limits": {
+    "candidates": 288,
+    "forward_passes": 288,
+    "generations": 250,
+    "baseline_generations": 90,
+    "recovery_generations": 96
+  },
+  "full_dataset_generation_projection": 150,
+  "exhaustive_development_recovery_upper_bound": 120,
+  "full_dataset_plus_exhaustive_recovery_projection": 270,
+  "lineage": {
+    "manifest": {
+      "path": "manifest.json",
+      "sha256": "f55d5156d517c8b14a8fccc209570c8cbc0fe0c4d1c30e50b5bc5d80d7491f26"
+    },
+    "settings": {
+      "path": "inputs/discovery-settings.json",
+      "sha256": "adbfa1531f31acdb36fbcc2ec47bc75abc4ec1f61b772333ecee58ede80ad3fd"
+    },
+    "design": {
+      "path": "inputs/discovery-design.json",
+      "sha256": "b0627e15ec098b171d32954f904bccbf8492726dd47b69656c846e1deb4f1585"
+    },
+    "splits": {
+      "path": "inputs/discovery-splits.json",
+      "sha256": "a707067f42ee9f775bdac2df5642fcd12754a027b81c8aab5ca343009d3be95d"
+    },
+    "families": {
+      "path": "inputs/discovery-families.json",
+      "sha256": "7de7c84030b8e5d63fb4aca97ee63429bbd00249d4ff262b7605699df0faa355"
+    },
+    "search": {
+      "path": "discovery/search.json",
+      "sha256": "5bf1dff51183ab32a58917804cd4659f48c56ff9401bb28fe3f3b77132b4ad84"
+    }
+  }
+}

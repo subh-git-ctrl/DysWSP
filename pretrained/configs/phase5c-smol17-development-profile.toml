@@ -1,0 +1,42 @@
+# Proposed development profile. Bind a reviewed dataset and contrast design before running.
+# This profile never authorizes use of the reserved holdout.
+[model]
+model_id = "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+revision = "31b70e2e869a7173562077fd711b654946d38674"
+precision = "bf16"
+non_thinking = false
+cpu_threads = 4
+batch_size = 1
+max_input_tokens = 256
+max_new_tokens = 64
+layers = [0, 12, 23]
+
+[discovery]
+answer_protocol = "selection-v3"
+verified_development_groups = [3, 5, 7, 9, 11]
+initial_group_ids = [3, 5, 7]
+activation_stride = 2
+max_vectors_per_site = 4096
+sae_input_width = 2048
+sae_width = 3072
+sae_precision = "fp32"
+optimizer_steps = 160
+sae_batch_size = 64
+latent_candidate_ceiling = 96
+recovery_generation_ceiling = 12
+search_forward_ceiling = 288
+
+[interventions]
+kinds = ["block", "attention", "mlp"]
+localization_forward_ceiling_per_group = 80
+initial_groups = 1
+candidate_weight_programs = 6
+acceptance_forward_ceiling = 60
+absolute_delta_l2_cap = 1.0
+relative_delta_l2_cap = 0.01
+random_relative_match_tolerance = 0.0001
+
+[resource_guard]
+minimum_available_mib = 1024
+max_peak_rss_mib = 5600
+abort_on_sustained_swap = true

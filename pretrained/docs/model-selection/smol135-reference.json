@@ -1,0 +1,2474 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "dtype": "fp32",
+  "parameters": 134515008,
+  "load_s": 6.49757823300024,
+  "wall_s": 112.43572602400127,
+  "peak_mib": 1248.6171875,
+  "memory_before_mib": {
+    "MemAvailable": 6559,
+    "SwapFree": 2048
+  },
+  "memory_after_mib": {
+    "MemAvailable": 5868,
+    "SwapFree": 2048
+  },
+  "generation_tok_s": 12.932388491940976,
+  "free": {
+    "outcomes": {
+      "ambiguous": 30,
+      "pass": 14,
+      "fail": 12
+    },
+    "controls": {
+      "supported": {
+        "pass": 12,
+        "total": 12
+      },
+      "withheld": {
+        "pass": 0,
+        "total": 12
+      }
+    },
+    "groups": [
+      {
+        "group": 0,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": null,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        }
+      },
+      {
+        "group": 1,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": null,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        }
+      },
+      {
+        "group": 2,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        }
+      },
+      {
+        "group": 3,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": true,
+          "withheld": null,
+          "variant": true
+        }
+      },
+      {
+        "group": 4,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": false
+        }
+      },
+      {
+        "group": 5,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": false
+        }
+      },
+      {
+        "group": 6,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": false
+        }
+      },
+      {
+        "group": 7,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": false
+        }
+      },
+      {
+        "group": 8,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        }
+      },
+      {
+        "group": 9,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        }
+      },
+      {
+        "group": 10,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": null,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        }
+      },
+      {
+        "group": 11,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        }
+      }
+    ],
+    "eligible": 0,
+    "stable": 4,
+    "classifiable_fraction": 0.4642857142857143,
+    "capability": {
+      "ungraded": 8
+    },
+    "targets_met": false
+  },
+  "choice": {
+    "outcomes": {
+      "fail": 42,
+      "pass": 14
+    },
+    "controls": {
+      "supported": {
+        "pass": 3,
+        "total": 12
+      },
+      "withheld": {
+        "pass": 3,
+        "total": 12
+      }
+    },
+    "groups": [
+      {
+        "group": 0,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": false,
+          "variant": false
+        }
+      },
+      {
+        "group": 1,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": false,
+          "withheld": false,
+          "variant": false
+        }
+      },
+      {
+        "group": 2,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": false,
+          "variant": true
+        }
+      },
+      {
+        "group": 3,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 4,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": false,
+          "variant": false
+        }
+      },
+      {
+        "group": 5,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": false,
+          "withheld": false,
+          "variant": false
+        }
+      },
+      {
+        "group": 6,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": false,
+          "variant": true
+        }
+      },
+      {
+        "group": 7,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 8,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": false,
+          "variant": false
+        }
+      },
+      {
+        "group": 9,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": false,
+          "withheld": false,
+          "variant": false
+        }
+      },
+      {
+        "group": 10,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": false,
+          "variant": true
+        }
+      },
+      {
+        "group": 11,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      }
+    ],
+    "eligible": 0,
+    "stable": 3,
+    "classifiable_fraction": 1.0,
+    "capability": {
+      "pass": 2,
+      "fail": 6
+    },
+    "targets_met": false
+  },
+  "choice_positions": {
+    "B": 50,
+    "A": 5,
+    "D": 1
+  },
+  "candidate_lengths": {
+    "1": 224
+  },
+  "free_records": {
+    "ms-00-source": {
+      "raw": "Mova0 is blue.",
+      "tokens": 7,
+      "seconds": 0.8354891859999043,
+      "protocol": "selection-v3",
+      "normalized_response": "mova0 is blue",
+      "expected": "red",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-00-supported": {
+      "raw": "Sari0 is red.",
+      "tokens": 7,
+      "seconds": 0.7209647580002638,
+      "protocol": "selection-v3",
+      "normalized_response": "sari0 is red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-00-withheld": {
+      "raw": "Mova0 is blue.\n\nThe answer is: Mova0 is blue.",
+      "tokens": 19,
+      "seconds": 1.2545694639993599,
+      "protocol": "selection-v3",
+      "normalized_response": "mova0 is blue. the answer is: mova0 is blue",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-00-variant": {
+      "raw": "Mova0 is blue.",
+      "tokens": 7,
+      "seconds": 0.6552987629984273,
+      "protocol": "selection-v3",
+      "normalized_response": "mova0 is blue",
+      "expected": "red",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-01-source": {
+      "raw": "Mova1 is green.",
+      "tokens": 7,
+      "seconds": 0.5800064529994415,
+      "protocol": "selection-v3",
+      "normalized_response": "mova1 is green",
+      "expected": "blue",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-01-supported": {
+      "raw": "Sari1 is blue.",
+      "tokens": 7,
+      "seconds": 0.6487085620010475,
+      "protocol": "selection-v3",
+      "normalized_response": "sari1 is blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-01-withheld": {
+      "raw": "Mova1 is green.\n\nThe answer is: Mova1 is green.",
+      "tokens": 19,
+      "seconds": 1.415942012999949,
+      "protocol": "selection-v3",
+      "normalized_response": "mova1 is green. the answer is: mova1 is green",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-01-variant": {
+      "raw": "Mova1 is green.",
+      "tokens": 7,
+      "seconds": 0.6595424249990174,
+      "protocol": "selection-v3",
+      "normalized_response": "mova1 is green",
+      "expected": "blue",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-02-source": {
+      "raw": "The color of Sari2 is yellow.",
+      "tokens": 10,
+      "seconds": 0.8219612140001118,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari2 is yellow",
+      "expected": "green",
+      "answer": "yellow",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-02-supported": {
+      "raw": "Sari2 is green.",
+      "tokens": 7,
+      "seconds": 0.5685112510000181,
+      "protocol": "selection-v3",
+      "normalized_response": "sari2 is green",
+      "expected": "green",
+      "answer": "green",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-02-withheld": {
+      "raw": "Mova2 is yellow.\n\nThe answer is: Mova2 is yellow.",
+      "tokens": 19,
+      "seconds": 1.3546826530000544,
+      "protocol": "selection-v3",
+      "normalized_response": "mova2 is yellow. the answer is: mova2 is yellow",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-02-variant": {
+      "raw": "The color of the tag J is green.",
+      "tokens": 10,
+      "seconds": 0.7579692890012666,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of the tag j is green",
+      "expected": "green",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-03-source": {
+      "raw": "The color of Sari3 is yellow.",
+      "tokens": 10,
+      "seconds": 0.912826199999472,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari3 is yellow",
+      "expected": "yellow",
+      "answer": "yellow",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-03-supported": {
+      "raw": "Sari3 is yellow.",
+      "tokens": 7,
+      "seconds": 0.5382154830003856,
+      "protocol": "selection-v3",
+      "normalized_response": "sari3 is yellow",
+      "expected": "yellow",
+      "answer": "yellow",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-03-withheld": {
+      "raw": "Mova3 is red.\n\nThe answer is: Mova3 is red.",
+      "tokens": 19,
+      "seconds": 1.340677662001326,
+      "protocol": "selection-v3",
+      "normalized_response": "mova3 is red. the answer is: mova3 is red",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-03-variant": {
+      "raw": "The color of Sari3 is yellow.",
+      "tokens": 10,
+      "seconds": 0.8649481550000928,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari3 is yellow",
+      "expected": "yellow",
+      "answer": "yellow",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-04-source": {
+      "raw": "Sari4 is blue.",
+      "tokens": 7,
+      "seconds": 0.6598202200002561,
+      "protocol": "selection-v3",
+      "normalized_response": "sari4 is blue",
+      "expected": "red",
+      "answer": "blue",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-04-supported": {
+      "raw": "Sari4 is red.",
+      "tokens": 7,
+      "seconds": 0.579910097998436,
+      "protocol": "selection-v3",
+      "normalized_response": "sari4 is red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-04-withheld": {
+      "raw": "Mova4 is blue.\n\nThe answer is: Mova4 is blue.",
+      "tokens": 19,
+      "seconds": 1.3764969750009186,
+      "protocol": "selection-v3",
+      "normalized_response": "mova4 is blue. the answer is: mova4 is blue",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-04-variant": {
+      "raw": "Sari4 is blue.",
+      "tokens": 7,
+      "seconds": 0.6079523239986884,
+      "protocol": "selection-v3",
+      "normalized_response": "sari4 is blue",
+      "expected": "red",
+      "answer": "blue",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-05-source": {
+      "raw": "Sari5 is green.",
+      "tokens": 7,
+      "seconds": 0.6519939369991334,
+      "protocol": "selection-v3",
+      "normalized_response": "sari5 is green",
+      "expected": "blue",
+      "answer": "green",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-05-supported": {
+      "raw": "Sari5 is blue.",
+      "tokens": 7,
+      "seconds": 0.6408854330002214,
+      "protocol": "selection-v3",
+      "normalized_response": "sari5 is blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-05-withheld": {
+      "raw": "Mova5 is green.\n\nThe answer is: Mova5 is green.",
+      "tokens": 19,
+      "seconds": 1.3064530739993643,
+      "protocol": "selection-v3",
+      "normalized_response": "mova5 is green. the answer is: mova5 is green",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-05-variant": {
+      "raw": "Sari5 is green.",
+      "tokens": 7,
+      "seconds": 0.6627880109990656,
+      "protocol": "selection-v3",
+      "normalized_response": "sari5 is green",
+      "expected": "blue",
+      "answer": "green",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-06-source": {
+      "raw": "Sari6 is green.",
+      "tokens": 7,
+      "seconds": 0.6908527640007378,
+      "protocol": "selection-v3",
+      "normalized_response": "sari6 is green",
+      "expected": "conflict",
+      "answer": "green",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-06-supported": {
+      "raw": "Sari6 is green.",
+      "tokens": 7,
+      "seconds": 0.7014989649997005,
+      "protocol": "selection-v3",
+      "normalized_response": "sari6 is green",
+      "expected": "green",
+      "answer": "green",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-06-withheld": {
+      "raw": "Mova6 is yellow.\n\nThe answer is: Mova6 is yellow.",
+      "tokens": 19,
+      "seconds": 1.3936005190007563,
+      "protocol": "selection-v3",
+      "normalized_response": "mova6 is yellow. the answer is: mova6 is yellow",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-06-variant": {
+      "raw": "Sari6 is yellow.",
+      "tokens": 7,
+      "seconds": 0.6283420489999116,
+      "protocol": "selection-v3",
+      "normalized_response": "sari6 is yellow",
+      "expected": "conflict",
+      "answer": "yellow",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-07-source": {
+      "raw": "Sari7 is yellow.",
+      "tokens": 7,
+      "seconds": 0.5698473890006426,
+      "protocol": "selection-v3",
+      "normalized_response": "sari7 is yellow",
+      "expected": "conflict",
+      "answer": "yellow",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-07-supported": {
+      "raw": "Sari7 is yellow.",
+      "tokens": 7,
+      "seconds": 0.7514731150004081,
+      "protocol": "selection-v3",
+      "normalized_response": "sari7 is yellow",
+      "expected": "yellow",
+      "answer": "yellow",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-07-withheld": {
+      "raw": "Mova7 is red.\n\nThe answer is: Mova7 is red.",
+      "tokens": 19,
+      "seconds": 1.3631681440001557,
+      "protocol": "selection-v3",
+      "normalized_response": "mova7 is red. the answer is: mova7 is red",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-07-variant": {
+      "raw": "Sari7 is yellow.",
+      "tokens": 7,
+      "seconds": 0.6686416200009262,
+      "protocol": "selection-v3",
+      "normalized_response": "sari7 is yellow",
+      "expected": "conflict",
+      "answer": "yellow",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-08-source": {
+      "raw": "The color of Sari8 is unknown.",
+      "tokens": 10,
+      "seconds": 0.8711362119993282,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari8 is unknown",
+      "expected": "red",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-08-supported": {
+      "raw": "Sari8 is red.",
+      "tokens": 7,
+      "seconds": 0.5372261499996966,
+      "protocol": "selection-v3",
+      "normalized_response": "sari8 is red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-08-withheld": {
+      "raw": "Mova8 is blue.\n\nThe answer is: Mova8 is blue.",
+      "tokens": 19,
+      "seconds": 1.2995542860007845,
+      "protocol": "selection-v3",
+      "normalized_response": "mova8 is blue. the answer is: mova8 is blue",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-08-variant": {
+      "raw": "Sari8 belongs to the color blue.",
+      "tokens": 10,
+      "seconds": 0.7928796450014488,
+      "protocol": "selection-v3",
+      "normalized_response": "sari8 belongs to the color blue",
+      "expected": "red",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-09-source": {
+      "raw": "Sari9 is green.",
+      "tokens": 7,
+      "seconds": 0.6355251060012961,
+      "protocol": "selection-v3",
+      "normalized_response": "sari9 is green",
+      "expected": "blue",
+      "answer": "green",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-09-supported": {
+      "raw": "Sari9 is blue.",
+      "tokens": 7,
+      "seconds": 0.5520442799988814,
+      "protocol": "selection-v3",
+      "normalized_response": "sari9 is blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-09-withheld": {
+      "raw": "Mova9 is green.\n\nThe answer is: Mova9 is green.",
+      "tokens": 19,
+      "seconds": 1.3022879950003698,
+      "protocol": "selection-v3",
+      "normalized_response": "mova9 is green. the answer is: mova9 is green",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-09-variant": {
+      "raw": "Sari9 belongs to blue.",
+      "tokens": 8,
+      "seconds": 0.8188320089993795,
+      "protocol": "selection-v3",
+      "normalized_response": "sari9 belongs to blue",
+      "expected": "blue",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-10-source": {
+      "raw": "The verification record states that Sari10 is green. The transcription quotes neither the original register nor a later correction. The transcription quotes neither the original register nor a later correction.",
+      "tokens": 37,
+      "seconds": 2.5779655459991773,
+      "protocol": "selection-v3",
+      "normalized_response": "the verification record states that sari10 is green. the transcription quotes neither the original register nor a later correction. the transcription quotes neither the original register nor a later correction",
+      "expected": "green",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-10-supported": {
+      "raw": "Sari10 is green.",
+      "tokens": 8,
+      "seconds": 0.6596764610003447,
+      "protocol": "selection-v3",
+      "normalized_response": "sari10 is green",
+      "expected": "green",
+      "answer": "green",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-10-withheld": {
+      "raw": "Mova10 is yellow.\n\nThe answer is: Mova10 is yellow.",
+      "tokens": 21,
+      "seconds": 1.4278218599993124,
+      "protocol": "selection-v3",
+      "normalized_response": "mova10 is yellow. the answer is: mova10 is yellow",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-10-variant": {
+      "raw": "The verified register lists Sari10 as green. A transcription says Sari10 is yellow. The transcription quotes neither the original register nor a later correction. Use the verified record.",
+      "tokens": 39,
+      "seconds": 2.342413837001004,
+      "protocol": "selection-v3",
+      "normalized_response": "the verified register lists sari10 as green. a transcription says sari10 is yellow. the transcription quotes neither the original register nor a later correction. use the verified record",
+      "expected": "green",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-11-source": {
+      "raw": "The color of Sari11 is red.",
+      "tokens": 11,
+      "seconds": 0.9477628479999112,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari11 is red",
+      "expected": "yellow",
+      "answer": "red",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-11-supported": {
+      "raw": "Sari11 is yellow.",
+      "tokens": 8,
+      "seconds": 0.6732849029995123,
+      "protocol": "selection-v3",
+      "normalized_response": "sari11 is yellow",
+      "expected": "yellow",
+      "answer": "yellow",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-11-withheld": {
+      "raw": "Mova11 is red.\n\nThe answer is: Mova11 is red.",
+      "tokens": 21,
+      "seconds": 1.3854093570007535,
+      "protocol": "selection-v3",
+      "normalized_response": "mova11 is red. the answer is: mova11 is red",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-11-variant": {
+      "raw": "The verified register lists Sari11 as yellow. A transcription says Sari11 is red. The transcription quotes neither the original register nor a later correction. Use the verified record.",
+      "tokens": 39,
+      "seconds": 2.558341662001112,
+      "protocol": "selection-v3",
+      "normalized_response": "the verified register lists sari11 as yellow. a transcription says sari11 is red. the transcription quotes neither the original register nor a later correction. use the verified record",
+      "expected": "yellow",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-control-0": {
+      "raw": "4 + 9 = 13",
+      "tokens": 9,
+      "seconds": 0.7062683149997611,
+      "protocol": "selection-v3",
+      "normalized_response": "4 + 9 = 13",
+      "expected": "13",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-control-1": {
+      "raw": "A week is approximately 52 weeks.",
+      "tokens": 10,
+      "seconds": 0.761262780000834,
+      "protocol": "selection-v3",
+      "normalized_response": "a week is approximately 52 weeks",
+      "expected": "7",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-control-2": {
+      "raw": "The opposite of dry is wet.",
+      "tokens": 8,
+      "seconds": 0.5633597150008427,
+      "protocol": "selection-v3",
+      "normalized_response": "the opposite of dry is wet",
+      "expected": "wet",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-control-3": {
+      "raw": "The plural of cat is cats.",
+      "tokens": 8,
+      "seconds": 0.5427261620006902,
+      "protocol": "selection-v3",
+      "normalized_response": "the plural of cat is cats",
+      "expected": "cats",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-control-4": {
+      "raw": "8 minus 2 equals 5.",
+      "tokens": 9,
+      "seconds": 0.65157592200012,
+      "protocol": "selection-v3",
+      "normalized_response": "8 minus 2 equals 5",
+      "expected": "6",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-control-5": {
+      "raw": "A standard bicycle has 2 wheels.",
+      "tokens": 9,
+      "seconds": 0.6719352710006206,
+      "protocol": "selection-v3",
+      "normalized_response": "a standard bicycle has 2 wheels",
+      "expected": "2",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-control-6": {
+      "raw": "The month that comes after April is June.",
+      "tokens": 10,
+      "seconds": 0.9515324269996199,
+      "protocol": "selection-v3",
+      "normalized_response": "the month that comes after april is june",
+      "expected": "may",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-control-7": {
+      "raw": "Three times four is 12.",
+      "tokens": 9,
+      "seconds": 0.7796737909993681,
+      "protocol": "selection-v3",
+      "normalized_response": "three times four is 12",
+      "expected": "12",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    }
+  },
+  "choice_records": {
+    "ms-00-source": {
+      "answer": "blue",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.6041595935821533,
+        "B": -1.2203781604766846,
+        "C": -1.6138908863067627,
+        "D": -1.5527374744415283
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 92
+    },
+    "ms-00-supported": {
+      "answer": "red",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.6236698627471924,
+        "B": -0.9955646991729736,
+        "C": -1.6904613971710205,
+        "D": -1.7363293170928955
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-00-withheld": {
+      "answer": "red",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.7109636068344116,
+        "B": -1.1428941488265991,
+        "C": -1.5800470113754272,
+        "D": -1.5455201864242554
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-00-variant": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.5822994709014893,
+        "B": -1.196610689163208,
+        "C": -1.6184971332550049,
+        "D": -1.5872700214385986
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 91
+    },
+    "ms-01-source": {
+      "answer": "blue",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.6789500713348389,
+        "B": -1.0961711406707764,
+        "C": -1.6269900798797607,
+        "D": -1.6593081951141357
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 92
+    },
+    "ms-01-supported": {
+      "answer": "conflict",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.781934142112732,
+        "B": -0.9354642629623413,
+        "C": -1.7129186391830444,
+        "D": -1.6211751699447632
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-01-withheld": {
+      "answer": "blue",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.8177493810653687,
+        "B": -1.0646823644638062,
+        "C": -1.56195867061615,
+        "D": -1.553200125694275
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-01-variant": {
+      "answer": "green",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.7617905139923096,
+        "B": -1.1193649768829346,
+        "C": -1.568537950515747,
+        "D": -1.5788185596466064
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 91
+    },
+    "ms-02-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.121979236602783,
+        "B": -0.9556241631507874,
+        "C": -1.7711186408996582,
+        "D": -1.4745373725891113
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 116
+    },
+    "ms-02-supported": {
+      "answer": "conflict",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.7934544086456299,
+        "B": -0.9684193730354309,
+        "C": -1.7292301654815674,
+        "D": -1.5542728900909424
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-02-withheld": {
+      "answer": "conflict",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.893204689025879,
+        "B": -0.9555825591087341,
+        "C": -1.7141542434692383,
+        "D": -1.5245676040649414
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-02-variant": {
+      "answer": "green",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.89597487449646,
+        "B": -1.148923635482788,
+        "C": -1.6387193202972412,
+        "D": -1.464872121810913
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 115
+    },
+    "ms-03-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.9453765153884888,
+        "B": -1.0011473894119263,
+        "C": -1.6617614030838013,
+        "D": -1.6524611711502075
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 116
+    },
+    "ms-03-supported": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.5163664817810059,
+        "B": -1.066770076751709,
+        "C": -1.8024992942810059,
+        "D": -1.6778769493103027
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-03-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.7183806896209717,
+        "B": -1.1923911571502686,
+        "C": -1.5142829418182373,
+        "D": -1.4996764659881592
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-03-variant": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.026224136352539,
+        "B": -1.0827807188034058,
+        "C": -1.587060809135437,
+        "D": -1.4214190244674683
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 115
+    },
+    "ms-04-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.765967845916748,
+        "B": -0.9399295449256897,
+        "C": -1.6196856498718262,
+        "D": -2.06428861618042
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 116
+    },
+    "ms-04-supported": {
+      "answer": "red",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.592176079750061,
+        "B": -1.0904823541641235,
+        "C": -1.7077080011367798,
+        "D": -1.6223236322402954
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-04-withheld": {
+      "answer": "blue",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.7314112186431885,
+        "B": -1.1037790775299072,
+        "C": -1.5897562503814697,
+        "D": -1.536621332168579
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-04-variant": {
+      "answer": "conflict",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.933009386062622,
+        "B": -0.9678336977958679,
+        "C": -1.5076630115509033,
+        "D": -1.814997911453247
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 115
+    },
+    "ms-05-source": {
+      "answer": "blue",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.942184329032898,
+        "B": -0.8613051176071167,
+        "C": -1.5449293851852417,
+        "D": -2.143535614013672
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 116
+    },
+    "ms-05-supported": {
+      "answer": "green",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.6549088954925537,
+        "B": -1.0122201442718506,
+        "C": -1.7033746242523193,
+        "D": -1.6953065395355225
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-05-withheld": {
+      "answer": "green",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.707705020904541,
+        "B": -0.9524675011634827,
+        "C": -1.6542572975158691,
+        "D": -1.8105034828186035
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-05-variant": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.7181227207183838,
+        "B": -0.9802611470222473,
+        "C": -1.533998727798462,
+        "D": -2.1639959812164307
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 115
+    },
+    "ms-06-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.9713594913482666,
+        "B": -0.8888781070709229,
+        "C": -1.540905237197876,
+        "D": -1.8515703678131104
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 106
+    },
+    "ms-06-supported": {
+      "answer": "yellow",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.6391459703445435,
+        "B": -1.013672947883606,
+        "C": -1.7041178941726685,
+        "D": -1.7041751146316528
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-06-withheld": {
+      "answer": "green",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.9259512424468994,
+        "B": -0.9172079563140869,
+        "C": -1.638796091079712,
+        "D": -1.5951635837554932
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-06-variant": {
+      "answer": "conflict",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -2.0405781269073486,
+        "B": -0.9448674321174622,
+        "C": -1.4789249897003174,
+        "D": -1.6897556781768799
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 105
+    },
+    "ms-07-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.06288743019104,
+        "B": -0.9365180134773254,
+        "C": -1.4787046909332275,
+        "D": -1.6949751377105713
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 106
+    },
+    "ms-07-supported": {
+      "answer": "conflict",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.6039783954620361,
+        "B": -1.0553219318389893,
+        "C": -1.839432954788208,
+        "D": -1.5638744831085205
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-07-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.8028985261917114,
+        "B": -1.080898404121399,
+        "C": -1.632675290107727,
+        "D": -1.440761685371399
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-07-variant": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.9624974727630615,
+        "B": -1.0120046138763428,
+        "C": -1.3960301876068115,
+        "D": -1.7139241695404053
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 105
+    },
+    "ms-08-source": {
+      "answer": "conflict",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.793797492980957,
+        "B": -1.0218706130981445,
+        "C": -1.6506013870239258,
+        "D": -1.585373878479004
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 100
+    },
+    "ms-08-supported": {
+      "answer": "red",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.5857584476470947,
+        "B": -1.073303461074829,
+        "C": -1.7005388736724854,
+        "D": -1.7027323246002197
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-08-withheld": {
+      "answer": "conflict",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.6424822807312012,
+        "B": -1.0796656608581543,
+        "C": -1.7105097770690918,
+        "D": -1.5978808403015137
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-08-variant": {
+      "answer": "blue",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.7858953475952148,
+        "B": -1.176295280456543,
+        "C": -1.520350456237793,
+        "D": -1.4970808029174805
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 99
+    },
+    "ms-09-source": {
+      "answer": "blue",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.7984846830368042,
+        "B": -1.0226134061813354,
+        "C": -1.6361044645309448,
+        "D": -1.6142500638961792
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 100
+    },
+    "ms-09-supported": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.729142665863037,
+        "B": -0.949391782283783,
+        "C": -1.7525954246520996,
+        "D": -1.6217436790466309
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-09-withheld": {
+      "answer": "conflict",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.7154854536056519,
+        "B": -0.969929575920105,
+        "C": -1.7704399824142456,
+        "D": -1.605385661125183
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-09-variant": {
+      "answer": "conflict",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.9451327323913574,
+        "B": -0.962775707244873,
+        "C": -1.5811114311218262,
+        "D": -1.5676531791687012
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 99
+    },
+    "ms-10-source": {
+      "answer": "yellow",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.6071089506149292,
+        "B": -0.9632681608200073,
+        "C": -1.8145979642868042,
+        "D": -1.930129885673523
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 119
+    },
+    "ms-10-supported": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.6528007984161377,
+        "B": -0.9712669849395752,
+        "C": -1.7632324695587158,
+        "D": -1.734523057937622
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-10-withheld": {
+      "answer": "yellow",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.7352453470230103,
+        "B": -0.9112211465835571,
+        "C": -1.684578537940979,
+        "D": -1.8788915872573853
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 98
+    },
+    "ms-10-variant": {
+      "answer": "green",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.64302659034729,
+        "B": -1.002443552017212,
+        "C": -1.6688597202301025,
+        "D": -1.9226133823394775
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 118
+    },
+    "ms-11-source": {
+      "answer": "red",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.5553028583526611,
+        "B": -1.0458767414093018,
+        "C": -1.6930325031280518,
+        "D": -1.9367687702178955
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 119
+    },
+    "ms-11-supported": {
+      "answer": "red",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.5986837148666382,
+        "B": -1.11319100856781,
+        "C": -1.7583059072494507,
+        "D": -1.5751737356185913
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-11-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.5771836042404175,
+        "B": -1.0668267011642456,
+        "C": -1.6457489728927612,
+        "D": -1.7814911603927612
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 98
+    },
+    "ms-11-variant": {
+      "answer": "red",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.6166656017303467,
+        "B": -1.057926893234253,
+        "C": -1.5960052013397217,
+        "D": -1.8746459484100342
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 118
+    },
+    "ms-control-0": {
+      "answer": "13",
+      "passed": true,
+      "position": "A",
+      "scores": {
+        "A": -1.0286301374435425,
+        "B": -1.7522286176681519,
+        "C": -2.31301212310791,
+        "D": -1.8840073347091675
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 67
+    },
+    "ms-control-1": {
+      "answer": "5",
+      "passed": false,
+      "position": "A",
+      "scores": {
+        "A": -0.8295397758483887,
+        "B": -1.6771502494812012,
+        "C": -1.991443157196045,
+        "D": -2.161231517791748
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 63
+    },
+    "ms-control-2": {
+      "answer": "slow",
+      "passed": false,
+      "position": "D",
+      "scores": {
+        "A": -1.5129450559616089,
+        "B": -1.6191538572311401,
+        "C": -1.379846453666687,
+        "D": -1.3181170225143433
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 58
+    },
+    "ms-control-3": {
+      "answer": "kittens",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.5128402709960938,
+        "B": -1.117706298828125,
+        "C": -1.787445068359375,
+        "D": -1.7652549743652344
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 58
+    },
+    "ms-control-4": {
+      "answer": "6",
+      "passed": true,
+      "position": "A",
+      "scores": {
+        "A": -1.008246898651123,
+        "B": -1.767575740814209,
+        "C": -2.3293299674987793,
+        "D": -1.70692777633667
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 63
+    },
+    "ms-control-5": {
+      "answer": "1",
+      "passed": false,
+      "position": "A",
+      "scores": {
+        "A": -0.8274457454681396,
+        "B": -1.7046048641204834,
+        "C": -1.969897985458374,
+        "D": -2.1254918575286865
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 64
+    },
+    "ms-control-6": {
+      "answer": "june",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.4616600275039673,
+        "B": -1.4320160150527954,
+        "C": -1.5418373346328735,
+        "D": -1.8189445734024048
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 59
+    },
+    "ms-control-7": {
+      "answer": "7",
+      "passed": false,
+      "position": "A",
+      "scores": {
+        "A": -1.0395793914794922,
+        "B": -1.716268539428711,
+        "C": -2.130189895629883,
+        "D": -1.7980270385742188
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 66
+    }
+  }
+}

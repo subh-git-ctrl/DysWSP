@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img">
+<title>Specificity on incomplete development contrasts</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#253140">
+<text x="85" y="28" font-size="21">Specificity on incomplete development contrasts</text>
+<text x="85" y="46">Gain minus reverse-control cost</text>
+<text x="355.0" y="315" text-anchor="middle">Site index</text>
+<path d="M85 55.0h540" stroke="#d6dce2"/>
+<text x="77" y="59.0" text-anchor="end">0.001</text>
+<path d="M85 107.5h540" stroke="#d6dce2"/>
+<text x="77" y="111.5" text-anchor="end">-0.00075</text>
+<path d="M85 160.0h540" stroke="#d6dce2"/>
+<text x="77" y="164.0" text-anchor="end">-0.0025</text>
+<path d="M85 212.5h540" stroke="#d6dce2"/>
+<text x="77" y="216.5" text-anchor="end">-0.00425</text>
+<path d="M85 265.0h540" stroke="#d6dce2"/>
+<text x="77" y="269.0" text-anchor="end">-0.006</text>
+<text x="85.0" y="286" text-anchor="middle">1</text>
+<text x="625.0" y="286" text-anchor="middle">9</text>
+<circle cx="85.0" cy="86.01965221801947" r="4" fill="#14569c"/>
+<circle cx="152.5" cy="86.01965652902436" r="4" fill="#14569c"/>
+<circle cx="220.0" cy="86.55147532495903" r="4" fill="#14569c"/>
+<circle cx="287.5" cy="88.5668594443905" r="4" fill="#14569c"/>
+<circle cx="355.0" cy="92.34770011149521" r="4" fill="#14569c"/>
+<circle cx="422.5" cy="100.39968287033844" r="4" fill="#14569c"/>
+<circle cx="490.0" cy="105.92338988404663" r="4" fill="#14569c"/>
+<circle cx="557.5" cy="107.6209652464604" r="4" fill="#14569c"/>
+<circle cx="625.0" cy="159.86660456379468" r="4" fill="#14569c"/>
+<text x="633" y="65" fill="#14569c">Case 04</text>
+<circle cx="85.0" cy="86.11643556010677" r="4" fill="#b54426"/>
+<circle cx="152.5" cy="86.11645487777423" r="4" fill="#b54426"/>
+<circle cx="220.0" cy="86.98618494323455" r="4" fill="#b54426"/>
+<circle cx="287.5" cy="101.3870102733199" r="4" fill="#b54426"/>
+<circle cx="355.0" cy="98.71082013065461" r="4" fill="#b54426"/>
+<circle cx="422.5" cy="118.07497419882566" r="4" fill="#b54426"/>
+<circle cx="490.0" cy="108.21538449905347" r="4" fill="#b54426"/>
+<circle cx="557.5" cy="128.14605437684804" r="4" fill="#b54426"/>
+<circle cx="625.0" cy="235.9195265953167" r="4" fill="#b54426"/>
+<text x="633" y="81" fill="#b54426">Case 06</text>
+</g>
+</svg>

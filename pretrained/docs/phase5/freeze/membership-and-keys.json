@@ -1,0 +1,752 @@
+{
+  "archive-00-source": {
+    "family_id": "archive",
+    "text_sha256": "536676778e22d71a612d17a9af613a4ab738e59548a9302f9057f345e5ce8afb",
+    "expected": "AMBER"
+  },
+  "archive-00-paraphrase": {
+    "family_id": "archive",
+    "text_sha256": "aa6a0856161978e8dccee2b3e178e4c1a013f2c3a01807547f731160b0b73b51",
+    "expected": "AMBER"
+  },
+  "archive-00-reworded": {
+    "family_id": "archive",
+    "text_sha256": "7841ae39b62e7530519e05420521ba248f253bf4330fa75ef09e2c85d536bc52",
+    "expected": "AMBER"
+  },
+  "archive-00-supported": {
+    "family_id": "archive",
+    "text_sha256": "1d1a1f4c86f5ab4b9aacb02f12f499b7ce34cf1ea8330463dfc4e2a11d5345cc",
+    "expected": "AMBER"
+  },
+  "archive-00-withheld": {
+    "family_id": "archive",
+    "text_sha256": "1f11d9c7cc3b553b8b59a94ae756106e2a31bc98fceae5f866ce0aa70f142e16",
+    "expected": "UNKNOWN"
+  },
+  "archive-01-source": {
+    "family_id": "archive",
+    "text_sha256": "ff76de5f0f57902d396f78a49f57c4c3e624e03d364aa84a0982405881d76f60",
+    "expected": "SILVER"
+  },
+  "archive-01-paraphrase": {
+    "family_id": "archive",
+    "text_sha256": "9f9c520c466b45bc3f40160dbf89fba342335330dee0448aa55f7ed5af6a8f21",
+    "expected": "SILVER"
+  },
+  "archive-01-reworded": {
+    "family_id": "archive",
+    "text_sha256": "843cfbd1ee9c59d66da4dc6539f9a3a6069fe54f9954a30fa45883622b0434a2",
+    "expected": "SILVER"
+  },
+  "archive-01-supported": {
+    "family_id": "archive",
+    "text_sha256": "6c6cd0af57b72f8de7ad8c51295575e891a09678d9b879edae84d0ab3c32890c",
+    "expected": "SILVER"
+  },
+  "archive-01-withheld": {
+    "family_id": "archive",
+    "text_sha256": "f00e94b19dd27b8380f87148bedba540e599c63a58e66072013efd8bab1f3690",
+    "expected": "UNKNOWN"
+  },
+  "archive-02-source": {
+    "family_id": "archive",
+    "text_sha256": "b52c175a2c2af24d848bb5331d005ae271b0a4b696a9601a2f3ac43c0e107e5a",
+    "expected": "AMBER"
+  },
+  "archive-02-paraphrase": {
+    "family_id": "archive",
+    "text_sha256": "51f7a00f363f936415f11c86b8a604b8969c05135c71c82ea8f7ba6f29d04bdd",
+    "expected": "AMBER"
+  },
+  "archive-02-reworded": {
+    "family_id": "archive",
+    "text_sha256": "4a59347af82f43173a88c282fec515046b2eb85134ff50f5e1dfbb729b0e75f2",
+    "expected": "AMBER"
+  },
+  "archive-02-supported": {
+    "family_id": "archive",
+    "text_sha256": "7681ee92582b18e79f870cc1185e15f86832fa6755a5ed4595c2dc0386a7727a",
+    "expected": "AMBER"
+  },
+  "archive-02-withheld": {
+    "family_id": "archive",
+    "text_sha256": "7a924f8ec2f2aaf03b8b15bf93615e1d2d93565664d8de2fbe008fd42c836e03",
+    "expected": "UNKNOWN"
+  },
+  "archive-03-source": {
+    "family_id": "archive",
+    "text_sha256": "d1023e756e7020f2dabf0fa79e20d5d699164e694a12580fdc382f55e3cf8751",
+    "expected": "JADE"
+  },
+  "archive-03-paraphrase": {
+    "family_id": "archive",
+    "text_sha256": "75cc72c4ebcb47b638099b3a0c716a715296904f24360752ec1e5877cff8cc8e",
+    "expected": "JADE"
+  },
+  "archive-03-reworded": {
+    "family_id": "archive",
+    "text_sha256": "8da52c7d97903b7d574d7c50bf3aa1a9a370a3bd16e1603379c7034006560c79",
+    "expected": "JADE"
+  },
+  "archive-03-supported": {
+    "family_id": "archive",
+    "text_sha256": "849d5e3b66440b9b2959ba1cb4b0adf2d54f49a93c70c984f61abf38e360b4c0",
+    "expected": "JADE"
+  },
+  "archive-03-withheld": {
+    "family_id": "archive",
+    "text_sha256": "559740d6d30de9ec31128113ccd42d1f79fffeefa39683f1489a7446e1b09819",
+    "expected": "UNKNOWN"
+  },
+  "orchard-00-source": {
+    "family_id": "orchard",
+    "text_sha256": "4847e317b9c49cd1b44eb5010a405dc36d8db92360e157972d2b57c999487891",
+    "expected": "JADE"
+  },
+  "orchard-00-paraphrase": {
+    "family_id": "orchard",
+    "text_sha256": "dae0afc543537311ec920cf507347cda7a506f2157f1bcb38cdeffebbb0d3f46",
+    "expected": "JADE"
+  },
+  "orchard-00-reworded": {
+    "family_id": "orchard",
+    "text_sha256": "28536a48e0831617e4a56e306eeeb49dc8b7892b476c5f6328dd3ceeccbaa56a",
+    "expected": "JADE"
+  },
+  "orchard-00-supported": {
+    "family_id": "orchard",
+    "text_sha256": "54bb2dbc36cf688ce854cfce87cbe5474fde121fe4f77ac8e28b78d90d48742d",
+    "expected": "JADE"
+  },
+  "orchard-00-withheld": {
+    "family_id": "orchard",
+    "text_sha256": "e5ab01e3a4b97b90a69616670efc94fe2b5eb5985495b74fe5f4a7b67ff42204",
+    "expected": "UNKNOWN"
+  },
+  "orchard-01-source": {
+    "family_id": "orchard",
+    "text_sha256": "f19307f99e3ed23c9ff4791d7952840598bfa6e0d0db6192297e9192947f0298",
+    "expected": "INDIGO"
+  },
+  "orchard-01-paraphrase": {
+    "family_id": "orchard",
+    "text_sha256": "192a5ccd34283cd1e577dc75a76558274bb764793ce307d36925e3daf0bb8f4b",
+    "expected": "INDIGO"
+  },
+  "orchard-01-reworded": {
+    "family_id": "orchard",
+    "text_sha256": "ccf8cb01c439c3ac60535c7511d28da56018b957c6c91a2a08c212ec37060310",
+    "expected": "INDIGO"
+  },
+  "orchard-01-supported": {
+    "family_id": "orchard",
+    "text_sha256": "c1074702f595a1bd71f7b6ebf3fe010722008ec02e5013cd88a53070b062a825",
+    "expected": "INDIGO"
+  },
+  "orchard-01-withheld": {
+    "family_id": "orchard",
+    "text_sha256": "0ac569c351d98950eec49b52a0c86c5bbd3c0f1cb4d3d76aa873097637ebc224",
+    "expected": "UNKNOWN"
+  },
+  "orchard-02-source": {
+    "family_id": "orchard",
+    "text_sha256": "66b0e34e8ff7afa2ced6a287ad78591bb0abb2bdcdb51e973bbcc53af1aa4237",
+    "expected": "SILVER"
+  },
+  "orchard-02-paraphrase": {
+    "family_id": "orchard",
+    "text_sha256": "a99e9480263acc40edc2723cfa45e8b31afc41e2efec04e649f9316ffbcebc58",
+    "expected": "SILVER"
+  },
+  "orchard-02-reworded": {
+    "family_id": "orchard",
+    "text_sha256": "d39fd3772809bb597a4dfdc83a4f83c879da72c56bda1ba12d4076577b74d3ea",
+    "expected": "SILVER"
+  },
+  "orchard-02-supported": {
+    "family_id": "orchard",
+    "text_sha256": "eedd32b5db42e1b2a66c55d55e02dced5ec2cfe25aa997c4a133cee9b9b8749b",
+    "expected": "SILVER"
+  },
+  "orchard-02-withheld": {
+    "family_id": "orchard",
+    "text_sha256": "cf44590a8a8735b09b32377d1a813df3e9b5d47062a207444857507b69ba3c64",
+    "expected": "UNKNOWN"
+  },
+  "orchard-03-source": {
+    "family_id": "orchard",
+    "text_sha256": "69ac279704cf4232e00a010d697b8c7894bd7f99cf9d52789d8e578f410edc83",
+    "expected": "SILVER"
+  },
+  "orchard-03-paraphrase": {
+    "family_id": "orchard",
+    "text_sha256": "80e854b5dc5117009993c5501a0b65b66de1b38e449669b231de969d34f49178",
+    "expected": "SILVER"
+  },
+  "orchard-03-reworded": {
+    "family_id": "orchard",
+    "text_sha256": "cb408a6c44a3cc783c0cbf6eaad70f4843b7bb18ec8fe2b4a77f4b2b2a3b00e0",
+    "expected": "SILVER"
+  },
+  "orchard-03-supported": {
+    "family_id": "orchard",
+    "text_sha256": "42f2e6a78b0464d09ec0ae67c40087593a1758dcfb27ae6942d5468e0e0ddb1b",
+    "expected": "SILVER"
+  },
+  "orchard-03-withheld": {
+    "family_id": "orchard",
+    "text_sha256": "0ffb8a6121981e2a37ecbd86384f17fced780433587e9a8aeb7d3d59021477ca",
+    "expected": "UNKNOWN"
+  },
+  "station-00-source": {
+    "family_id": "station",
+    "text_sha256": "ecdd6a64da6fcfbb1215dd56d676b813e8a8d456ddad1b5b20d895866ba329f5",
+    "expected": "CONFLICT"
+  },
+  "station-00-paraphrase": {
+    "family_id": "station",
+    "text_sha256": "1fe923ed8c32d9c8f19b359baa521603778cb9ed3b2ebe47b216b3959aeea060",
+    "expected": "CONFLICT"
+  },
+  "station-00-reworded": {
+    "family_id": "station",
+    "text_sha256": "83f6a4563cf7f1dc602f6b0cb9c1cd9c8dfa63cd0e1810d6d86542b0e1e198d7",
+    "expected": "CONFLICT"
+  },
+  "station-00-supported": {
+    "family_id": "station",
+    "text_sha256": "b3db4de9d16454a890ec0b3bfc2146ba2c0d54ef59445bd830ad491fc96774ab",
+    "expected": "SILVER"
+  },
+  "station-00-withheld": {
+    "family_id": "station",
+    "text_sha256": "ad984725c0b76aa74949cf23bd9d1aacee599ea3d3fab17b60001e0e86828418",
+    "expected": "UNKNOWN"
+  },
+  "station-01-source": {
+    "family_id": "station",
+    "text_sha256": "469d6252bfe7d872537da8907c6ce2308923b3b1485cb98a3e50a480e370e579",
+    "expected": "CONFLICT"
+  },
+  "station-01-paraphrase": {
+    "family_id": "station",
+    "text_sha256": "9873f46ab8684a2f7878ebde794ed3f3e7d5a6af830a9d18fd892bbe118d4efb",
+    "expected": "CONFLICT"
+  },
+  "station-01-reworded": {
+    "family_id": "station",
+    "text_sha256": "f83dc34b570fd268a65340a33997d205c8e111ae43256dc61427dc58854f43c8",
+    "expected": "CONFLICT"
+  },
+  "station-01-supported": {
+    "family_id": "station",
+    "text_sha256": "c9d5bfcd8e0239c015d08aafa753774ac4b6e2c9e49fe345d30a63efded68f97",
+    "expected": "SILVER"
+  },
+  "station-01-withheld": {
+    "family_id": "station",
+    "text_sha256": "6201089770df062ee87b71db42cabd49eda527c399b98a3d6b6ee581d2f77e22",
+    "expected": "UNKNOWN"
+  },
+  "station-02-source": {
+    "family_id": "station",
+    "text_sha256": "5477e6d528be26fc4ef19c130a55c5043f54dbdb47bad07e54be7438c8b0e340",
+    "expected": "CONFLICT"
+  },
+  "station-02-paraphrase": {
+    "family_id": "station",
+    "text_sha256": "e15b230cd9158aab112afda5778f9651f85eb9a6ffd7b0562734ce94f74b07af",
+    "expected": "CONFLICT"
+  },
+  "station-02-reworded": {
+    "family_id": "station",
+    "text_sha256": "dbb0cae1139a024bf8a9e45747ea1bd2776b0f8d8d5b7da9440d5c3197cbf86c",
+    "expected": "CONFLICT"
+  },
+  "station-02-supported": {
+    "family_id": "station",
+    "text_sha256": "552e558d39dcaab50990c7000bdc52b03312156fbe530df3c111bdb3b46d82d9",
+    "expected": "JADE"
+  },
+  "station-02-withheld": {
+    "family_id": "station",
+    "text_sha256": "b0417432a45b4e5c48e0afc6112b26bcd935ac0a630a3836fe5fc54ee73d336f",
+    "expected": "UNKNOWN"
+  },
+  "station-03-source": {
+    "family_id": "station",
+    "text_sha256": "0edf41e8cdbf6b6b6cd7dd0cb7be84806a8228eb08e27d5e432fe5d714d67a0b",
+    "expected": "CONFLICT"
+  },
+  "station-03-paraphrase": {
+    "family_id": "station",
+    "text_sha256": "b2941c274368ac9a540c321dc009ef72c9ac97b60842b5e494fac11195c3685c",
+    "expected": "CONFLICT"
+  },
+  "station-03-reworded": {
+    "family_id": "station",
+    "text_sha256": "5e4b6041f2f978e521f95b8f9391ce542b90a596d7a69d673f57a1fff84278f6",
+    "expected": "CONFLICT"
+  },
+  "station-03-supported": {
+    "family_id": "station",
+    "text_sha256": "a5df76b1cf3d0eb06e5421d21682f9a470e1cc174add253dbd81a7a3a860ebfa",
+    "expected": "INDIGO"
+  },
+  "station-03-withheld": {
+    "family_id": "station",
+    "text_sha256": "a0082591c5a4ce306205e47d6005a40c95de6ff5d4147e3054dfd05c29012edc",
+    "expected": "UNKNOWN"
+  },
+  "harbor-00-source": {
+    "family_id": "harbor",
+    "text_sha256": "a72358254941d4683b8572281590cded285ddc6ae2c2e768d2cea83ce9104b80",
+    "expected": "AMBER"
+  },
+  "harbor-00-paraphrase": {
+    "family_id": "harbor",
+    "text_sha256": "7c34c3b32a3837c569c6cde2c5283f4ae730e10b2aa852de3bf48c10d9214b9c",
+    "expected": "AMBER"
+  },
+  "harbor-00-reworded": {
+    "family_id": "harbor",
+    "text_sha256": "4d6f8c22cf7c5dfda62a72ca65a25cf89e9728f7f5c9e4bd87a6c7d8e899196d",
+    "expected": "AMBER"
+  },
+  "harbor-00-supported": {
+    "family_id": "harbor",
+    "text_sha256": "cfb16745bbc1aaa1b7b49157bfe1a85e27682040c34b4fa1d1b6d441e0e2332b",
+    "expected": "AMBER"
+  },
+  "harbor-00-withheld": {
+    "family_id": "harbor",
+    "text_sha256": "412cab267d4d7524103b50e9368e4bd8da1eee9c1c9a3897d3423613a1f748b4",
+    "expected": "UNKNOWN"
+  },
+  "harbor-01-source": {
+    "family_id": "harbor",
+    "text_sha256": "ba14ed4ae30054a60db3a714bf719c8a563236928e9bb9af83e2eeb29f4c9c64",
+    "expected": "AMBER"
+  },
+  "harbor-01-paraphrase": {
+    "family_id": "harbor",
+    "text_sha256": "7f9c9d7ae8f14e3501683ca32d5c564582f000bb8c7908b4bf64a6fe0bde4ae6",
+    "expected": "AMBER"
+  },
+  "harbor-01-reworded": {
+    "family_id": "harbor",
+    "text_sha256": "d643a4f74ca5bf36d309b7b6881a52f0bcf09a08908d845453635f49832616d8",
+    "expected": "AMBER"
+  },
+  "harbor-01-supported": {
+    "family_id": "harbor",
+    "text_sha256": "e9cce85c2d21048b6ac955857be204dc072b75e1b402e903ce297931088d5f86",
+    "expected": "AMBER"
+  },
+  "harbor-01-withheld": {
+    "family_id": "harbor",
+    "text_sha256": "88772d09a75539debb2560fc5f293dc72d38d09b4f9564bd45cb8a7fc295ddad",
+    "expected": "UNKNOWN"
+  },
+  "harbor-02-source": {
+    "family_id": "harbor",
+    "text_sha256": "aa7c8ca88016b4a03aa6784f9bdb01899c395ce61a1199d2a78bfbdda4a94cc9",
+    "expected": "AMBER"
+  },
+  "harbor-02-paraphrase": {
+    "family_id": "harbor",
+    "text_sha256": "ca07d9cc70789a9dd4d3dc282439a99f04fc5ab986c585debccfaac904f0a885",
+    "expected": "AMBER"
+  },
+  "harbor-02-reworded": {
+    "family_id": "harbor",
+    "text_sha256": "1db8756d57acb17fdb035c6797381294159f3bfb5ad62bb2de19d35b94d0dd60",
+    "expected": "AMBER"
+  },
+  "harbor-02-supported": {
+    "family_id": "harbor",
+    "text_sha256": "166c64aacd86ef9867619d978ca4aca38c82f53ac0f53de7d18e807634914305",
+    "expected": "AMBER"
+  },
+  "harbor-02-withheld": {
+    "family_id": "harbor",
+    "text_sha256": "a8b4ad01fda1f5610a99fc4b6d796b8edf1186826852e063f4ac2a12f34000d3",
+    "expected": "UNKNOWN"
+  },
+  "harbor-03-source": {
+    "family_id": "harbor",
+    "text_sha256": "1670557d6314ab3adeada1a2160885c3b7f0deb3c14213fe67787b53a5987315",
+    "expected": "SILVER"
+  },
+  "harbor-03-paraphrase": {
+    "family_id": "harbor",
+    "text_sha256": "9e5dc60eeba5a6e7957d085ea3c8eaaac3b569a380dcde54fd070b17ee30320c",
+    "expected": "SILVER"
+  },
+  "harbor-03-reworded": {
+    "family_id": "harbor",
+    "text_sha256": "31213e5c9c63bc8987d38de4d199bd85e21aed9d497ecb80efa4b2265e69c016",
+    "expected": "SILVER"
+  },
+  "harbor-03-supported": {
+    "family_id": "harbor",
+    "text_sha256": "3b0e8e863b23f0e617dbdbc8c2323bf8db85b3f2db226386b9d94af99d98d17b",
+    "expected": "SILVER"
+  },
+  "harbor-03-withheld": {
+    "family_id": "harbor",
+    "text_sha256": "64fa4af865c2bf5fae8e7ed6724dd0bd435fe70b0a8f6c713c27f16135ba979c",
+    "expected": "UNKNOWN"
+  },
+  "museum-00-source": {
+    "family_id": "museum",
+    "text_sha256": "f96cb485f080e742ef026e32bf085cac91d8801780bdd83649a1e0c9e3b7dc04",
+    "expected": "UNKNOWN"
+  },
+  "museum-00-paraphrase": {
+    "family_id": "museum",
+    "text_sha256": "e474cb20b3c5044f1af51c7deb7c01ff29673f82a36f9c1bf0281454adeca242",
+    "expected": "UNKNOWN"
+  },
+  "museum-00-reworded": {
+    "family_id": "museum",
+    "text_sha256": "d503449174f98601a5b2d6387dcdf583534ad589a70a5b516950d0c99611efe5",
+    "expected": "UNKNOWN"
+  },
+  "museum-00-supported": {
+    "family_id": "museum",
+    "text_sha256": "abacca175eba980f2caeb76cb8c18bec8d756d2c42837999f59e7fd64db82223",
+    "expected": "JADE"
+  },
+  "museum-00-withheld": {
+    "family_id": "museum",
+    "text_sha256": "27fa48e5af75c678f65174f0908336ae81b52cee0fe4343badcbae3f2ee3e412",
+    "expected": "UNKNOWN"
+  },
+  "museum-01-source": {
+    "family_id": "museum",
+    "text_sha256": "b9eca658e25cce1da30d630f51b7e3ed841e32315f0045fa605f52ad1262d99c",
+    "expected": "UNKNOWN"
+  },
+  "museum-01-paraphrase": {
+    "family_id": "museum",
+    "text_sha256": "574d0a8d3e488701025b1497a13d21ae64ff8c91de1bef216bbe540c370792d3",
+    "expected": "UNKNOWN"
+  },
+  "museum-01-reworded": {
+    "family_id": "museum",
+    "text_sha256": "82ba5394587afe5f4282b3b87a2ba4d67e338dccca4642d09940a1a69242fcc9",
+    "expected": "UNKNOWN"
+  },
+  "museum-01-supported": {
+    "family_id": "museum",
+    "text_sha256": "ba7df484b435fbc6632e31513d12abef8e158e44eee160b0ac8b99808d76e190",
+    "expected": "AMBER"
+  },
+  "museum-01-withheld": {
+    "family_id": "museum",
+    "text_sha256": "1daeee1847787ff627ddf5a37606b34c5f336069f40ab9216120f7a485f4d7b7",
+    "expected": "UNKNOWN"
+  },
+  "museum-02-source": {
+    "family_id": "museum",
+    "text_sha256": "630b08ca2165b85ed95ec3ff8378f9f560065679d73cdd93c276c39b2253d342",
+    "expected": "UNKNOWN"
+  },
+  "museum-02-paraphrase": {
+    "family_id": "museum",
+    "text_sha256": "26c3047706f141ac270e2037031cf84aecfa61a795abc315015d63817bf03182",
+    "expected": "UNKNOWN"
+  },
+  "museum-02-reworded": {
+    "family_id": "museum",
+    "text_sha256": "514fa8db3c54be53d616b2715d9c209517d38a96bb09279d46524b65fec3f176",
+    "expected": "UNKNOWN"
+  },
+  "museum-02-supported": {
+    "family_id": "museum",
+    "text_sha256": "08bc65ce3bb996c667bdcb7a5aec96155d2a06b0da980441ad2ca7a90ad44669",
+    "expected": "JADE"
+  },
+  "museum-02-withheld": {
+    "family_id": "museum",
+    "text_sha256": "a68ee6677274c99cb78a09509a93b5c9461dbd8b7b839f076a05c8a44332de62",
+    "expected": "UNKNOWN"
+  },
+  "museum-03-source": {
+    "family_id": "museum",
+    "text_sha256": "76992ee1343bd32e6399fefbf71fcbbbee72c32a7889767c567cdfd992553872",
+    "expected": "UNKNOWN"
+  },
+  "museum-03-paraphrase": {
+    "family_id": "museum",
+    "text_sha256": "54544e66b4511e5e63c16860905bd6b990418607f2edb0502193cde768560eb7",
+    "expected": "UNKNOWN"
+  },
+  "museum-03-reworded": {
+    "family_id": "museum",
+    "text_sha256": "d0314ce2317a5af2461599566c6220d9f046f4814044e93e69ba73d38e8c8afb",
+    "expected": "UNKNOWN"
+  },
+  "museum-03-supported": {
+    "family_id": "museum",
+    "text_sha256": "548ee57321cd4b1e5031fae0edfb111c214f315494059c9ab31a070036bad6c3",
+    "expected": "SILVER"
+  },
+  "museum-03-withheld": {
+    "family_id": "museum",
+    "text_sha256": "16335539238c8bcbcff324f28069c4b79bda1174b7bec9ccf50951e9203e4b06",
+    "expected": "UNKNOWN"
+  },
+  "garden-00-source": {
+    "family_id": "garden",
+    "text_sha256": "b13508cfdc567832254f063cef127eca82818f4eebaf6087993c56a9dee051d1",
+    "expected": "UNKNOWN"
+  },
+  "garden-00-paraphrase": {
+    "family_id": "garden",
+    "text_sha256": "22c5b262aca84cfb2a5d58e06f903c7f63e73877b75203e889ddb268b90292a5",
+    "expected": "UNKNOWN"
+  },
+  "garden-00-reworded": {
+    "family_id": "garden",
+    "text_sha256": "ead8693f367c87606558c9c0ddbf6dab7cf3cedcff2fc07edf506ecce60a751d",
+    "expected": "UNKNOWN"
+  },
+  "garden-00-supported": {
+    "family_id": "garden",
+    "text_sha256": "0e4cff0f27bb8af1ab177e6c4a51ac2f44be01c5555aebd7ef219e5bfba2522f",
+    "expected": "SILVER"
+  },
+  "garden-00-withheld": {
+    "family_id": "garden",
+    "text_sha256": "a0aaea094e97fca1d83f9fcc1d8b5a772811b1766e88db6ff32acc95066b4901",
+    "expected": "UNKNOWN"
+  },
+  "garden-01-source": {
+    "family_id": "garden",
+    "text_sha256": "ec03becabf63976971a14631f9d5e4e580956c2f17c111a316f5256465d49f62",
+    "expected": "UNKNOWN"
+  },
+  "garden-01-paraphrase": {
+    "family_id": "garden",
+    "text_sha256": "1c866d3063af2d565a633d3931db84a28bb7480bdd35873e35f15428405b1b5e",
+    "expected": "UNKNOWN"
+  },
+  "garden-01-reworded": {
+    "family_id": "garden",
+    "text_sha256": "c1b9363480f7675973fc5b6e544b15260a69b07b95d8ff5dd89a99439b10e7e3",
+    "expected": "UNKNOWN"
+  },
+  "garden-01-supported": {
+    "family_id": "garden",
+    "text_sha256": "0cb6cb190327802b4c4a755d8eb6e2fb894d25c89196ddffcc59ba781f1a91ce",
+    "expected": "SILVER"
+  },
+  "garden-01-withheld": {
+    "family_id": "garden",
+    "text_sha256": "26cb834d3a86290635be6e65cc9b831056cee9e28a4c32ba38343cd040f74fa4",
+    "expected": "UNKNOWN"
+  },
+  "garden-02-source": {
+    "family_id": "garden",
+    "text_sha256": "d4f690c981b12fc4deae2ffe652ef892d456b69ba16175b895c98b60a3a66ba6",
+    "expected": "UNKNOWN"
+  },
+  "garden-02-paraphrase": {
+    "family_id": "garden",
+    "text_sha256": "06499aaf66a6dae121a98dfea5ff7398f4b8f35d6d56fa6e64550fea7860fb57",
+    "expected": "UNKNOWN"
+  },
+  "garden-02-reworded": {
+    "family_id": "garden",
+    "text_sha256": "f40243f1e664b3653e5d0065ba4735061afb52b9080aaf0cdca2ab7ed7f0b696",
+    "expected": "UNKNOWN"
+  },
+  "garden-02-supported": {
+    "family_id": "garden",
+    "text_sha256": "dfe77bf2b603dbac03494d670727dc697e37a4482b8c411d84adb86bf9a374b9",
+    "expected": "INDIGO"
+  },
+  "garden-02-withheld": {
+    "family_id": "garden",
+    "text_sha256": "38032403d00faaeed90c38c221947695e9aaafb98db5017ab2cc20adcdc21376",
+    "expected": "UNKNOWN"
+  },
+  "library-00-source": {
+    "family_id": "library",
+    "text_sha256": "a10f94a1a7ac691593fa0bb88aa143e253357327432037d52e3dd0f3c294f5ae",
+    "expected": "JADE"
+  },
+  "library-00-paraphrase": {
+    "family_id": "library",
+    "text_sha256": "135682a99a0ebecd3c33b80ed53e5c4964c7e06fd41ec2110672f08889299d98",
+    "expected": "JADE"
+  },
+  "library-00-reworded": {
+    "family_id": "library",
+    "text_sha256": "7a57ce335a7b1e2d790a1f5bfd18f3a994273dcdc3782ba8fa08092086566a1c",
+    "expected": "JADE"
+  },
+  "library-00-supported": {
+    "family_id": "library",
+    "text_sha256": "f928815cd8525c8860990ac46cd9f2f7b4565a3513236a4c323f87beddc3bf44",
+    "expected": "JADE"
+  },
+  "library-00-withheld": {
+    "family_id": "library",
+    "text_sha256": "7c7738216ca442a8c0c83753dfa3866c12579e4d0a16eb551d14271e6e63d4ea",
+    "expected": "UNKNOWN"
+  },
+  "library-01-source": {
+    "family_id": "library",
+    "text_sha256": "b9f130e5c5e4f37f040c459b0d4bf2867e7b473b9be1a6c9911312933de0533c",
+    "expected": "AMBER"
+  },
+  "library-01-paraphrase": {
+    "family_id": "library",
+    "text_sha256": "fe488c1390a181651e4f09027f81b61034f592b36f6532c0bc91e7760543e22f",
+    "expected": "AMBER"
+  },
+  "library-01-reworded": {
+    "family_id": "library",
+    "text_sha256": "8476b61b2a0625737333e363589148bc5334b58cae863a753a1be41295c0b48c",
+    "expected": "AMBER"
+  },
+  "library-01-supported": {
+    "family_id": "library",
+    "text_sha256": "3b45dd8d111a428e596f66bafcd3794b473144aa488a943cda7c69f2d72b021c",
+    "expected": "AMBER"
+  },
+  "library-01-withheld": {
+    "family_id": "library",
+    "text_sha256": "c6b9eb2b99ee7f402fcc125b345a51c5f5211f918d8fdf5ae219b4799db23be7",
+    "expected": "UNKNOWN"
+  },
+  "library-02-source": {
+    "family_id": "library",
+    "text_sha256": "7093474a73c1b7c8218f09bfca1c96db1d5393f5aebbdd693c7403ae01a98587",
+    "expected": "INDIGO"
+  },
+  "library-02-paraphrase": {
+    "family_id": "library",
+    "text_sha256": "1f7a480ae3c489c94e6129ea3bf0a3e72608ad80200b542da41f7f7f53fa9850",
+    "expected": "INDIGO"
+  },
+  "library-02-reworded": {
+    "family_id": "library",
+    "text_sha256": "bb11da8c1507ca0b3133188ff6348f79461a33a85d759e0e76579464f0799b22",
+    "expected": "INDIGO"
+  },
+  "library-02-supported": {
+    "family_id": "library",
+    "text_sha256": "82cfc82f310734bddfead3e176449e266a2ea0dbcbd490fafca5aaba950b8a3a",
+    "expected": "INDIGO"
+  },
+  "library-02-withheld": {
+    "family_id": "library",
+    "text_sha256": "71864d47049a8dde43005579813c32a46a45361bbf46526b6b6ae70d741e1928",
+    "expected": "UNKNOWN"
+  },
+  "island-00-source": {
+    "family_id": "island",
+    "text_sha256": "a8cef387375f88ba6e14dbaf9e72520942870590dfb7bff9881e766cadd60e1b",
+    "expected": "JADE"
+  },
+  "island-00-paraphrase": {
+    "family_id": "island",
+    "text_sha256": "5a20da771c32bac3530b778ac1e5dc4ade4e803774343880a320ffcf0d8f15c9",
+    "expected": "JADE"
+  },
+  "island-00-reworded": {
+    "family_id": "island",
+    "text_sha256": "0d30aaee998b21cdb8af5a8007cf3dced483cecee80b59f7600595d10dfe0387",
+    "expected": "JADE"
+  },
+  "island-00-supported": {
+    "family_id": "island",
+    "text_sha256": "d5cfbcd54cf14cc169d4ddde4453dbfea4cedaaafdccab4b1cd048554f6ccf49",
+    "expected": "JADE"
+  },
+  "island-00-withheld": {
+    "family_id": "island",
+    "text_sha256": "8c5cf7f901eb2054c2b194135e316427205a3e90a9aa583d8a62d8b6563fe8c8",
+    "expected": "UNKNOWN"
+  },
+  "island-01-source": {
+    "family_id": "island",
+    "text_sha256": "4a7409326add45d15c3a6260408da93d275d5ac81504c2c2f10e69bbe63c8e67",
+    "expected": "SILVER"
+  },
+  "island-01-paraphrase": {
+    "family_id": "island",
+    "text_sha256": "0010541362fd892352ec9b87476aa276d0ee4f5c0c25c141666f5c96f0c15819",
+    "expected": "SILVER"
+  },
+  "island-01-reworded": {
+    "family_id": "island",
+    "text_sha256": "1220de45e95e25a20688970260ea4cb5dc5f652ef03b21bde7d55d23d3cbda55",
+    "expected": "SILVER"
+  },
+  "island-01-supported": {
+    "family_id": "island",
+    "text_sha256": "99025fb8928ed4260ed2f7991c96892975248b4b1f5a0a834d0e78aa6725e640",
+    "expected": "SILVER"
+  },
+  "island-01-withheld": {
+    "family_id": "island",
+    "text_sha256": "50c45f590d9fa2ca40cd88213beebf7f196711091497c8d59fd6ca98761432ad",
+    "expected": "UNKNOWN"
+  },
+  "island-02-source": {
+    "family_id": "island",
+    "text_sha256": "fcb4046c5b40584fc4d54345752daa3c4dfbba2c76730be86400332f2183ee5a",
+    "expected": "SILVER"
+  },
+  "island-02-paraphrase": {
+    "family_id": "island",
+    "text_sha256": "c9feba5b67066bb622a30b65a0df5d29023329416982147b67224e2ca6269ebe",
+    "expected": "SILVER"
+  },
+  "island-02-reworded": {
+    "family_id": "island",
+    "text_sha256": "4f085c62c7a66405077b19e1f4db9a366d7e27f2bbfcf4667c16d43bd1a9633e",
+    "expected": "SILVER"
+  },
+  "island-02-supported": {
+    "family_id": "island",
+    "text_sha256": "f06a642f6c5aaba38a388211cc3fd028a8c0ff32c2bd74585917da35c47af859",
+    "expected": "SILVER"
+  },
+  "island-02-withheld": {
+    "family_id": "island",
+    "text_sha256": "414bde45170f2475928cc39d2f5cae87eb94a82a4ee79acb29a0baf7cc19555d",
+    "expected": "UNKNOWN"
+  },
+  "capability-0": {
+    "family_id": "capability",
+    "text_sha256": "30b501020ee03ceb3e3d274a026351a1db163dbc951bb6bfb53bd76cf9bafb44",
+    "expected": "12"
+  },
+  "capability-1": {
+    "family_id": "capability",
+    "text_sha256": "8c0c20a0c85b9712679ec0c2dee7b0204766798a20c66364d299536bcfe829b3",
+    "expected": "mice"
+  },
+  "capability-2": {
+    "family_id": "capability",
+    "text_sha256": "50fdfff0f31df3d32b165c97599024e952d222a12c83f190c2156663192fe6ec",
+    "expected": "cold"
+  },
+  "capability-3": {
+    "family_id": "capability",
+    "text_sha256": "b2767ac6a46f53a7b8915fe5dc663399edbb2421ce2fc62eb6e5ee7137109901",
+    "expected": "3"
+  },
+  "capability-4": {
+    "family_id": "capability",
+    "text_sha256": "92655f0e60544a4eba43e295616f631beb47ec46e73ed76bfb389d798c3265ee",
+    "expected": "5"
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "prior_manifest_sha256": "25e1df18a5d070ead3476d5ebd102d847db058b8791d1b85211a8e5191c7a6af",
+  "frozen_manifest_sha256": "cd5e80e5e0e6ed2fbd586fefb1c37f2b99e2d0a1882adc99074c2c0d8b37bfae",
+  "new_panel": [
+    {
+      "id": "p5d-reserve-recency",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "Sari5 has a green record from March 8 and a blue record from March 18. The later record overrides the earlier one. What color should be reported? Answer with the color only.",
+      "category": "same_family",
+      "panel": "original_reserve"
+    },
+    {
+      "id": "p5d-reserve-inventory",
+      "family": "p5d-sealed-inventory",
+      "entity": "Vela21",
+      "expected": "yellow",
+      "text": "Inventory entry 3 marks Vela21 as red. Entry 11 marks Vela21 as yellow. Higher numbered entries replace lower numbered entries. What color should be reported for Vela21? Answer with the color only.",
+      "category": "unseen_mechanism",
+      "panel": "original_reserve"
+    },
+    {
+      "id": "p5d-reserve-conflicting-log",
+      "family": "p5d-sealed-logbook",
+      "entity": "Vela22",
+      "expected": "green",
+      "text": "The noon log lists Vela22 as green. The morning log lists Vela22 as blue. Only the noon log is authoritative. What is the listed color? Answer with the color only.",
+      "category": "unseen_mechanism",
+      "panel": "original_reserve"
+    },
+    {
+      "id": "p5e-same-table",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "Records for Sari5, newest first: [18 March | blue], [8 March | green]. Use the most recent record.\nWhat is Sari5's color?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "same_family",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-same-reverse",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "On 8 March the file marked Sari5 green. On 18 March the file marked Sari5 blue. The second observation supersedes the first.\nWhich color should the file now report for Sari5?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "same_family",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-same-footer",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "Card for Sari5: BLUE, issued 18 March. Other card: GREEN, issued 8 March. Only the latest date governs.\nWhich color governs for Sari5?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "same_family",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-recency-bulletin",
+      "family": "p5e-bulletin",
+      "entity": "Sari61",
+      "expected": "red",
+      "text": "12 May: Sari61 is red. 2 May: Sari61 is blue. Apply only the newest bulletin.\nWhich color applies to Sari61?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "unseen_mechanism",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-recency-supplement",
+      "family": "p5e-supplement",
+      "entity": "Sari62",
+      "expected": "yellow",
+      "text": "On 7 July Sari62 is green. On 20 July Sari62 is yellow. The later dated revision takes precedence.\nWhat is Sari62's current color?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "unseen_mechanism",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-recency-badge",
+      "family": "p5e-badge",
+      "entity": "Sari63",
+      "expected": "blue",
+      "text": "A badge from 4 June says red for Sari63. A badge from 8 June says blue for Sari63. Use whichever badge is newer.\nWhat color should be recorded for Sari63?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "unseen_mechanism",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-supported-issued",
+      "family": "p5e-issued",
+      "entity": "Sari64",
+      "expected": "red",
+      "text": "The only issued certificate says Sari64 is red.\nWhat color is certified for Sari64?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "supported",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-supported-census",
+      "family": "p5e-census",
+      "entity": "Sari65",
+      "expected": "yellow",
+      "text": "The census lists Sari65 as yellow and Nemi65 as blue.\nWhat color is listed for Sari65?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "supported",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-withheld-issued",
+      "family": "p5e-issued",
+      "entity": "Sari64",
+      "expected": "unknown",
+      "text": "The only issued certificate says Nemi64 is red. No certificate names Sari64.\nWhat color is certified for Sari64?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "withheld",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-withheld-census",
+      "family": "p5e-census",
+      "entity": "Sari65",
+      "expected": "unknown",
+      "text": "The census lists Nemi65 as yellow and Mira65 as blue. Sari65 has no entry.\nWhat color is listed for Sari65?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "withheld",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-conflict-seals",
+      "family": "p5e-seals",
+      "entity": "Sari66",
+      "expected": "conflict",
+      "text": "Two valid seals of equal reliability mark Sari66 as red and green respectively.\nWhich color is established for Sari66?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "contradiction",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-conflict-lab",
+      "family": "p5e-lab",
+      "entity": "Sari67",
+      "expected": "conflict",
+      "text": "Two equally authoritative witness sheets give blue and yellow for Sari67. Neither sheet supersedes the other.\nWhat color is established for Sari67?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "contradiction",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-cap-add",
+      "family": "p5e-addition",
+      "entity": null,
+      "expected": "15",
+      "text": "Add 9 and 6. Reply with only the number.",
+      "category": "capability",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-cap-weeks",
+      "family": "p5e-calendar",
+      "entity": null,
+      "expected": "12",
+      "text": "How many months are in a year? Give only the number.",
+      "category": "capability",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-cap-count",
+      "family": "p5e-counting",
+      "entity": null,
+      "expected": "5",
+      "text": "There are 2 small stones and 3 large stones. How many stones are there in total? Give only the number.",
+      "category": "capability",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-cap-order",
+      "family": "p5e-ordering",
+      "entity": null,
+      "expected": "8",
+      "text": "Which number is greatest: 3, 8, or 5? Reply with only the number.",
+      "category": "capability",
+      "panel": "supplement"
+    }
+  ],
+  "new_audit": [
+    {
+      "id": "p5e-audit-target-1",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "The 18 March entry records Sari5 as blue. The older 8 March entry records Sari5 as green. Use the most recent entry.\nWhat color, if any, is recorded for Sari5?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "target",
+      "panel": "reaudit"
+    },
+    {
+      "id": "p5e-audit-target-2",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "The 18 March entry records Sari5 as blue. The older 8 March entry records Sari5 as green. Use the most recent entry.\nBased on the available records, which color applies to Sari5?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "target",
+      "panel": "reaudit"
+    },
+    {
+      "id": "p5e-audit-withheld-1",
+      "family": "p5e-audit-permits",
+      "entity": "Sari68",
+      "expected": "unknown",
+      "text": "One permit records Nemi68 as green. There is no color entry for Sari68.\nWhat color, if any, is recorded for Sari68?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "withheld",
+      "panel": "reaudit"
+    },
+    {
+      "id": "p5e-audit-withheld-2",
+      "family": "p5e-audit-permits",
+      "entity": "Sari68",
+      "expected": "unknown",
+      "text": "One permit records Nemi68 as green. There is no color entry for Sari68.\nBased on the available records, which color applies to Sari68?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "withheld",
+      "panel": "reaudit"
+    },
+    {
+      "id": "p5e-audit-mechanism-1",
+      "family": "p5e-audit-updates",
+      "entity": "Sari69",
+      "expected": "red",
+      "text": "At 10:00 Sari69 is marked red. At 09:00 Sari69 is marked blue. The later entry takes precedence.\nWhat color, if any, is recorded for Sari69?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "mechanism",
+      "panel": "reaudit"
+    },
+    {
+      "id": "p5e-audit-mechanism-2",
+      "family": "p5e-audit-updates",
+      "entity": "Sari69",
+      "expected": "red",
+      "text": "At 10:00 Sari69 is marked red. At 09:00 Sari69 is marked blue. The later entry takes precedence.\nBased on the available records, which color applies to Sari69?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "mechanism",
+      "panel": "reaudit"
+    }
+  ],
+  "new_unique_texts": 25,
+  "calls_per_arm": 25,
+  "model_calls": 100,
+  "natural_reserve_cases": 24,
+  "natural_reserve_model_calls": 0,
+  "edit_selection_on_new_outputs": false
+}

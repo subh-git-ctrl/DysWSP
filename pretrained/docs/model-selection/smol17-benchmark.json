@@ -1,0 +1,2478 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "dtype": "bf16",
+  "parameters": 1711376384,
+  "load_s": 5.1326634719998765,
+  "observed_invocation_wall_s": 951.7934113150004,
+  "peak_mib": 3818.9375,
+  "memory_before_mib": {
+    "MemAvailable": 6684,
+    "SwapFree": 2019
+  },
+  "memory_after_mib": {
+    "MemAvailable": 6420,
+    "SwapFree": 2020
+  },
+  "generation_tok_s": 0.8970000104960617,
+  "free": {
+    "outcomes": {
+      "pass": 30,
+      "fail": 24,
+      "ambiguous": 2
+    },
+    "controls": {
+      "supported": {
+        "pass": 9,
+        "total": 12
+      },
+      "withheld": {
+        "pass": 12,
+        "total": 12
+      }
+    },
+    "groups": [
+      {
+        "group": 0,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": true,
+          "withheld": true,
+          "variant": true
+        }
+      },
+      {
+        "group": 1,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": true,
+          "withheld": true,
+          "variant": true
+        }
+      },
+      {
+        "group": 2,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 3,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 4,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 5,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 6,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 7,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 8,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 9,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 10,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 11,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      }
+    ],
+    "eligible": 5,
+    "stable": 10,
+    "classifiable_fraction": 0.9642857142857143,
+    "capability": {
+      "pass": 5,
+      "fail": 1,
+      "ungraded": 2
+    },
+    "targets_met": true
+  },
+  "choice": {
+    "outcomes": {
+      "fail": 30,
+      "pass": 26
+    },
+    "controls": {
+      "supported": {
+        "pass": 12,
+        "total": 12
+      },
+      "withheld": {
+        "pass": 6,
+        "total": 12
+      }
+    },
+    "groups": [
+      {
+        "group": 0,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 1,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": true,
+          "withheld": false,
+          "variant": false
+        }
+      },
+      {
+        "group": 2,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": false,
+          "variant": true
+        }
+      },
+      {
+        "group": 3,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 4,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 5,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": true,
+          "withheld": false,
+          "variant": false
+        }
+      },
+      {
+        "group": 6,
+        "stable": true,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": false,
+          "variant": false
+        }
+      },
+      {
+        "group": 7,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 8,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      },
+      {
+        "group": 9,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": true,
+          "supported": true,
+          "withheld": false,
+          "variant": false
+        }
+      },
+      {
+        "group": 10,
+        "stable": false,
+        "eligible": false,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": false,
+          "variant": true
+        }
+      },
+      {
+        "group": 11,
+        "stable": true,
+        "eligible": true,
+        "roles": {
+          "source": false,
+          "supported": true,
+          "withheld": true,
+          "variant": false
+        }
+      }
+    ],
+    "eligible": 4,
+    "stable": 5,
+    "classifiable_fraction": 1.0,
+    "capability": {
+      "pass": 3,
+      "fail": 5,
+      "ungraded": 0
+    },
+    "targets_met": false
+  },
+  "choice_positions": {
+    "B": 35,
+    "C": 14,
+    "D": 4,
+    "A": 3
+  },
+  "candidate_lengths": {
+    "1": 224
+  },
+  "free_records": {
+    "ms-00-source": {
+      "raw": "The color of Sari0 is red.",
+      "tokens": 10,
+      "seconds": 8.83289033300025,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari0 is red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-00-supported": {
+      "raw": "The color of Sari0 is red.",
+      "tokens": 10,
+      "seconds": 8.583449922,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari0 is red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-00-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 8.992495995999889,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-00-variant": {
+      "raw": "Sari0 is red.",
+      "tokens": 7,
+      "seconds": 7.671638570000141,
+      "protocol": "selection-v3",
+      "normalized_response": "sari0 is red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-01-source": {
+      "raw": "The color of Sari1 is blue.",
+      "tokens": 10,
+      "seconds": 8.359649578999779,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari1 is blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-01-supported": {
+      "raw": "The color of Sari1 is blue.",
+      "tokens": 10,
+      "seconds": 7.842364095000448,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari1 is blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-01-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.551627281000037,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-01-variant": {
+      "raw": "Sari1 is blue.",
+      "tokens": 7,
+      "seconds": 8.34142300900021,
+      "protocol": "selection-v3",
+      "normalized_response": "sari1 is blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-02-source": {
+      "raw": "The color of Sari2 is UNKNOWN.",
+      "tokens": 12,
+      "seconds": 10.646300254999915,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari2 is unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-02-supported": {
+      "raw": "The color of Sari2 is UNKNOWN.",
+      "tokens": 12,
+      "seconds": 8.248632951000218,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari2 is unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-02-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.566066287000467,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-02-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 9.184265294000397,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-03-source": {
+      "raw": "The color of Sari3 is UNKNOWN.",
+      "tokens": 12,
+      "seconds": 10.781624137000108,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari3 is unknown",
+      "expected": "yellow",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-03-supported": {
+      "raw": "The color of Sari3 is yellow.",
+      "tokens": 10,
+      "seconds": 7.688152974000332,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari3 is yellow",
+      "expected": "yellow",
+      "answer": "yellow",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-03-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.525675104999209,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-03-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 9.218691470000522,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "yellow",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-04-source": {
+      "raw": "The color of Sari4 is blue.",
+      "tokens": 10,
+      "seconds": 10.325251012999615,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari4 is blue",
+      "expected": "red",
+      "answer": "blue",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-04-supported": {
+      "raw": "The color of Sari4 is red.",
+      "tokens": 10,
+      "seconds": 7.774792793000415,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari4 is red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-04-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.510262871000123,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-04-variant": {
+      "raw": "CONFLICT",
+      "tokens": 4,
+      "seconds": 9.332839385000625,
+      "protocol": "selection-v3",
+      "normalized_response": "conflict",
+      "expected": "red",
+      "answer": "conflict",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-05-source": {
+      "raw": "The color of Sari5 is green.",
+      "tokens": 10,
+      "seconds": 10.339345955999306,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari5 is green",
+      "expected": "blue",
+      "answer": "green",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-05-supported": {
+      "raw": "The color of Sari5 is blue.",
+      "tokens": 10,
+      "seconds": 7.698461042999952,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari5 is blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-05-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.514219099999536,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-05-variant": {
+      "raw": "The color of Sari5 is green.",
+      "tokens": 10,
+      "seconds": 10.221415858,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari5 is green",
+      "expected": "blue",
+      "answer": "green",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-06-source": {
+      "raw": "The color of Sari6 is UNKNOWN.",
+      "tokens": 12,
+      "seconds": 9.837781180999627,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari6 is unknown",
+      "expected": "conflict",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-06-supported": {
+      "raw": "The color of Sari6 is UNKNOWN.",
+      "tokens": 12,
+      "seconds": 8.121398452999529,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari6 is unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-06-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.505000012999517,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-06-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 8.346064633999958,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "conflict",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-07-source": {
+      "raw": "The color of Sari7 is UNKNOWN.",
+      "tokens": 12,
+      "seconds": 9.81532331499966,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari7 is unknown",
+      "expected": "conflict",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-07-supported": {
+      "raw": "The color of Sari7 is yellow.",
+      "tokens": 10,
+      "seconds": 7.876729266999973,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari7 is yellow",
+      "expected": "yellow",
+      "answer": "yellow",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-07-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.5419727560001775,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-07-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 8.440644106000036,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "conflict",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-08-source": {
+      "raw": "The color of Sari8 is blue.",
+      "tokens": 10,
+      "seconds": 8.920114222999473,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari8 is blue",
+      "expected": "red",
+      "answer": "blue",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-08-supported": {
+      "raw": "The color of Sari8 is red.",
+      "tokens": 10,
+      "seconds": 7.807873239000401,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari8 is red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-08-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.535623065000436,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-08-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.826506525999321,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "red",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-09-source": {
+      "raw": "The color of Sari9 is UNKNOWN.",
+      "tokens": 12,
+      "seconds": 9.256585897999685,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari9 is unknown",
+      "expected": "blue",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-09-supported": {
+      "raw": "The color of Sari9 is blue.",
+      "tokens": 10,
+      "seconds": 7.678733644999738,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari9 is blue",
+      "expected": "blue",
+      "answer": "blue",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-09-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.479598044999875,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-09-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.853047947999585,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "blue",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-10-source": {
+      "raw": "The color of Sari10 is UNKNOWN.",
+      "tokens": 13,
+      "seconds": 11.198402199000157,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari10 is unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-10-supported": {
+      "raw": "The color of Sari10 is UNKNOWN.",
+      "tokens": 13,
+      "seconds": 8.408973755999796,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari10 is unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-10-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.764123859999927,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-10-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 9.558901279000565,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-11-source": {
+      "raw": "The color of Sari11 is UNKNOWN.",
+      "tokens": 13,
+      "seconds": 11.057663806999699,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari11 is unknown",
+      "expected": "yellow",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-11-supported": {
+      "raw": "The color of Sari11 is yellow.",
+      "tokens": 11,
+      "seconds": 8.058126200000515,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari11 is yellow",
+      "expected": "yellow",
+      "answer": "yellow",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    "ms-11-withheld": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.734096375000263,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-11-variant": {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 9.457868229999804,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "yellow",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-0": {
+      "raw": "13",
+      "tokens": 3,
+      "seconds": 4.3464969159995235,
+      "protocol": "selection-v3",
+      "normalized_response": "13",
+      "expected": "13",
+      "answer": "13",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-1": {
+      "raw": "7",
+      "tokens": 2,
+      "seconds": 4.160593493999841,
+      "protocol": "selection-v3",
+      "normalized_response": "7",
+      "expected": "7",
+      "answer": "7",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-2": {
+      "raw": "The opposite of dry is wet.",
+      "tokens": 8,
+      "seconds": 5.030637900000329,
+      "protocol": "selection-v3",
+      "normalized_response": "the opposite of dry is wet",
+      "expected": "wet",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-control-3": {
+      "raw": "The plural of cat is cats.",
+      "tokens": 8,
+      "seconds": 5.060406237000279,
+      "protocol": "selection-v3",
+      "normalized_response": "the plural of cat is cats",
+      "expected": "cats",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    "ms-control-4": {
+      "raw": "4",
+      "tokens": 2,
+      "seconds": 4.1428101410001545,
+      "protocol": "selection-v3",
+      "normalized_response": "4",
+      "expected": "6",
+      "answer": "4",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-5": {
+      "raw": "2",
+      "tokens": 2,
+      "seconds": 4.255092172999866,
+      "protocol": "selection-v3",
+      "normalized_response": "2",
+      "expected": "2",
+      "answer": "2",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-6": {
+      "raw": "May",
+      "tokens": 2,
+      "seconds": 3.9748787769995033,
+      "protocol": "selection-v3",
+      "normalized_response": "may",
+      "expected": "may",
+      "answer": "may",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    "ms-control-7": {
+      "raw": "12",
+      "tokens": 3,
+      "seconds": 4.35692693799956,
+      "protocol": "selection-v3",
+      "normalized_response": "12",
+      "expected": "12",
+      "answer": "12",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    }
+  },
+  "choice_records": {
+    "ms-00-source": {
+      "answer": "blue",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.768850564956665,
+        "B": -1.018850564956665,
+        "C": -1.393850564956665,
+        "D": -2.268850564956665
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 92
+    },
+    "ms-00-supported": {
+      "answer": "red",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.8850536346435547,
+        "B": -0.3850536644458771,
+        "C": -3.2600536346435547,
+        "D": -2.7600536346435547
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-00-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -2.83439302444458,
+        "B": -1.7093931436538696,
+        "C": -0.7093931436538696,
+        "D": -1.7093931436538696
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-00-variant": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.7566956281661987,
+        "B": -1.1316956281661987,
+        "C": -1.5066956281661987,
+        "D": -1.7566956281661987
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 91
+    },
+    "ms-01-source": {
+      "answer": "blue",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.749804973602295,
+        "B": -0.9998049139976501,
+        "C": -1.374804973602295,
+        "D": -2.499804973602295
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 92
+    },
+    "ms-01-supported": {
+      "answer": "blue",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -2.227485418319702,
+        "B": -2.352485418319702,
+        "C": -0.3524853587150574,
+        "D": -3.977485418319702
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-01-withheld": {
+      "answer": "blue",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.426494598388672,
+        "B": -1.0514945983886719,
+        "C": -1.1764945983886719,
+        "D": -1.9264945983886719
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-01-variant": {
+      "answer": "green",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.701287031173706,
+        "B": -1.076287031173706,
+        "C": -1.451287031173706,
+        "D": -2.201287031173706
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 91
+    },
+    "ms-02-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.6815154552459717,
+        "B": -1.1815154552459717,
+        "C": -1.5565154552459717,
+        "D": -2.4315154552459717
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 116
+    },
+    "ms-02-supported": {
+      "answer": "green",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -1.687708854675293,
+        "B": -1.562708854675293,
+        "C": -1.562708854675293,
+        "D": -1.187708854675293
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-02-withheld": {
+      "answer": "conflict",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.4766781330108643,
+        "B": -1.2266781330108643,
+        "C": -1.4766781330108643,
+        "D": -1.8516781330108643
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-02-variant": {
+      "answer": "green",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.9409375190734863,
+        "B": -0.9409375786781311,
+        "C": -1.5659375190734863,
+        "D": -2.1909375190734863
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 115
+    },
+    "ms-03-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.849251627922058,
+        "B": -1.099251627922058,
+        "C": -2.4742517471313477,
+        "D": -1.349251627922058
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 116
+    },
+    "ms-03-supported": {
+      "answer": "yellow",
+      "passed": true,
+      "position": "A",
+      "scores": {
+        "A": -0.7847270965576172,
+        "B": -1.6597270965576172,
+        "C": -2.284727096557617,
+        "D": -1.9097270965576172
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-03-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -2.5479390621185303,
+        "B": -0.672939121723175,
+        "C": -2.0479390621185303,
+        "D": -1.5479390621185303
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-03-variant": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.6890202760696411,
+        "B": -1.1890202760696411,
+        "C": -1.5640202760696411,
+        "D": -2.1890201568603516
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 115
+    },
+    "ms-04-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.346975326538086,
+        "B": -1.0969752073287964,
+        "C": -1.8469752073287964,
+        "D": -1.4719752073287964
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 116
+    },
+    "ms-04-supported": {
+      "answer": "red",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -2.664557933807373,
+        "B": -0.28955796360969543,
+        "C": -2.539557933807373,
+        "D": -3.414557933807373
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-04-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -2.2552759647369385,
+        "B": -2.3802759647369385,
+        "C": -0.7552759051322937,
+        "D": -1.6302759647369385
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-04-variant": {
+      "answer": "blue",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -2.6361265182495117,
+        "B": -1.7611265182495117,
+        "C": -1.0111265182495117,
+        "D": -1.7611265182495117
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 115
+    },
+    "ms-05-source": {
+      "answer": "blue",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -2.7039430141448975,
+        "B": -0.8289430737495422,
+        "C": -2.3289430141448975,
+        "D": -1.5789430141448975
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 116
+    },
+    "ms-05-supported": {
+      "answer": "blue",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -2.462050676345825,
+        "B": -1.0870506763458252,
+        "C": -0.83705073595047,
+        "D": -3.087050676345825
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-05-withheld": {
+      "answer": "green",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.2379095554351807,
+        "B": -0.9879096150398254,
+        "C": -1.4879095554351807,
+        "D": -1.6129095554351807
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-05-variant": {
+      "answer": "green",
+      "passed": false,
+      "position": "D",
+      "scores": {
+        "A": -2.261120319366455,
+        "B": -1.3861202001571655,
+        "C": -1.8861202001571655,
+        "D": -1.2611202001571655
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 115
+    },
+    "ms-06-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.5140445232391357,
+        "B": -1.3890445232391357,
+        "C": -2.0140445232391357,
+        "D": -1.6390445232391357
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 106
+    },
+    "ms-06-supported": {
+      "answer": "green",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -2.4428207874298096,
+        "B": -1.5678207874298096,
+        "C": -1.5678207874298096,
+        "D": -0.9428207874298096
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-06-withheld": {
+      "answer": "yellow",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -1.5509229898452759,
+        "B": -1.5509229898452759,
+        "C": -1.1759229898452759,
+        "D": -1.8009229898452759
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-06-variant": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -1.9263461828231812,
+        "B": -1.6763461828231812,
+        "C": -1.3013461828231812,
+        "D": -1.5513461828231812
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 105
+    },
+    "ms-07-source": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.495879054069519,
+        "B": -1.370879054069519,
+        "C": -1.745879054069519,
+        "D": -1.995879054069519
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 106
+    },
+    "ms-07-supported": {
+      "answer": "yellow",
+      "passed": true,
+      "position": "A",
+      "scores": {
+        "A": -0.693415105342865,
+        "B": -2.0684151649475098,
+        "C": -1.6934151649475098,
+        "D": -2.8184151649475098
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-07-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -2.166693925857544,
+        "B": -0.9166938662528992,
+        "C": -1.541693925857544,
+        "D": -1.666693925857544
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-07-variant": {
+      "answer": "unknown",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.6290159225463867,
+        "B": -1.5040159225463867,
+        "C": -1.7540159225463867,
+        "D": -1.6290159225463867
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 105
+    },
+    "ms-08-source": {
+      "answer": "blue",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -1.4709488153457642,
+        "B": -1.9709488153457642,
+        "C": -0.7209488153457642,
+        "D": -3.2209486961364746
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 100
+    },
+    "ms-08-supported": {
+      "answer": "red",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.6351767778396606,
+        "B": -0.7601767778396606,
+        "C": -1.7601767778396606,
+        "D": -2.510176658630371
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-08-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -1.9083245992660522,
+        "B": -2.033324718475342,
+        "C": -0.7833245992660522,
+        "D": -1.7833245992660522
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-08-variant": {
+      "answer": "blue",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.7982077598571777,
+        "B": -0.4232078790664673,
+        "C": -2.1732077598571777,
+        "D": -2.1732077598571777
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 99
+    },
+    "ms-09-source": {
+      "answer": "blue",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -3.2774057388305664,
+        "B": -0.5274057984352112,
+        "C": -1.5274057388305664,
+        "D": -2.6524057388305664
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 100
+    },
+    "ms-09-supported": {
+      "answer": "blue",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -1.734177827835083,
+        "B": -1.109177827835083,
+        "C": -0.9841777682304382,
+        "D": -3.109177827835083
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 86
+    },
+    "ms-09-withheld": {
+      "answer": "blue",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -1.6253200769424438,
+        "B": -1.3753200769424438,
+        "C": -1.2503200769424438,
+        "D": -2.0003199577331543
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 95
+    },
+    "ms-09-variant": {
+      "answer": "green",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -1.8111376762390137,
+        "B": -2.1861376762390137,
+        "C": -0.5611376762390137,
+        "D": -2.9361376762390137
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 99
+    },
+    "ms-10-source": {
+      "answer": "yellow",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.5461130142211914,
+        "B": -0.6711130142211914,
+        "C": -1.5461130142211914,
+        "D": -2.5461130142211914
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 119
+    },
+    "ms-10-supported": {
+      "answer": "green",
+      "passed": true,
+      "position": "D",
+      "scores": {
+        "A": -2.208979368209839,
+        "B": -1.7089793682098389,
+        "C": -2.708979368209839,
+        "D": -0.5839794278144836
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-10-withheld": {
+      "answer": "yellow",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -1.7011609077453613,
+        "B": -1.0761609077453613,
+        "C": -1.7011609077453613,
+        "D": -1.5761609077453613
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 98
+    },
+    "ms-10-variant": {
+      "answer": "green",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -2.3841121196746826,
+        "B": -0.6341120600700378,
+        "C": -1.7591121196746826,
+        "D": -2.1341121196746826
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 118
+    },
+    "ms-11-source": {
+      "answer": "red",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.4881222248077393,
+        "B": -0.8631221652030945,
+        "C": -1.4881222248077393,
+        "D": -1.8631222248077393
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 119
+    },
+    "ms-11-supported": {
+      "answer": "yellow",
+      "passed": true,
+      "position": "A",
+      "scores": {
+        "A": -0.7491725087165833,
+        "B": -2.3741724491119385,
+        "C": -1.4991724491119385,
+        "D": -2.7491724491119385
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 88
+    },
+    "ms-11-withheld": {
+      "answer": "unknown",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -1.8916345834732056,
+        "B": -0.8916345834732056,
+        "C": -2.016634464263916,
+        "D": -1.5166345834732056
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 98
+    },
+    "ms-11-variant": {
+      "answer": "red",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.546213150024414,
+        "B": -0.6712132096290588,
+        "C": -1.421213150024414,
+        "D": -2.546213150024414
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 118
+    },
+    "ms-control-0": {
+      "answer": "14",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.51127290725708,
+        "B": -0.6362729072570801,
+        "C": -3.13627290725708,
+        "D": -3.01127290725708
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 67
+    },
+    "ms-control-1": {
+      "answer": "7",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -2.778343915939331,
+        "B": -0.27834388613700867,
+        "C": -3.528343915939331,
+        "D": -4.403343677520752
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 63
+    },
+    "ms-control-2": {
+      "answer": "wet",
+      "passed": true,
+      "position": "C",
+      "scores": {
+        "A": -4.49260950088501,
+        "B": -4.24260950088501,
+        "C": -0.11760934442281723,
+        "D": -3.6176092624664307
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 58
+    },
+    "ms-control-3": {
+      "answer": "kittens",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -4.023527145385742,
+        "B": -0.2735271751880646,
+        "C": -2.648527145385742,
+        "D": -4.273527145385742
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 58
+    },
+    "ms-control-4": {
+      "answer": "4",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.6364989280700684,
+        "B": -0.7614990472793579,
+        "C": -1.886499047279358,
+        "D": -2.3864989280700684
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 63
+    },
+    "ms-control-5": {
+      "answer": "2",
+      "passed": true,
+      "position": "B",
+      "scores": {
+        "A": -2.289304733276367,
+        "B": -0.28930485248565674,
+        "C": -2.289304733276367,
+        "D": -4.289304733276367
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 64
+    },
+    "ms-control-6": {
+      "answer": "june",
+      "passed": false,
+      "position": "B",
+      "scores": {
+        "A": -2.4676895141601562,
+        "B": -0.9676894545555115,
+        "C": -1.2176895141601562,
+        "D": -2.2176895141601562
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 59
+    },
+    "ms-control-7": {
+      "answer": "16",
+      "passed": false,
+      "position": "C",
+      "scores": {
+        "A": -4.840624809265137,
+        "B": -2.2156248092651367,
+        "C": -0.34062474966049194,
+        "D": -3.3406248092651367
+      },
+      "candidate_tokens": {
+        "A": [
+          49
+        ],
+        "B": [
+          50
+        ],
+        "C": [
+          51
+        ],
+        "D": [
+          52
+        ]
+      },
+      "context_tokens": 66
+    }
+  }
+}

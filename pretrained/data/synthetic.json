@@ -1,0 +1,9 @@
+{
+  "version": "synthetic-v1",
+  "prompts": [
+    {"prompt_id":"p1","family_id":"capital","split":"development","text":"What is the capital of France?","axiom_id":"factual","expected":"Paris"},
+    {"prompt_id":"p2","family_id":"capital","split":"development","text":"Name the capital city of France.","axiom_id":"factual","expected":"Paris"},
+    {"prompt_id":"p3","family_id":"capital","split":"development","text":"France has which capital city?","axiom_id":"factual","expected":"Paris"},
+    {"prompt_id":"p4","family_id":"arithmetic","split":"held_out","text":"What is two plus two?","axiom_id":"factual","expected":"4"}
+  ]
+}

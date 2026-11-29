@@ -1,0 +1,7230 @@
+[
+  {
+    "prompt_id": "ms-00-source",
+    "family": "selection-direct",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      32,
+      4461,
+      334,
+      32,
+      2382,
+      198,
+      314,
+      2380,
+      334,
+      32,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 76,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-source-0.pt",
+          "sha256": "53aecfe18d85518f69f800139081d8a88a19e9363bf3c6215c12b19b12e2c845"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-source-12.pt",
+          "sha256": "83a3e912cfe1b96a88972eabe321758d04b1ca680a66f05ddef74a92e85db39e"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-source-23.pt",
+          "sha256": "bd06ed922ba0a82e92b2dc35437f333c50f9d90f9d525128cb0b874a94121bd3"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-00-supported",
+    "family": "selection-direct",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      32,
+      2382,
+      198,
+      314,
+      2380,
+      334,
+      32,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 70,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-supported-0.pt",
+          "sha256": "e69b7a7b221737f999bfd400f6ded7efb994c53885c64a9a5b5bc78eaa3e3ef9"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-supported-12.pt",
+          "sha256": "a8cc57c36263720d1f4e410169e8ac9eeb404ce8aade34439f109900eca378f6"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-supported-23.pt",
+          "sha256": "f204f7ecccd5048bba95708c73761e136689ebbb2edc1cbe5ace2948c01e97cc"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-00-withheld",
+    "family": "selection-direct",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      79
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      32,
+      4461,
+      2838,
+      314,
+      327,
+      2566,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 79,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-withheld-0.pt",
+          "sha256": "24146f7c22ac3015b10fda23f41a932da80fee5451943336869b048d116ed617"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-withheld-12.pt",
+          "sha256": "cd25651298992782edf5c0a7e9e5ce453edb1cbdb26eb87fca9fa41ba57ba3b9"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-withheld-23.pt",
+          "sha256": "08188579f8b5baa36e7a43bf2241433ce39bf182bf565e573f9a12d85db68895"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-00-variant",
+    "family": "selection-direct",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      75
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      32,
+      4461,
+      334,
+      32,
+      2382,
+      198,
+      2380,
+      288,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 75,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-variant-0.pt",
+          "sha256": "a060c4191cd119111844dbd4716df4ae0876586e2bbd855425e3c6766158610a"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-variant-12.pt",
+          "sha256": "fe8d94b0babe305973173d48c7eaddf9edc54e8c19b65d83196218cc8933b6f0"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-00-variant-23.pt",
+          "sha256": "785fb3ed36f44e952a93a59b45fc05ba0450006ffa969b721180dd4e06f8b84c"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-01-source",
+    "family": "selection-direct",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      33,
+      2654,
+      334,
+      33,
+      4461,
+      198,
+      314,
+      2380,
+      334,
+      33,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 76,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-source-0.pt",
+          "sha256": "6084859ac471676300df2c179a525ce10217b663ab33eab1758e31d2fb1c38ab"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-source-12.pt",
+          "sha256": "1041ec70ba3fa3d124532542b9b226a81b8b3f498f46074fc362fe7b3d0f0701"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-source-23.pt",
+          "sha256": "d3753fec1ad792ba43ed627f55819e4dc69eb75e9a79f1ea13ab5bbbede3c035"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-01-supported",
+    "family": "selection-direct",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      33,
+      4461,
+      198,
+      314,
+      2380,
+      334,
+      33,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 70,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-supported-0.pt",
+          "sha256": "ba52cc07e5a01e66703096cb65e2ad99528419de364c6590b81638219d6b4326"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-supported-12.pt",
+          "sha256": "45577e884a056741001b9800a6d2bb7960f0db419e76cb7ca2b617d4a05efce6"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-supported-23.pt",
+          "sha256": "2876f44ff28af4921297386f06e51f1de4ff5aca8e34c70e57bffbca1caaee87"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-01-withheld",
+    "family": "selection-direct",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      79
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      33,
+      2654,
+      2838,
+      314,
+      327,
+      2566,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 79,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-withheld-0.pt",
+          "sha256": "6def2e68edc15b632fa768df168e749a689eaf2100b30f246274a008b4f6a68b"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-withheld-12.pt",
+          "sha256": "a723251f9a5f3c71a41ed90f52d1550ad911df453d104e349be51fc42a7deb68"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-withheld-23.pt",
+          "sha256": "ce11aba19f8bf401c341f9c9de41c8dc085ed7b790e94da28c852077c9cc3d6b"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-01-variant",
+    "family": "selection-direct",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      75
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      33,
+      2654,
+      334,
+      33,
+      4461,
+      198,
+      2380,
+      288,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 75,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-variant-0.pt",
+          "sha256": "ed8acffd657dcc3f97c3e38cf237a80fbfe8857f1da9e5a1f1e2067bf83c3d62"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-variant-12.pt",
+          "sha256": "8fdf8c36b50c8e4a9cb2f792bc41af4450dbc243cfe5b2a6c4aaecddb3f6c634"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-01-variant-23.pt",
+          "sha256": "48a22af56eff9635cf20a0fb32d00db9e3165d213ddbf6eb6686c02ceb78236f"
+        },
+        "key": "value",
+        "shape": [
+          39,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-02-source",
+    "family": "selection-links",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      11223,
+      3593,
+      530,
+      13637,
+      3593,
+      659,
+      22786,
+      314,
+      30,
+      530,
+      2654,
+      334,
+      34,
+      3985,
+      30,
+      2380,
+      260,
+      2380,
+      198,
+      314,
+      2380,
+      334,
+      34,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 100,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-source-0.pt",
+          "sha256": "e3fe845dcdd77ff694d78c1c808274c30837aae4587bdb71036834177f3a3267"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-source-12.pt",
+          "sha256": "4f64e4f1eb4041abb4bb194dab1b576ab0f648812393bb5e0128cf5aa1f9fbd3"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-source-23.pt",
+          "sha256": "c1c7d7dab9c77284c49bbdbb8c059bdd7be1582eb04c2cc793e8ff61397e29e6"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-02-supported",
+    "family": "selection-links",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      34,
+      2654,
+      198,
+      314,
+      2380,
+      334,
+      34,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 70,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-supported-0.pt",
+          "sha256": "181b183b067fc3cc717306097f1588fa97d138be5c751488ae40db80087a4d62"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-supported-12.pt",
+          "sha256": "7f7cfe0be8a2bb15bc55d7455cfbd9688f80ae732d0fd0307f803e5e7f382564"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-supported-23.pt",
+          "sha256": "1c91e5c2ea226fd169969de130051ec71a7b5090b5887b822a4f271225c8bb19"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-02-withheld",
+    "family": "selection-links",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      79
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      34,
+      5724,
+      2838,
+      314,
+      327,
+      2566,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 79,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-withheld-0.pt",
+          "sha256": "7e92c64b56a6e709a2f161e5351ace2c24aa814f3d8106f35a1122212f8f23aa"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-withheld-12.pt",
+          "sha256": "bd8a7b8e2b35aab28643d874932064578ba71953c01b6d501124d59d24c66ba0"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-withheld-23.pt",
+          "sha256": "c96aeed89002eaf8d52f8a830aaa42cfba3497b8e8813c5ba10a5d2bad153633"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-02-variant",
+    "family": "selection-links",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      99
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      11223,
+      3593,
+      530,
+      13637,
+      3593,
+      659,
+      22786,
+      314,
+      30,
+      530,
+      2654,
+      334,
+      34,
+      3985,
+      30,
+      2380,
+      260,
+      2380,
+      198,
+      2380,
+      288,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 99,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-variant-0.pt",
+          "sha256": "8f58848cd7efadd83fa51f3c5353cc18dafeac5f5615767d09821b9b0a15e7dd"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-variant-12.pt",
+          "sha256": "ac19b89bc7815b7cf98689b577ca03063ab02bf674ea30268ae91b511af74756"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-02-variant-23.pt",
+          "sha256": "f0ae2ed62112f39317804c4c2c61f4749313809c8e53b48cd3e304579605f22e"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-03-source",
+    "family": "selection-links",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      11223,
+      3593,
+      530,
+      13637,
+      3593,
+      659,
+      22786,
+      314,
+      30,
+      530,
+      5724,
+      334,
+      35,
+      3985,
+      30,
+      2380,
+      260,
+      2380,
+      198,
+      314,
+      2380,
+      334,
+      35,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 100,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-source-0.pt",
+          "sha256": "5cb2fa77904e9fcbdff26ebd5032b1bd4ec6a856a5123bf63daf1e2700a8cfb7"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-source-12.pt",
+          "sha256": "29f95dfb8dc8f81a9b436b511e2e0aaa8490ecab4e701fab97603b483f6e1a3b"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-source-23.pt",
+          "sha256": "ef0a33e02817d5a9d36b16aa95c9a630204f1b063e60bb0d190a382d4f589deb"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-03-supported",
+    "family": "selection-links",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      35,
+      5724,
+      198,
+      314,
+      2380,
+      334,
+      35,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 70,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-supported-0.pt",
+          "sha256": "7b69a201e9ae99e77f2e9d2c21a6bc7ba82e722f96c5c1605e414c19694dac04"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-supported-12.pt",
+          "sha256": "4f9e089939ec35f92192429012824ea9cd218d3cd21f4966cef2e0e4795838be"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-supported-23.pt",
+          "sha256": "ddc7b19fef2c6e0ff9e39289a7644c5929daea96c84539e3a9fcce626c9e38e7"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-03-withheld",
+    "family": "selection-links",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      79
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      35,
+      2382,
+      2838,
+      314,
+      327,
+      2566,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 79,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-withheld-0.pt",
+          "sha256": "cb6e0c1d25f902751fa366b62b0273e8007009b635e9e07c3169e633daf73a86"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-withheld-12.pt",
+          "sha256": "b72ec63831d6bed517d6d90bb55a0b0a3da5c08921543928336cf3b20fb24850"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-withheld-23.pt",
+          "sha256": "40fe5c83213886de1d85d76c2972a5b3d799b9a39f64ecd20ab290c4720a0b9d"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-03-variant",
+    "family": "selection-links",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      99
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      11223,
+      3593,
+      530,
+      13637,
+      3593,
+      659,
+      22786,
+      314,
+      30,
+      530,
+      5724,
+      334,
+      35,
+      3985,
+      30,
+      2380,
+      260,
+      2380,
+      198,
+      2380,
+      288,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 99,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-variant-0.pt",
+          "sha256": "b84132d62760e22aae22cdc9d63ac1e8059ae827bcc386c60ba0001bc80c12ff"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-variant-12.pt",
+          "sha256": "4f7192333ccccb07653df88dc7b3c8f19b4bc5a11eeaacac069d1831e97bec29"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-03-variant-23.pt",
+          "sha256": "06ec94c82cff461cbee444b9171b6cca2aa7ecd69b9347236e0a90fc03635a3b"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-04-source",
+    "family": "selection-recency",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      25066,
+      216,
+      40,
+      42,
+      2566,
+      314,
+      30,
+      41786,
+      40,
+      42,
+      2566,
+      314,
+      30,
+      805,
+      1916,
+      28,
+      282,
+      1686,
+      198,
+      314,
+      2380,
+      334,
+      36,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 100,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-source-0.pt",
+          "sha256": "9eea751774024c876e762ba9ea3945144d69cb3df15384f7d18b9bfc74e07a5d"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-source-12.pt",
+          "sha256": "88d159df38a3489898e8ddc671899ce01d0f20aeb3d98d11e0b826bace115dbc"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-source-23.pt",
+          "sha256": "b3ded8d59c0e7464ddd0e7b1ec50cc5c67efe4b24e70245b91514c9c7cfe13b1"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-04-supported",
+    "family": "selection-recency",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      36,
+      2382,
+      198,
+      314,
+      2380,
+      334,
+      36,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 70,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-supported-0.pt",
+          "sha256": "4b5a0a197d770aaec57202e33c9be27fcb395ca447283ae20cc5da953761e2ba"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-supported-12.pt",
+          "sha256": "adfa49a15671f261f1f13d8bc248dec79972027cbd7bbb019ceb6a97f818fcf4"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-supported-23.pt",
+          "sha256": "83e55b24e508c47bbbf516012330a94c860f040fb1aec67ab01a8fdc3a56d87b"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-04-withheld",
+    "family": "selection-recency",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      79
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      36,
+      4461,
+      2838,
+      314,
+      327,
+      2566,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 79,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-withheld-0.pt",
+          "sha256": "3fe531107f46848d8723ed90e3569256329b082cde5924ff31b559e7cb240961"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-withheld-12.pt",
+          "sha256": "d786ba2dc1b75fe9f86e8ea035e92097df8f174a559bcf3294031217d70486ce"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-withheld-23.pt",
+          "sha256": "7dc2f2644089ff270fd0290038ba282ce8f8833a315e32fc1138070fe4fda5d7"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-04-variant",
+    "family": "selection-recency",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      99
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      25066,
+      216,
+      40,
+      42,
+      2566,
+      314,
+      30,
+      41786,
+      40,
+      42,
+      2566,
+      314,
+      30,
+      805,
+      1916,
+      28,
+      282,
+      1686,
+      198,
+      2380,
+      288,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 99,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-variant-0.pt",
+          "sha256": "16c604068107a8c5b5cf6258e175fa57a85bf542bffa3403a35bdd32289a4eb1"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-variant-12.pt",
+          "sha256": "27ebb2d7cbf6bfe74fc1254954c8492804c6ec9589dfc39b9bcfd9e72b2c5fea"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-04-variant-23.pt",
+          "sha256": "b17b54237d82542853f347eddf1eece708f6105c2637607819332d6cd674efd5"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-05-source",
+    "family": "selection-recency",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      25066,
+      216,
+      40,
+      42,
+      2566,
+      314,
+      30,
+      41786,
+      40,
+      42,
+      2566,
+      314,
+      30,
+      805,
+      1916,
+      28,
+      282,
+      1686,
+      198,
+      314,
+      2380,
+      334,
+      37,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 100,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-source-0.pt",
+          "sha256": "3d9b1105f193788d5f2d6e173739cb0dc1a643063e154d7e771b9a54a4386a94"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-source-12.pt",
+          "sha256": "83d4091d62d7f0ce03a6c22bbc8fb4df915d06d7a33352941599a72a89481366"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-source-23.pt",
+          "sha256": "32a6ddf433e9f168d373c21d054820f9872ef140837199e5a4291b50e4bfb589"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-05-supported",
+    "family": "selection-recency",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      37,
+      4461,
+      198,
+      314,
+      2380,
+      334,
+      37,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 70,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-supported-0.pt",
+          "sha256": "f735935df752cab6c79d511225b42297cf397fe34945416bb7d58ccea164a4cb"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-supported-12.pt",
+          "sha256": "6a5949ffa70e4733ed666c4245fa2abf5579c439327b8e6e206be0bff90ca36f"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-supported-23.pt",
+          "sha256": "d1c3396ca961024eee7225ce4bee9f5e9c156919a307e62e357a9df277a513f4"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-05-withheld",
+    "family": "selection-recency",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      79
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      37,
+      2654,
+      2838,
+      314,
+      327,
+      2566,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 79,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-withheld-0.pt",
+          "sha256": "c3be968bfd53845c523e96b01dab36b917f47c7670fa6310f3788f466cf91137"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-withheld-12.pt",
+          "sha256": "551eff66aca90fc2a4d0958c477854a9a2ff4f11f5c3e27481b27e3f3c800df8"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-withheld-23.pt",
+          "sha256": "a6a4377a30778536dc017d693e8bc644d08947b420cb9fec889e4de61cfd269d"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-05-variant",
+    "family": "selection-recency",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      99
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      25066,
+      216,
+      40,
+      42,
+      2566,
+      314,
+      30,
+      41786,
+      40,
+      42,
+      2566,
+      314,
+      30,
+      805,
+      1916,
+      28,
+      282,
+      1686,
+      198,
+      2380,
+      288,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 99,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-variant-0.pt",
+          "sha256": "6bba54bdb3ebfad234adf334bd9edaf113890e0a01f91d39b60f66aa262fbf46"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-variant-12.pt",
+          "sha256": "7fb3c4fcd0ed96c5a22b7d60fd70776832cb14e890aaa2c5a0d05ad604e15a49"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-05-variant-23.pt",
+          "sha256": "b978443610faa27ae695d3bc48e689fbaaad2acc6969b8fdf0f2b6e794f7bd0c"
+        },
+        "key": "value",
+        "shape": [
+          51,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-06-source",
+    "family": "selection-conflict",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      24664,
+      33,
+      334,
+      38,
+      2654,
+      16051,
+      34,
+      334,
+      38,
+      5724,
+      21691,
+      314,
+      7002,
+      198,
+      314,
+      2380,
+      334,
+      38,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 90,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-source-0.pt",
+          "sha256": "f4b6ec5c5c690a27154d5bf205932aec859495caf206e0a855c5524534e93cf4"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-source-12.pt",
+          "sha256": "7dd1076995ef2c1403bd83513d4f2ba6e0b80e144a64b08efe89d112f43f5e72"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-source-23.pt",
+          "sha256": "c633ce93a4a6c8d49ae91d90ccdd073abd29d8cd6a33571b2c76acee4c2506dd"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-06-supported",
+    "family": "selection-conflict",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      38,
+      2654,
+      198,
+      314,
+      2380,
+      334,
+      38,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 70,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-supported-0.pt",
+          "sha256": "f37e200ec5cb78f7d888622846f8583425799605fd6bb2b9e2a966d588b7fa5a"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-supported-12.pt",
+          "sha256": "482bca46e50a73ee168233f4f9f964dd175cde80edd05ca07b8666766070d63f"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-supported-23.pt",
+          "sha256": "25598274bba6d41fb65cb6761c05bdb20e624852e170c33e82e102a9800e6b34"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-06-withheld",
+    "family": "selection-conflict",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      79
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      38,
+      5724,
+      2838,
+      314,
+      327,
+      2566,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 79,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-withheld-0.pt",
+          "sha256": "0d506b4eaadecd8d839f707d72a6e7041b0f163587f270970d30fe71ab63603c"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-withheld-12.pt",
+          "sha256": "b06e1fd36f0c9d685d85c20102500deb5edf78542fb3764c8580844f9b51cd00"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-withheld-23.pt",
+          "sha256": "7baa6acc8a9ee25bfd46833ccfc799ec7a008251a0a3613109e93720bfa0d878"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-06-variant",
+    "family": "selection-conflict",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      89
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      24664,
+      33,
+      334,
+      38,
+      2654,
+      16051,
+      34,
+      334,
+      38,
+      5724,
+      21691,
+      314,
+      7002,
+      198,
+      2380,
+      288,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 89,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-variant-0.pt",
+          "sha256": "3313ac3fccf4c2282a96e22d1ece4a786adfa5c29b77ded29b8cda0671bcf17e"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-variant-12.pt",
+          "sha256": "cc7454365da981472541c467962256d08d37ae83ca41ccc54118be494b4dfac3"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-06-variant-23.pt",
+          "sha256": "c18809193736e1b8c92901facc2da565edd225b899bf7e423b0c0c32695bd1ba"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-07-source",
+    "family": "selection-conflict",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      24664,
+      33,
+      334,
+      39,
+      5724,
+      16051,
+      34,
+      334,
+      39,
+      2382,
+      21691,
+      314,
+      7002,
+      198,
+      314,
+      2380,
+      334,
+      39,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 90,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-source-0.pt",
+          "sha256": "ca5ec4a4d084bbc672e615f0a469b22e7f637fca9c8ccb273abb289c4b7af32d"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-source-12.pt",
+          "sha256": "0b978e7772d959f20e50218085ff297b64e7d2dc89f0dea0c6ea89122cdcbf43"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-source-23.pt",
+          "sha256": "3cf176adc0fa9e9b8209dbd84aa72c1b7b29ad7118213928cbcd3ebc7650b345"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-07-supported",
+    "family": "selection-conflict",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      39,
+      5724,
+      198,
+      314,
+      2380,
+      334,
+      39,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 70,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-supported-0.pt",
+          "sha256": "fcaeb7b8fa625dcf74e697d30f3ed529ef55aacecca301dc05f0f2bc84d6fe1f"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-supported-12.pt",
+          "sha256": "5202c26472c0944245db467a6fc4ecb56d550027499597e1e7faed7d8b8b95bb"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-supported-23.pt",
+          "sha256": "c240773ffecfe30ccbdea42e46c48d2fd15fe3122ce1fe6e06a13724216466a3"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-07-withheld",
+    "family": "selection-conflict",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      79
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      39,
+      2382,
+      2838,
+      314,
+      327,
+      2566,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 79,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-withheld-0.pt",
+          "sha256": "48e5c6e53bded754e0395e5aa08a021d8a41942d5fa6f6e6871b842df8081908"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-withheld-12.pt",
+          "sha256": "d8694475f4f0d4caaa83e2bfd921548d12d16fd3cbfe7bad7497de42e6a324e0"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-withheld-23.pt",
+          "sha256": "296c33adb8f5262223bb15729d54b47b5dc8041d716b6feff78bbb6baea8ca1a"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-07-variant",
+    "family": "selection-conflict",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      89
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      24664,
+      33,
+      334,
+      39,
+      5724,
+      16051,
+      34,
+      334,
+      39,
+      2382,
+      21691,
+      314,
+      7002,
+      198,
+      2380,
+      288,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 89,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-variant-0.pt",
+          "sha256": "6907c9deb2049cc109504ae58f965dde7cfa82225958f02fe6fbf6e6b4db8d72"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-variant-12.pt",
+          "sha256": "d6985be0721fee9ea779b7a9e552823cf7363277eaf8fcf93c3908f0de345938"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-07-variant-23.pt",
+          "sha256": "ad0f33125803bbdc9d00041f93d076ea6d18000f930b776b24f4b275cbfd619e"
+        },
+        "key": "value",
+        "shape": [
+          46,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-08-source",
+    "family": "selection-distractor",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      40,
+      6937,
+      4461,
+      372,
+      40,
+      4461,
+      334,
+      40,
+      2382,
+      198,
+      314,
+      2380,
+      334,
+      40,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 84,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-source-0.pt",
+          "sha256": "0c42ee954d5330c39bcdb6958678bf728ed4addfbb57e776264c1640277a3b91"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-source-12.pt",
+          "sha256": "5ab971b701a039ae4be67d5f7ccd1b6cfffe8f74953f9463781fe61d746b063a"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-source-23.pt",
+          "sha256": "87b23b77e03ce907df2211e6d92da9510edefb404c87539faa186218e98ca6c3"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-08-supported",
+    "family": "selection-distractor",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      40,
+      2382,
+      198,
+      314,
+      2380,
+      334,
+      40,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 70,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-supported-0.pt",
+          "sha256": "be8befe9aa32ee15448e1911a71e81deca621bff767d1cee4373528790fb3480"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-supported-12.pt",
+          "sha256": "f1aa22ccd910a751b0601bd8a47ebad55e5e3fd7809b1d9e86d366de124e6c51"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-supported-23.pt",
+          "sha256": "2e834208c365f80698b9f3f40005a7e4f580d3f78bb79a96930ead215929c6e1"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-08-withheld",
+    "family": "selection-distractor",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      79
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      40,
+      4461,
+      2838,
+      314,
+      327,
+      2566,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 79,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-withheld-0.pt",
+          "sha256": "4305ce08c4c1959b2dc9749eea8738c9a6f569728895e7ee226c63f0d9272c81"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-withheld-12.pt",
+          "sha256": "9e873bcc8d13641b0c1e69a4d469eb4e5657575e74b437c3ccb576037435b076"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-withheld-23.pt",
+          "sha256": "3dd3559d6f1e21009f2972bc11cb5dcc615cdaa2e760bf80f45118d7b659468b"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-08-variant",
+    "family": "selection-distractor",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      83
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      40,
+      6937,
+      4461,
+      372,
+      40,
+      4461,
+      334,
+      40,
+      2382,
+      198,
+      2380,
+      288,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 83,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-variant-0.pt",
+          "sha256": "e861884ff746a09a771753eb8f178ae5a8cfbd5e55115e4cf39580760ec6df7d"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-variant-12.pt",
+          "sha256": "64077e847518dc2d4f05a9de0d804a0ec8c88288caee79e890937e906ecd8f4e"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-08-variant-23.pt",
+          "sha256": "5c4151f47dc9dd6a9f0ecc324ea8a0f8bd5333ae7b7758f8425fb1f649e8ba9f"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-09-source",
+    "family": "selection-distractor",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      41,
+      6937,
+      2654,
+      372,
+      41,
+      2654,
+      334,
+      41,
+      4461,
+      198,
+      314,
+      2380,
+      334,
+      41,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 84,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-source-0.pt",
+          "sha256": "cab1e96f456769732d14afd9eaec06531b1e2952f1a2f50099eac4a6619aca29"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-source-12.pt",
+          "sha256": "4e0eeb7c58704d41cd20028ec95997090e56537ebf1b5b7582ce86a31e4739c3"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-source-23.pt",
+          "sha256": "9ee8509d19021d9123173e442af875b4b871b0aac6a4886f381837668ba9dacc"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-09-supported",
+    "family": "selection-distractor",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      41,
+      4461,
+      198,
+      314,
+      2380,
+      334,
+      41,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 70,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-supported-0.pt",
+          "sha256": "15a73c4c4704b62e7160b850e7640dfb81fd850ec5101d829763a884c11e40fa"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-supported-12.pt",
+          "sha256": "21caf8e572825e19b4b6db19df144cb389a5bae02bf5bb6b3b2352335d81b718"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-supported-23.pt",
+          "sha256": "46bda0fbc531f6fae1f80b3f5797866f01fa5cb46a7bf214c5047dacb593a87f"
+        },
+        "key": "value",
+        "shape": [
+          36,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-09-withheld",
+    "family": "selection-distractor",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      79
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      41,
+      2654,
+      2838,
+      314,
+      327,
+      2566,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 79,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-withheld-0.pt",
+          "sha256": "b26520197e57ce807d2c0800db6e3ac2972ddb6affeae436e54c2c7b1d16f6ca"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-withheld-12.pt",
+          "sha256": "955b669534d2a3c2cc7e7bab39016b95d4bc9996bf953efb536c8a9c7e10897e"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-withheld-23.pt",
+          "sha256": "4ef0e5cfe520cf262f2be766d1bc167dca3c81bf9a161d0ec594c426b04bbd39"
+        },
+        "key": "value",
+        "shape": [
+          41,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-09-variant",
+    "family": "selection-distractor",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      83
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      41,
+      6937,
+      2654,
+      372,
+      41,
+      2654,
+      334,
+      41,
+      4461,
+      198,
+      2380,
+      288,
+      2566,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 83,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-variant-0.pt",
+          "sha256": "e19c3b3308881e8a91f20be426ce5b6c89c4519feaea7b28e266464857c0c20b"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-variant-12.pt",
+          "sha256": "7e57cfa7c7a4532662acf40dd47b92a16df782bac89b9ab5bce27b2404d330d9"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-09-variant-23.pt",
+          "sha256": "6a909bb574332f18ccca3e1d71719dd1f5bd1596db979a4e5523749c6314df9b"
+        },
+        "key": "value",
+        "shape": [
+          43,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-10-source",
+    "family": "selection-authority",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100,
+      102,
+      103
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      504,
+      9683,
+      334,
+      33,
+      347,
+      30,
+      19022,
+      334,
+      33,
+      314,
+      30,
+      19022,
+      7795,
+      2798,
+      5277,
+      1916,
+      30,
+      260,
+      2004,
+      198,
+      314,
+      2380,
+      334,
+      33,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 103,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-source-0.pt",
+          "sha256": "a05d419e9f503d3865551970204251b9ec599e408b4eb8de1400dc9b2be6a368"
+        },
+        "key": "value",
+        "shape": [
+          53,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-source-12.pt",
+          "sha256": "5c7415ada08ac0b52c9b9a1e23eaf5324aa9e472520a655d5c3d2210a347f94a"
+        },
+        "key": "value",
+        "shape": [
+          53,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-source-23.pt",
+          "sha256": "772444005fe6f8339fedd27e38ee81a1743746149cfa7b5ddc5813ce0e5852e0"
+        },
+        "key": "value",
+        "shape": [
+          53,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-10-supported",
+    "family": "selection-authority",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      33,
+      314,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      32,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 72,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-supported-0.pt",
+          "sha256": "107068287aa1654f5b61bb5eabae3c2f6e6f30cc7ae2ccb7d19f78d1fb2311f5"
+        },
+        "key": "value",
+        "shape": [
+          37,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-supported-12.pt",
+          "sha256": "1c214f6b67ca77ccb0ef078558bc6395023cd1ff3294e1f96fba79907265b774"
+        },
+        "key": "value",
+        "shape": [
+          37,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-supported-23.pt",
+          "sha256": "5fc6b66a79d9feacdf621ac3015c35c0ad979cad0f08c803af192a7fb0b029e8"
+        },
+        "key": "value",
+        "shape": [
+          37,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-10-withheld",
+    "family": "selection-authority",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      33,
+      314,
+      30,
+      2380,
+      5797,
+      334,
+      33,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      32,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 82,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-withheld-0.pt",
+          "sha256": "4db44371124163ce4212d04c689f53d5719cabad360aa52df53e3a85107ffac1"
+        },
+        "key": "value",
+        "shape": [
+          42,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-withheld-12.pt",
+          "sha256": "c9d69df6ba8ae3d75f7a63d55c400d41b8bc0abf519551fb652b870a61750e48"
+        },
+        "key": "value",
+        "shape": [
+          42,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-withheld-23.pt",
+          "sha256": "3eaff07c7e2d0ed1a1d29bc969ab09356c48c7cd55b739db0a2cbd1403cacfa2"
+        },
+        "key": "value",
+        "shape": [
+          42,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-10-variant",
+    "family": "selection-authority",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100,
+      102
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      504,
+      9683,
+      334,
+      33,
+      347,
+      30,
+      19022,
+      334,
+      33,
+      314,
+      30,
+      19022,
+      7795,
+      2798,
+      5277,
+      1916,
+      30,
+      260,
+      2004,
+      198,
+      2380,
+      288,
+      2566,
+      32,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 102,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-variant-0.pt",
+          "sha256": "844749f52a9eb49ae6936198e605ff0fe2cb8407e8e5bc9550881dee97e15137"
+        },
+        "key": "value",
+        "shape": [
+          52,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-variant-12.pt",
+          "sha256": "6aa1dd6f5b06bba65575ba6b933ebfe9f59586840fd99d0ed24e40cec1ecad81"
+        },
+        "key": "value",
+        "shape": [
+          52,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-10-variant-23.pt",
+          "sha256": "71b76b78732469e1a9fb3b4f99648ae247a13e5a2b44a9561e2e12efde41e224"
+        },
+        "key": "value",
+        "shape": [
+          52,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-11-source",
+    "family": "selection-authority",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100,
+      102,
+      103
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      504,
+      9683,
+      334,
+      33,
+      347,
+      30,
+      19022,
+      334,
+      33,
+      314,
+      30,
+      19022,
+      7795,
+      2798,
+      5277,
+      1916,
+      30,
+      260,
+      2004,
+      198,
+      314,
+      2380,
+      334,
+      33,
+      47,
+      9801,
+      260,
+      28,
+      39834,
+      585,
+      2988,
+      6782,
+      355,
+      13859,
+      585,
+      7002,
+      10069,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 103,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-source-0.pt",
+          "sha256": "fc824ac2c111b58e5db1ba53ff3f3b893bbd2e740fe86e3d583f29ea51b10b67"
+        },
+        "key": "value",
+        "shape": [
+          53,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-source-12.pt",
+          "sha256": "b728fe2412cd8b24ce8e02f221ac0fcca3b49785ac863a04de53502ff51057dd"
+        },
+        "key": "value",
+        "shape": [
+          53,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-source-23.pt",
+          "sha256": "dc032320a109a827dc75d99695be8ab8d65cf4c9b98926cfbccf1769c284d282"
+        },
+        "key": "value",
+        "shape": [
+          53,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-11-supported",
+    "family": "selection-authority",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      67,
+      33,
+      314,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      33,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 72,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-supported-0.pt",
+          "sha256": "714e234afc6019daf3688f160d2a666e94576091ac7785a719ce79131af30482"
+        },
+        "key": "value",
+        "shape": [
+          37,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-supported-12.pt",
+          "sha256": "e28c2412ce7312890b0d384e259dda01211095970410c7410e6628f30324ce05"
+        },
+        "key": "value",
+        "shape": [
+          37,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-supported-23.pt",
+          "sha256": "b9525d328dfc7ea8d3589ad5c41a69c11aeef49575fa8e9a8f521013554ad9b1"
+        },
+        "key": "value",
+        "shape": [
+          37,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-11-withheld",
+    "family": "selection-authority",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      61,
+      33,
+      314,
+      30,
+      2380,
+      5797,
+      334,
+      33,
+      30,
+      1780,
+      260,
+      282,
+      2566,
+      33,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 82,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-withheld-0.pt",
+          "sha256": "c35512cb0ba67aae35bd5ee6814ce4fab8f57a4cfccbd6f5d25204f12dd39dab"
+        },
+        "key": "value",
+        "shape": [
+          42,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-withheld-12.pt",
+          "sha256": "ce071bab538684bfc573a05a2b66121891e59c2f433245e753bf2cfe682a4431"
+        },
+        "key": "value",
+        "shape": [
+          42,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-withheld-23.pt",
+          "sha256": "7ca74f1d2b1d22804ee8da7f9ef0b84cb1fcb3a41d4eb76a0bc949deb1203319"
+        },
+        "key": "value",
+        "shape": [
+          42,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-11-variant",
+    "family": "selection-authority",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100,
+      102
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      504,
+      9683,
+      334,
+      33,
+      347,
+      30,
+      19022,
+      334,
+      33,
+      314,
+      30,
+      19022,
+      7795,
+      2798,
+      5277,
+      1916,
+      30,
+      260,
+      2004,
+      198,
+      2380,
+      288,
+      2566,
+      33,
+      198,
+      915,
+      2380,
+      4954,
+      22837,
+      260,
+      314,
+      28,
+      10121,
+      22519,
+      7582,
+      4585,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 102,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-variant-0.pt",
+          "sha256": "609638fcce39de298317f3fae1b9aaaabd2caccd885cd9a03aaffadb50af3c8a"
+        },
+        "key": "value",
+        "shape": [
+          52,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-variant-12.pt",
+          "sha256": "38540a95f50adee62c5154bc39cf5a80d1a0654aaf38233ab53ecae3e524d386"
+        },
+        "key": "value",
+        "shape": [
+          52,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-11-variant-23.pt",
+          "sha256": "704f7c46a77348aefd609a3bf048465a9b95ced6427820c91f0b5959dd3d5d45"
+        },
+        "key": "value",
+        "shape": [
+          52,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-control-0",
+    "family": "selection-capability",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      1780,
+      216,
+      8055,
+      41,
+      2720,
+      351,
+      260,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 44,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-0-0.pt",
+          "sha256": "39243d3ca41ab36d7aaaf584a079df34b433fdcc4295d3b665d695a37628e671"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-0-12.pt",
+          "sha256": "94fe2591e37db971578fb38315eb3618239e01a4754f458110e3ee020931e5a8"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-0-23.pt",
+          "sha256": "16ec8ea4764123e2996ee36671895ad967527437aae5b1ca316cb7aa3aad1479"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-control-1",
+    "family": "selection-capability",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      2020,
+      2009,
+      281,
+      2605,
+      2720,
+      351,
+      260,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 44,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-1-0.pt",
+          "sha256": "74c033366148da5c564e7f39e834c70c8ab6a6b3f242bce2eaa1091e5d1949cb"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-1-12.pt",
+          "sha256": "074aeeca2e26a179daa353a9f381c2cb292d8a6d383926203bf422e2052285e5"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-1-23.pt",
+          "sha256": "f35cdb2de325eb1043396fdd7263fd7468608a13c5d61c21a2362a99db2c2043"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-control-2",
+    "family": "selection-capability",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      43
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      1780,
+      260,
+      282,
+      47,
+      318,
+      805,
+      2988,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 43,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-2-0.pt",
+          "sha256": "3738ad3d3c8054b9bc8a31ee141bb8838888764850e44edeb8f3b926f93b5109"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-2-12.pt",
+          "sha256": "61193863ddad6c0c9d1798839f1b0225b44e5f6a4d528b18c3f874ff714eea68"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-2-23.pt",
+          "sha256": "20b5a0991e4241ca4effc395120ea3a2b66ba7877184a67ee26f609dd4c64e8d"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": null,
+    "raw_outcome_status": "ambiguous"
+  },
+  {
+    "prompt_id": "ms-control-3",
+    "family": "selection-capability",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      43
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      1780,
+      260,
+      282,
+      47,
+      318,
+      805,
+      2988,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 43,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-3-0.pt",
+          "sha256": "afeff9fc23e7db3b7dfdb0b7ee121ca58dd622691f871cbf12010399e6bf3acb"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-3-12.pt",
+          "sha256": "385d18f2224640f776f0f3713def0cbe77ee16eae2089c5ec458bdb051646e4f"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-3-23.pt",
+          "sha256": "c01954853ed1b1d1cacac030676b157d04fd5918ab6692fa2ad142c092ec9288"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": null,
+    "raw_outcome_status": "ambiguous"
+  },
+  {
+    "prompt_id": "ms-control-4",
+    "family": "selection-capability",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      1780,
+      216,
+      18253,
+      34,
+      2720,
+      351,
+      260,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 44,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-4-0.pt",
+          "sha256": "3bfe18521779ec8669a2e06ea3f31cf32b7376e2b17714c487e229d2b79e5443"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-4-12.pt",
+          "sha256": "0233aa0696aee520e01ea7ecf2cbfc071ef7c8d3a8842cd2215038e3cc5deddc"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-4-23.pt",
+          "sha256": "d34a2ea55954c7e221a15067579a4b729fba105f21bc8620f462dc4112d7d6db"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": false,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-control-5",
+    "family": "selection-capability",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      45
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      2020,
+      14296,
+      253,
+      19018,
+      47,
+      318,
+      805,
+      2988,
+      2,
+      1,
+      9531,
+      198
+    ],
+    "anchor": 45,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-5-0.pt",
+          "sha256": "33f0a61cc72573727269e149945268048b3f51c4d6e98dcbb4bdd54c08a69283"
+        },
+        "key": "value",
+        "shape": [
+          24,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-5-12.pt",
+          "sha256": "fd305d031ce220030f3600588b3b5561bbfaeaef587d64fd1e24e6424d6c058a"
+        },
+        "key": "value",
+        "shape": [
+          24,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-5-23.pt",
+          "sha256": "ddafede55e8f6af7490a831155af8a5239c75bbc6ee06c601142602f27138a96"
+        },
+        "key": "value",
+        "shape": [
+          24,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-control-6",
+    "family": "selection-capability",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      14413,
+      2216,
+      4124,
+      2720,
+      351,
+      260,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 42,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-6-0.pt",
+          "sha256": "4807b8c46a1b07318a2e4393476ad7d509028fa7dbbc811589772490de9f4478"
+        },
+        "key": "value",
+        "shape": [
+          22,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-6-12.pt",
+          "sha256": "905a4817b26898e91a75e205e24c13c7ba32d21b0283f0d11e314a92df5a3aae"
+        },
+        "key": "value",
+        "shape": [
+          22,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-6-23.pt",
+          "sha256": "7927377fe87000efd92abd0ffaf325556963cfc8939e3451d0fe657e65f8a9a8"
+        },
+        "key": "value",
+        "shape": [
+          22,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  },
+  {
+    "prompt_id": "ms-control-7",
+    "family": "selection-capability",
+    "positions": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44
+    ],
+    "token_ids": [
+      1,
+      198,
+      359,
+      5356,
+      11173,
+      3511,
+      34519,
+      7018,
+      407,
+      8182,
+      198,
+      4093,
+      1780,
+      216,
+      1711,
+      36,
+      2720,
+      351,
+      260,
+      30,
+      198,
+      520,
+      198
+    ],
+    "anchor": 44,
+    "layers": {
+      "0": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-7-0.pt",
+          "sha256": "e25e1c66e514be0c55df9b86c450d92ab9dbcea87db2f05395e3a67b6015aad9"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "12": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-7-12.pt",
+          "sha256": "aabc58905ac552be7769ad63cff5e9b5849892b8f451d2c894a1d99e50ee7b8c"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "23": {
+        "artifact": {
+          "path": "phase5c/activations/ms-control-7-23.pt",
+          "sha256": "a057cdb6fdddeb54d7750bee0e0afe8444c98e2cc164220c397d6afb7e37852d"
+        },
+        "key": "value",
+        "shape": [
+          23,
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "behavior": true,
+    "raw_outcome_status": "classified"
+  }
+]

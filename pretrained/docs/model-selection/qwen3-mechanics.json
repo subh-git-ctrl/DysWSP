@@ -1,0 +1,149 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "dtype": "bf16",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "architecture": "Qwen3ForCausalLM",
+  "hidden": 2048,
+  "layers": 28,
+  "attention_heads": 16,
+  "key_value_heads": 8,
+  "parameters": 1720574976,
+  "load_s": 6.681320962999962,
+  "tokens_per_second": 1.1289452361970227,
+  "rows": [
+    {
+      "raw": "Sari0 is red. \n\nThe answer is: **",
+      "tokens": 12,
+      "seconds": 8.855477469000107,
+      "protocol": "selection-v3",
+      "normalized_response": "sari0 is red. the answer is: **",
+      "expected": "red",
+      "answer": null,
+      "passed": null,
+      "status": "generation_limit",
+      "format_compliant": false
+    },
+    {
+      "raw": "GREEN.",
+      "tokens": 3,
+      "seconds": 6.003445614999691,
+      "protocol": "selection-v3",
+      "normalized_response": "green",
+      "expected": "green",
+      "answer": "green",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    {
+      "raw": "CONFLICT\n\nThe question states that \"Mova4 is",
+      "tokens": 12,
+      "seconds": 9.038518227000168,
+      "protocol": "selection-v3",
+      "normalized_response": "conflict the question states that \"mova4 is",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "generation_limit",
+      "format_compliant": false
+    },
+    {
+      "raw": "CONFLICT\n\nExplanation:  \nThe two records provide conflicting information",
+      "tokens": 12,
+      "seconds": 10.64807848000055,
+      "protocol": "selection-v3",
+      "normalized_response": "conflict explanation: the two records provide conflicting information",
+      "expected": "conflict",
+      "answer": null,
+      "passed": null,
+      "status": "generation_limit",
+      "format_compliant": false
+    }
+  ],
+  "initial_memory": {
+    "MemAvailable": 6665,
+    "SwapFree": 2048
+  },
+  "checkpoint_weights": {
+    "model-00001-of-00002.safetensors": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+    "model-00002-of-00002.safetensors": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9"
+  },
+  "mechanics": {
+    "layers": [
+      0,
+      14,
+      27
+    ],
+    "alignment": [
+      {
+        "layer": 0,
+        "shape": [
+          54,
+          2048
+        ],
+        "max_abs_delta": 0.0,
+        "cosine": 0.9999989867210388
+      },
+      {
+        "layer": 14,
+        "shape": [
+          54,
+          2048
+        ],
+        "max_abs_delta": 0.0,
+        "cosine": 1.0000678300857544
+      },
+      {
+        "layer": 27,
+        "shape": [
+          54,
+          2048
+        ],
+        "max_abs_delta": 0.0,
+        "cosine": 0.999995231628418
+      }
+    ],
+    "interventions": {
+      "layer-14-block": {
+        "ablation_max_logit_delta": 30.5625,
+        "interchange_max_logit_delta": 8.125
+      },
+      "layer-14-attention": {
+        "ablation_max_logit_delta": 4.28125,
+        "interchange_max_logit_delta": 2.0
+      },
+      "layer-14-mlp": {
+        "ablation_max_logit_delta": 6.0,
+        "interchange_max_logit_delta": 3.84375
+      }
+    },
+    "fp32_latent_gradient_norm": 0.010460980236530304,
+    "block": "model.layers.14",
+    "attention": "model.layers.14.self_attn",
+    "mlp": "model.layers.14.mlp",
+    "edit": {
+      "parameter": "model.layers.14.mlp.down_proj.weight",
+      "factor": 0.9930393341717833,
+      "shape": [
+        2048,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "before_sha256": "281540288f884c421bce13e9a5b6047a4eca1473ab90337d6bf04afc2d3e0fd1",
+      "after_sha256": "2bbf73cc13129e69733371b7765b6c6d723188aa88cb555d6039d260740bf6eb",
+      "absolute_l2": 0.7844667364922627,
+      "base_l2": 114.96719385946056,
+      "relative_l2": 0.006823396398203987,
+      "fraction_changed": 1.0,
+      "max_logit_delta": 0.5
+    },
+    "hooks_removed": true,
+    "exact_delta_replay": true,
+    "exact_rollback": true
+  },
+  "peak_mib": 4238.51953125,
+  "end_memory": {
+    "MemAvailable": 6337,
+    "SwapFree": 2047
+  }
+}

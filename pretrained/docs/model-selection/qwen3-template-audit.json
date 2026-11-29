@@ -1,0 +1,13 @@
+{
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "template_option": {
+    "enable_thinking": false
+  },
+  "cases_checked": 56,
+  "stable_choice_suffix_lengths": {
+    "1": 224
+  },
+  "max_context_tokens": 95,
+  "empty_think_block_present": true,
+  "model_calls": 0
+}

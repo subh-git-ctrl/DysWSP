@@ -1,0 +1,8 @@
+families = 6
+scenarios = 1
+sae_width = 8
+training_steps = 80
+max_new_tokens = 2
+min_cosine = 0.0
+max_neighbor_distance = 5.0
+max_cycle_error = 5.0

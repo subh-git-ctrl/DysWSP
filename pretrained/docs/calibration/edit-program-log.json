@@ -1,0 +1,36 @@
+{
+  "method": "WSP-inspired declarative edit gate",
+  "provenance": "Coding-assistant evidence review of genuine teacher-forced intervention results",
+  "eligible_primary_cases": 0,
+  "eligible_components": 0,
+  "program_budget": 8,
+  "programs_executed": [],
+  "accepted": null,
+  "development_verification": "undefined_no_accepted_edit",
+  "proposal_screen": [
+    {
+      "target": "model.layers.15.self_attn.o_proj.weight",
+      "operation": "scaling considered",
+      "reason": "Positive target effects in both diagnostic cases were below the target floor and smaller than reverse-control changes.",
+      "status": "withheld_before_program_creation"
+    },
+    {
+      "target": "model.layers.15.mlp.down_proj.weight",
+      "operation": "small directional or low-rank change considered",
+      "reason": "MLP effects were small and changed sign across cases. No localized signed direction was justified.",
+      "status": "withheld_before_program_creation"
+    },
+    {
+      "target": "model.layers.29.mlp.down_proj.weight",
+      "operation": "scaling considered",
+      "reason": "Mean target interchange effects were negative in both cases.",
+      "status": "withheld_before_program_creation"
+    }
+  ],
+  "causal_evidence_sha256": "829f58a56632608f1e3f3d277ab3d53f6da563a9cd11f8b931685db1db83274b",
+  "acceptance_gate": {
+    "minimum_target_interchange_gain": 0.001,
+    "minimum_specificity": 0.0,
+    "require_complete_controls": true
+  }
+}

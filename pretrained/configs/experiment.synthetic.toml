@@ -1,0 +1,40 @@
+[experiment]
+seed = 1729
+dataset_version = "integration-fixture-v1"
+
+[experiment.model]
+model_id = "offline-fixture"
+revision = "fixture-v1"
+layers = [0]
+batch_size = 1
+max_length = 128
+
+[experiment.budgets]
+candidates = 32
+forward_passes = 32
+
+[discovery]
+families = 6
+held_out_families = 2
+scenarios = 1
+sae_width = 8
+training_steps = 80
+max_new_tokens = 2
+cpu_threads = 1
+min_cosine = 0.0
+max_neighbor_distance = 5.0
+max_cycle_error = 5.0
+
+[repair]
+layers = [0]
+kinds = ["mlp"]
+cpu_threads = 1
+max_programs = 1
+forward_passes = 16
+per_tensor_relative = 0.1
+global_relative = 0.1
+heuristic_factors = [0.95]
+
+[evaluation]
+max_generations = 144
+bootstrap_replicates = 100

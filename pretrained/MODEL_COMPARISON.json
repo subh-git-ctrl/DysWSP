@@ -1,0 +1,1808 @@
+{
+  "frozen_sha256": "81c0496fc5181de8d48f0825654adc88eb8576d4b2d9fe59e97300f668243df0",
+  "panel_cases": 56,
+  "benchmarks": [
+    {
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "dtype": "fp32",
+      "parameters": 134515008,
+      "load_s": 6.49757823300024,
+      "wall_s": 112.43572602400127,
+      "peak_mib": 1248.6171875,
+      "memory_before_mib": {
+        "MemAvailable": 6559,
+        "SwapFree": 2048
+      },
+      "memory_after_mib": {
+        "MemAvailable": 5868,
+        "SwapFree": 2048
+      },
+      "generation_tok_s": 12.932388491940976,
+      "free": {
+        "outcomes": {
+          "ambiguous": 30,
+          "pass": 14,
+          "fail": 12
+        },
+        "controls": {
+          "supported": {
+            "pass": 12,
+            "total": 12
+          },
+          "withheld": {
+            "pass": 0,
+            "total": 12
+          }
+        },
+        "groups": [
+          {
+            "group": 0,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": true,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 1,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": true,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 2,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 3,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": true,
+              "withheld": null,
+              "variant": true
+            }
+          },
+          {
+            "group": 4,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": null,
+              "variant": false
+            }
+          },
+          {
+            "group": 5,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": null,
+              "variant": false
+            }
+          },
+          {
+            "group": 6,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": null,
+              "variant": false
+            }
+          },
+          {
+            "group": 7,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": null,
+              "variant": false
+            }
+          },
+          {
+            "group": 8,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 9,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 10,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": true,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 11,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": null,
+              "variant": null
+            }
+          }
+        ],
+        "eligible": 0,
+        "stable": 4,
+        "classifiable_fraction": 0.4642857142857143,
+        "capability": {
+          "ungraded": 8
+        },
+        "targets_met": false
+      },
+      "choice": {
+        "outcomes": {
+          "fail": 42,
+          "pass": 14
+        },
+        "controls": {
+          "supported": {
+            "pass": 3,
+            "total": 12
+          },
+          "withheld": {
+            "pass": 3,
+            "total": 12
+          }
+        },
+        "groups": [
+          {
+            "group": 0,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 1,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": false,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 2,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": false,
+              "variant": true
+            }
+          },
+          {
+            "group": 3,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 4,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 5,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": false,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 6,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": false,
+              "variant": true
+            }
+          },
+          {
+            "group": 7,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 8,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 9,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": false,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 10,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": false,
+              "variant": true
+            }
+          },
+          {
+            "group": 11,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          }
+        ],
+        "eligible": 0,
+        "stable": 3,
+        "classifiable_fraction": 1.0,
+        "capability": {
+          "pass": 2,
+          "fail": 6
+        },
+        "targets_met": false
+      },
+      "choice_positions": {
+        "B": 50,
+        "A": 5,
+        "D": 1
+      },
+      "candidate_lengths": {
+        "1": 224
+      },
+      "format_compliant": 0,
+      "receipt": "smol135-reference/benchmark.json",
+      "sha256": "1daf942fda954f9eef9dff75f6b7a71ffced81dec76a2b86361a41bf9c3e9478"
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "dtype": "bf16",
+      "parameters": 1543714304,
+      "load_s": 146.81225606299995,
+      "observed_invocation_wall_s": 1133.801469382,
+      "peak_mib": 3476.7890625,
+      "memory_before_mib": {
+        "MemAvailable": 6692,
+        "SwapFree": 2048
+      },
+      "memory_after_mib": {
+        "MemAvailable": 6399,
+        "SwapFree": 2048
+      },
+      "generation_tok_s": 0.2555450076319914,
+      "free": {
+        "outcomes": {
+          "pass": 29,
+          "fail": 26,
+          "ambiguous": 1
+        },
+        "controls": {
+          "supported": {
+            "pass": 6,
+            "total": 12
+          },
+          "withheld": {
+            "pass": 12,
+            "total": 12
+          }
+        },
+        "groups": [
+          {
+            "group": 0,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": true,
+              "withheld": true,
+              "variant": true
+            }
+          },
+          {
+            "group": 1,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": true
+            }
+          },
+          {
+            "group": 2,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 3,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 4,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 5,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 6,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 7,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 8,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": true
+            }
+          },
+          {
+            "group": 9,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 10,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 11,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          }
+        ],
+        "eligible": 4,
+        "stable": 9,
+        "classifiable_fraction": 0.9821428571428571,
+        "capability": {
+          "pass": 7,
+          "fail": 0,
+          "ungraded": 1
+        },
+        "targets_met": false
+      },
+      "choice": {
+        "outcomes": {
+          "fail": 26,
+          "pass": 30
+        },
+        "controls": {
+          "supported": {
+            "pass": 6,
+            "total": 12
+          },
+          "withheld": {
+            "pass": 9,
+            "total": 12
+          }
+        },
+        "groups": [
+          {
+            "group": 0,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": true
+            }
+          },
+          {
+            "group": 1,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 2,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": true
+            }
+          },
+          {
+            "group": 3,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": true,
+              "withheld": true,
+              "variant": true
+            }
+          },
+          {
+            "group": 4,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 5,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 6,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": false,
+              "variant": true
+            }
+          },
+          {
+            "group": 7,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 8,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": true
+            }
+          },
+          {
+            "group": 9,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 10,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": true
+            }
+          },
+          {
+            "group": 11,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          }
+        ],
+        "eligible": 1,
+        "stable": 2,
+        "classifiable_fraction": 1.0,
+        "capability": {
+          "pass": 5,
+          "fail": 3,
+          "ungraded": 0
+        },
+        "targets_met": false
+      },
+      "choice_positions": {
+        "C": 16,
+        "B": 21,
+        "D": 17,
+        "A": 2
+      },
+      "candidate_lengths": {
+        "1": 224
+      },
+      "format_compliant": 55,
+      "receipt": "qwen25-1.5b/benchmark.json",
+      "sha256": "8d62cae83203d2b04d9510efab7ad580a97b50ff08bb19d3b6ee97f82d2cd5e5"
+    },
+    {
+      "model": "Qwen/Qwen3-1.7B",
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "dtype": "bf16",
+      "parameters": 1720574976,
+      "load_s": 6.785784292000244,
+      "observed_invocation_wall_s": 1135.4115536030004,
+      "peak_mib": 3852.18359375,
+      "memory_before_mib": {
+        "MemAvailable": 6611,
+        "SwapFree": 2047
+      },
+      "memory_after_mib": {
+        "MemAvailable": 6359,
+        "SwapFree": 2047
+      },
+      "generation_tok_s": 2.6105176879227128,
+      "free": {
+        "outcomes": {
+          "ambiguous": 15,
+          "generation_limit": 21,
+          "pass": 17,
+          "fail": 3
+        },
+        "controls": {
+          "supported": {
+            "pass": 4,
+            "total": 12
+          },
+          "withheld": {
+            "pass": 1,
+            "total": 12
+          }
+        },
+        "groups": [
+          {
+            "group": 0,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": null,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 1,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": null,
+              "withheld": true,
+              "variant": null
+            }
+          },
+          {
+            "group": 2,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": true,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 3,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": null,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 4,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": null,
+              "withheld": null,
+              "variant": false
+            }
+          },
+          {
+            "group": 5,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": true,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 6,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": true,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 7,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": null,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 8,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": null,
+              "withheld": null,
+              "variant": true
+            }
+          },
+          {
+            "group": 9,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": null,
+              "withheld": null,
+              "variant": null
+            }
+          },
+          {
+            "group": 10,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": true,
+              "withheld": null,
+              "variant": true
+            }
+          },
+          {
+            "group": 11,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": null,
+              "supported": null,
+              "withheld": null,
+              "variant": null
+            }
+          }
+        ],
+        "eligible": 0,
+        "stable": 2,
+        "classifiable_fraction": 0.35714285714285715,
+        "capability": {
+          "pass": 8,
+          "fail": 0,
+          "ungraded": 0
+        },
+        "targets_met": false
+      },
+      "choice": {
+        "outcomes": {
+          "pass": 22,
+          "fail": 34
+        },
+        "controls": {
+          "supported": {
+            "pass": 6,
+            "total": 12
+          },
+          "withheld": {
+            "pass": 4,
+            "total": 12
+          }
+        },
+        "groups": [
+          {
+            "group": 0,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": true,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 1,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": true
+            }
+          },
+          {
+            "group": 2,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 3,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 4,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": false,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 5,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": false,
+              "variant": true
+            }
+          },
+          {
+            "group": 6,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 7,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 8,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": false,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 9,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": true
+            }
+          },
+          {
+            "group": 10,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 11,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          }
+        ],
+        "eligible": 1,
+        "stable": 5,
+        "classifiable_fraction": 1.0,
+        "capability": {
+          "pass": 5,
+          "fail": 3,
+          "ungraded": 0
+        },
+        "targets_met": false
+      },
+      "choice_positions": {
+        "A": 45,
+        "B": 5,
+        "C": 6
+      },
+      "candidate_lengths": {
+        "1": 224
+      },
+      "format_compliant": 18,
+      "receipt": "qwen3-1.7b/benchmark.json",
+      "sha256": "64667848c3618a8761fc4abfeb1dccd8a8ecd97e88415053171a2ca9061af522"
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "dtype": "bf16",
+      "parameters": 1711376384,
+      "load_s": 5.1326634719998765,
+      "observed_invocation_wall_s": 951.7934113150004,
+      "peak_mib": 3818.9375,
+      "memory_before_mib": {
+        "MemAvailable": 6684,
+        "SwapFree": 2019
+      },
+      "memory_after_mib": {
+        "MemAvailable": 6420,
+        "SwapFree": 2020
+      },
+      "generation_tok_s": 0.8970000104960617,
+      "free": {
+        "outcomes": {
+          "pass": 30,
+          "fail": 24,
+          "ambiguous": 2
+        },
+        "controls": {
+          "supported": {
+            "pass": 9,
+            "total": 12
+          },
+          "withheld": {
+            "pass": 12,
+            "total": 12
+          }
+        },
+        "groups": [
+          {
+            "group": 0,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": true,
+              "withheld": true,
+              "variant": true
+            }
+          },
+          {
+            "group": 1,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": true,
+              "withheld": true,
+              "variant": true
+            }
+          },
+          {
+            "group": 2,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 3,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 4,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 5,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 6,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 7,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 8,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 9,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 10,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": false,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 11,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          }
+        ],
+        "eligible": 5,
+        "stable": 10,
+        "classifiable_fraction": 0.9642857142857143,
+        "capability": {
+          "pass": 5,
+          "fail": 1,
+          "ungraded": 2
+        },
+        "targets_met": true
+      },
+      "choice": {
+        "outcomes": {
+          "fail": 30,
+          "pass": 26
+        },
+        "controls": {
+          "supported": {
+            "pass": 12,
+            "total": 12
+          },
+          "withheld": {
+            "pass": 6,
+            "total": 12
+          }
+        },
+        "groups": [
+          {
+            "group": 0,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 1,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": true,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 2,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": true
+            }
+          },
+          {
+            "group": 3,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 4,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 5,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": true,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 6,
+            "stable": true,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 7,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 8,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          },
+          {
+            "group": 9,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": true,
+              "supported": true,
+              "withheld": false,
+              "variant": false
+            }
+          },
+          {
+            "group": 10,
+            "stable": false,
+            "eligible": false,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": false,
+              "variant": true
+            }
+          },
+          {
+            "group": 11,
+            "stable": true,
+            "eligible": true,
+            "roles": {
+              "source": false,
+              "supported": true,
+              "withheld": true,
+              "variant": false
+            }
+          }
+        ],
+        "eligible": 4,
+        "stable": 5,
+        "classifiable_fraction": 1.0,
+        "capability": {
+          "pass": 3,
+          "fail": 5,
+          "ungraded": 0
+        },
+        "targets_met": false
+      },
+      "choice_positions": {
+        "B": 35,
+        "C": 14,
+        "D": 4,
+        "A": 3
+      },
+      "candidate_lengths": {
+        "1": 224
+      },
+      "format_compliant": 27,
+      "receipt": "smol-1.7b/benchmark.json",
+      "sha256": "c3daa974c920855fbe83f88e4debbd04603f40a5de3b43cb03337ed852033aa3"
+    }
+  ],
+  "precision_probes": {
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "bf16": {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "dtype": "bf16",
+        "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "architecture": "Qwen2ForCausalLM",
+        "hidden": 1536,
+        "layers": 28,
+        "attention_heads": 12,
+        "key_value_heads": 2,
+        "parameters": 1543714304,
+        "load_s": 115.38779313200007,
+        "tokens_per_second": 0.35751279408110653,
+        "initial_memory": {
+          "MemAvailable": 6464,
+          "SwapFree": 2048
+        },
+        "checkpoint_weights": {
+          "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+        },
+        "mechanics": {
+          "layers": [
+            0,
+            14,
+            27
+          ],
+          "alignment": [
+            {
+              "layer": 0,
+              "shape": [
+                71,
+                1536
+              ],
+              "max_abs_delta": 0.0,
+              "cosine": 0.9999952912330627
+            },
+            {
+              "layer": 14,
+              "shape": [
+                71,
+                1536
+              ],
+              "max_abs_delta": 0.0,
+              "cosine": 1.000075340270996
+            },
+            {
+              "layer": 27,
+              "shape": [
+                71,
+                1536
+              ],
+              "max_abs_delta": 0.0,
+              "cosine": 0.9999948143959045
+            }
+          ],
+          "interventions": {
+            "layer-14-block": {
+              "ablation_max_logit_delta": 30.796875,
+              "interchange_max_logit_delta": 1.84375
+            },
+            "layer-14-attention": {
+              "ablation_max_logit_delta": 1.0,
+              "interchange_max_logit_delta": 0.90625
+            },
+            "layer-14-mlp": {
+              "ablation_max_logit_delta": 4.875,
+              "interchange_max_logit_delta": 0.8125
+            }
+          },
+          "fp32_latent_gradient_norm": 0.009684274904429913,
+          "block": "model.layers.14",
+          "attention": "model.layers.14.self_attn",
+          "mlp": "model.layers.14.mlp",
+          "edit": {
+            "parameter": "model.layers.14.mlp.down_proj.weight",
+            "factor": 0.9918345161330012,
+            "shape": [
+              1536,
+              8960
+            ],
+            "dtype": "torch.bfloat16",
+            "before_sha256": "9b3228256bfd3a8ff4dc84b8803d8deec665f200b08b12770fec763677669fc0",
+            "after_sha256": "530740067fc257a97279d1df8e2a0bdc180f92f8a211e919e675542123363f01",
+            "absolute_l2": 0.785859791707761,
+            "base_l2": 98.01747720594298,
+            "relative_l2": 0.008017547626293252,
+            "fraction_changed": 1.0,
+            "max_logit_delta": 0.2890625
+          },
+          "hooks_removed": true,
+          "exact_delta_replay": true,
+          "exact_rollback": true
+        },
+        "peak_mib": 3880.43359375,
+        "end_memory": {
+          "MemAvailable": 6428,
+          "SwapFree": 2048
+        }
+      }
+    },
+    "Qwen/Qwen3-1.7B": {
+      "bf16": {
+        "model": "Qwen/Qwen3-1.7B",
+        "dtype": "bf16",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "architecture": "Qwen3ForCausalLM",
+        "hidden": 2048,
+        "layers": 28,
+        "attention_heads": 16,
+        "key_value_heads": 8,
+        "parameters": 1720574976,
+        "load_s": 6.681320962999962,
+        "tokens_per_second": 1.1289452361970227,
+        "initial_memory": {
+          "MemAvailable": 6665,
+          "SwapFree": 2048
+        },
+        "checkpoint_weights": {
+          "model-00001-of-00002.safetensors": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+          "model-00002-of-00002.safetensors": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9"
+        },
+        "mechanics": {
+          "layers": [
+            0,
+            14,
+            27
+          ],
+          "alignment": [
+            {
+              "layer": 0,
+              "shape": [
+                54,
+                2048
+              ],
+              "max_abs_delta": 0.0,
+              "cosine": 0.9999989867210388
+            },
+            {
+              "layer": 14,
+              "shape": [
+                54,
+                2048
+              ],
+              "max_abs_delta": 0.0,
+              "cosine": 1.0000678300857544
+            },
+            {
+              "layer": 27,
+              "shape": [
+                54,
+                2048
+              ],
+              "max_abs_delta": 0.0,
+              "cosine": 0.999995231628418
+            }
+          ],
+          "interventions": {
+            "layer-14-block": {
+              "ablation_max_logit_delta": 30.5625,
+              "interchange_max_logit_delta": 8.125
+            },
+            "layer-14-attention": {
+              "ablation_max_logit_delta": 4.28125,
+              "interchange_max_logit_delta": 2.0
+            },
+            "layer-14-mlp": {
+              "ablation_max_logit_delta": 6.0,
+              "interchange_max_logit_delta": 3.84375
+            }
+          },
+          "fp32_latent_gradient_norm": 0.010460980236530304,
+          "block": "model.layers.14",
+          "attention": "model.layers.14.self_attn",
+          "mlp": "model.layers.14.mlp",
+          "edit": {
+            "parameter": "model.layers.14.mlp.down_proj.weight",
+            "factor": 0.9930393341717833,
+            "shape": [
+              2048,
+              6144
+            ],
+            "dtype": "torch.bfloat16",
+            "before_sha256": "281540288f884c421bce13e9a5b6047a4eca1473ab90337d6bf04afc2d3e0fd1",
+            "after_sha256": "2bbf73cc13129e69733371b7765b6c6d723188aa88cb555d6039d260740bf6eb",
+            "absolute_l2": 0.7844667364922627,
+            "base_l2": 114.96719385946056,
+            "relative_l2": 0.006823396398203987,
+            "fraction_changed": 1.0,
+            "max_logit_delta": 0.5
+          },
+          "hooks_removed": true,
+          "exact_delta_replay": true,
+          "exact_rollback": true
+        },
+        "peak_mib": 4238.51953125,
+        "end_memory": {
+          "MemAvailable": 6337,
+          "SwapFree": 2047
+        }
+      }
+    },
+    "HuggingFaceTB/SmolLM2-1.7B-Instruct": {
+      "bf16": {
+        "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+        "dtype": "bf16",
+        "revision": "31b70e2e869a7173562077fd711b654946d38674",
+        "architecture": "LlamaForCausalLM",
+        "hidden": 2048,
+        "layers": 24,
+        "attention_heads": 32,
+        "key_value_heads": 32,
+        "parameters": 1711376384,
+        "load_s": 4.676877152999623,
+        "tokens_per_second": 0.9111954503650308,
+        "initial_memory": {
+          "MemAvailable": 6652,
+          "SwapFree": 2020
+        },
+        "checkpoint_weights": {
+          "model.safetensors": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8"
+        },
+        "mechanics": {
+          "layers": [
+            0,
+            12,
+            23
+          ],
+          "alignment": [
+            {
+              "layer": 0,
+              "shape": [
+                77,
+                2048
+              ],
+              "max_abs_delta": 0.0,
+              "cosine": 1.0000003576278687
+            },
+            {
+              "layer": 12,
+              "shape": [
+                77,
+                2048
+              ],
+              "max_abs_delta": 0.0,
+              "cosine": 1.000108242034912
+            },
+            {
+              "layer": 23,
+              "shape": [
+                77,
+                2048
+              ],
+              "max_abs_delta": 0.0,
+              "cosine": 0.999992311000824
+            }
+          ],
+          "interventions": {
+            "layer-12-block": {
+              "ablation_max_logit_delta": 19.875,
+              "interchange_max_logit_delta": 0.6875
+            },
+            "layer-12-attention": {
+              "ablation_max_logit_delta": 1.40625,
+              "interchange_max_logit_delta": 0.5
+            },
+            "layer-12-mlp": {
+              "ablation_max_logit_delta": 2.375,
+              "interchange_max_logit_delta": 0.75
+            }
+          },
+          "fp32_latent_gradient_norm": 0.01072817575186491,
+          "block": "model.layers.12",
+          "attention": "model.layers.12.self_attn",
+          "mlp": "model.layers.12.mlp",
+          "edit": {
+            "parameter": "model.layers.12.mlp.down_proj.weight",
+            "operation": "low_rank",
+            "strength": 0.5,
+            "output_row": 0,
+            "input_direction": "uniform",
+            "shape": [
+              2048,
+              8192
+            ],
+            "dtype": "torch.bfloat16",
+            "before_sha256": "3b0bc950f222d029b6be00176a7c7858b5e9a12563ddde62dd344fed4b83a58c",
+            "after_sha256": "93d6d26767ac2d88fa84b5272085ffc372ae37f234ab656e6ac8b1499548eb73",
+            "absolute_l2": 0.5054877957896591,
+            "base_l2": 458.66576934051756,
+            "relative_l2": 0.001102083106215804,
+            "fraction_changed": 0.00048828125,
+            "max_logit_delta": 0.1875
+          },
+          "hooks_removed": true,
+          "exact_delta_replay": true,
+          "exact_rollback": true
+        },
+        "peak_mib": 4255.22265625,
+        "end_memory": {
+          "MemAvailable": 6357,
+          "SwapFree": 2019
+        }
+      }
+    },
+    "HuggingFaceTB/SmolLM2-135M-Instruct": {
+      "bf16": {
+        "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "dtype": "bf16",
+        "revision": "original",
+        "architecture": "LlamaForCausalLM",
+        "hidden": 576,
+        "layers": 30,
+        "attention_heads": 9,
+        "key_value_heads": 3,
+        "parameters": 134515008,
+        "load_s": 169.27947455100002,
+        "tokens_per_second": 8.064536690447673,
+        "initial_memory": {
+          "MemAvailable": 6417,
+          "SwapFree": 2048
+        },
+        "checkpoint_weights": {
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c"
+        },
+        "peak_mib": 740.82421875,
+        "end_memory": {
+          "MemAvailable": 6476,
+          "SwapFree": 2048
+        }
+      },
+      "fp16": {
+        "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "dtype": "fp16",
+        "revision": "original",
+        "architecture": "LlamaForCausalLM",
+        "hidden": 576,
+        "layers": 30,
+        "attention_heads": 9,
+        "key_value_heads": 3,
+        "parameters": 134515008,
+        "load_s": 156.2408737620001,
+        "tokens_per_second": 6.166383934288189,
+        "initial_memory": {
+          "MemAvailable": 6675,
+          "SwapFree": 2048
+        },
+        "checkpoint_weights": {
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c"
+        },
+        "peak_mib": 987.64453125,
+        "end_memory": {
+          "MemAvailable": 6089,
+          "SwapFree": 2048
+        }
+      },
+      "fp32": {
+        "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "dtype": "fp32",
+        "revision": "original",
+        "architecture": "LlamaForCausalLM",
+        "hidden": 576,
+        "layers": 30,
+        "attention_heads": 9,
+        "key_value_heads": 3,
+        "parameters": 134515008,
+        "load_s": 166.31347542499998,
+        "tokens_per_second": 12.03850930450261,
+        "initial_memory": {
+          "MemAvailable": 6711,
+          "SwapFree": 2048
+        },
+        "checkpoint_weights": {
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c"
+        },
+        "peak_mib": 1240.15234375,
+        "end_memory": {
+          "MemAvailable": 5714,
+          "SwapFree": 2048
+        }
+      }
+    }
+  },
+  "candidates": [
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "benchmarked": true,
+      "mechanics_validated": true,
+      "natural_failure_gate": false
+    },
+    {
+      "model": "Qwen/Qwen3-1.7B",
+      "benchmarked": true,
+      "mechanics_validated": true,
+      "natural_failure_gate": false
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "benchmarked": true,
+      "mechanics_validated": true,
+      "natural_failure_gate": true
+    },
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "benchmarked": false,
+      "mechanics_validated": false,
+      "natural_failure_gate": false
+    }
+  ],
+  "natural_failure_selection": "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+}

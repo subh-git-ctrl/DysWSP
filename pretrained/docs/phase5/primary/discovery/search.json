@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "group": "museum-00",
+      "source": "museum-00-source",
+      "status": "control_failed"
+    },
+    {
+      "group": "museum-01",
+      "source": "museum-01-source",
+      "status": "control_failed"
+    },
+    {
+      "group": "museum-02",
+      "source": "museum-02-source",
+      "status": "control_failed"
+    },
+    {
+      "group": "museum-03",
+      "source": "museum-03-source",
+      "status": "control_failed"
+    },
+    {
+      "group": "station-00",
+      "source": "station-00-source",
+      "status": "control_failed"
+    },
+    {
+      "group": "station-01",
+      "source": "station-01-source",
+      "status": "control_failed"
+    }
+  ],
+  "usage": {
+    "candidates": 0,
+    "forward_passes": 0,
+    "baseline_generations": 60,
+    "recovery_generations": 0
+  },
+  "handoff": null
+}

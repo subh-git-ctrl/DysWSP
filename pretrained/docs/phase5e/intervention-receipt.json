@@ -1,0 +1,38 @@
+{
+  "program_sha256": "317caab29c846ee69be41782aff8ba77cbffe96a549df43c6785d11bcc05ce40",
+  "target_delta": {
+    "artifact": {
+      "path": "phase5c/editing/deltas/5.pt",
+      "sha256": "8e2cdb846e314cab015cda0a5be97013cfb52c3334715937335639dfa73db476"
+    },
+    "key": "value",
+    "shape": [
+      2048,
+      8192
+    ],
+    "dtype": "torch.float64"
+  },
+  "random_delta": {
+    "artifact": {
+      "path": "phase5e/random-delta.pt",
+      "sha256": "5b964840d5651b443123e7c5d8b2ab07062c01d0267111204288be24fde879ed"
+    },
+    "key": "delta",
+    "shape": [
+      2048,
+      8192
+    ],
+    "dtype": "torch.float64"
+  },
+  "original_tensor_sha256": "96505c3091bb61dcf3589f965b18d4810e5d7640f7093428a3f8d68dd24f842c",
+  "target_tensor_sha256": "8da7d0b02937377c9fd37cb3100434b548b9f1c1604fcffaaf6e1e82b3ee615a",
+  "random_tensor_sha256": "2a1b0975a7bfc14021eb70cd430e70a1995d053c92990e77005a505d56d265a7",
+  "target_l2": 0.5490154318235783,
+  "random_l2": 0.5489670417311814,
+  "changed_entries": 883903,
+  "rounding_adjustment": {
+    "scale": 0.9993743896484375,
+    "dither_fraction": 0.002,
+    "dither_seed": 1729
+  }
+}

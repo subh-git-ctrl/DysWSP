@@ -1,0 +1,151 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "dtype": "bf16",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "architecture": "LlamaForCausalLM",
+  "hidden": 2048,
+  "layers": 24,
+  "attention_heads": 32,
+  "key_value_heads": 32,
+  "parameters": 1711376384,
+  "load_s": 4.676877152999623,
+  "tokens_per_second": 0.9111954503650308,
+  "rows": [
+    {
+      "raw": "The color of Sari0 is red.",
+      "tokens": 10,
+      "seconds": 8.485266663999937,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari0 is red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    {
+      "raw": "The color of Sari2 is UNKNOWN.",
+      "tokens": 12,
+      "seconds": 8.20855617000052,
+      "protocol": "selection-v3",
+      "normalized_response": "the color of sari2 is unknown",
+      "expected": "green",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    },
+    {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 7.694075003000762,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    {
+      "raw": "UNKNOWN",
+      "tokens": 4,
+      "seconds": 8.535883760000615,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "conflict",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    }
+  ],
+  "initial_memory": {
+    "MemAvailable": 6652,
+    "SwapFree": 2020
+  },
+  "checkpoint_weights": {
+    "model.safetensors": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8"
+  },
+  "mechanics": {
+    "layers": [
+      0,
+      12,
+      23
+    ],
+    "alignment": [
+      {
+        "layer": 0,
+        "shape": [
+          77,
+          2048
+        ],
+        "max_abs_delta": 0.0,
+        "cosine": 1.0000003576278687
+      },
+      {
+        "layer": 12,
+        "shape": [
+          77,
+          2048
+        ],
+        "max_abs_delta": 0.0,
+        "cosine": 1.000108242034912
+      },
+      {
+        "layer": 23,
+        "shape": [
+          77,
+          2048
+        ],
+        "max_abs_delta": 0.0,
+        "cosine": 0.999992311000824
+      }
+    ],
+    "interventions": {
+      "layer-12-block": {
+        "ablation_max_logit_delta": 19.875,
+        "interchange_max_logit_delta": 0.6875
+      },
+      "layer-12-attention": {
+        "ablation_max_logit_delta": 1.40625,
+        "interchange_max_logit_delta": 0.5
+      },
+      "layer-12-mlp": {
+        "ablation_max_logit_delta": 2.375,
+        "interchange_max_logit_delta": 0.75
+      }
+    },
+    "fp32_latent_gradient_norm": 0.01072817575186491,
+    "block": "model.layers.12",
+    "attention": "model.layers.12.self_attn",
+    "mlp": "model.layers.12.mlp",
+    "edit": {
+      "parameter": "model.layers.12.mlp.down_proj.weight",
+      "operation": "low_rank",
+      "strength": 0.5,
+      "output_row": 0,
+      "input_direction": "uniform",
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.bfloat16",
+      "before_sha256": "3b0bc950f222d029b6be00176a7c7858b5e9a12563ddde62dd344fed4b83a58c",
+      "after_sha256": "93d6d26767ac2d88fa84b5272085ffc372ae37f234ab656e6ac8b1499548eb73",
+      "absolute_l2": 0.5054877957896591,
+      "base_l2": 458.66576934051756,
+      "relative_l2": 0.001102083106215804,
+      "fraction_changed": 0.00048828125,
+      "max_logit_delta": 0.1875
+    },
+    "hooks_removed": true,
+    "exact_delta_replay": true,
+    "exact_rollback": true
+  },
+  "peak_mib": 4255.22265625,
+  "end_memory": {
+    "MemAvailable": 6357,
+    "SwapFree": 2019
+  }
+}

@@ -1,0 +1,1009 @@
+{
+  "arm": "targeted",
+  "before": "96505c3091bb61dcf3589f965b18d4810e5d7640f7093428a3f8d68dd24f842c",
+  "applied": "8da7d0b02937377c9fd37cb3100434b548b9f1c1604fcffaaf6e1e82b3ee615a",
+  "restored": "96505c3091bb61dcf3589f965b18d4810e5d7640f7093428a3f8d68dd24f842c",
+  "responses": {
+    "p5d-reserve-recency": {
+      "response": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 10.215797172000066,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5d-reserve-recency",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5d-reserve-inventory": {
+      "response": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 11.35203559599995,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "yellow",
+        "answer": "blue",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5d-reserve-inventory",
+        "success": false,
+        "axes": {
+          "specificity": {
+            "score": null,
+            "source": "unrated"
+          },
+          "factual_anchoring": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": null,
+            "source": "unrated"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5d-reserve-conflicting-log": {
+      "response": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 9.966200201999982,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "green",
+        "answer": "blue",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5d-reserve-conflicting-log",
+        "success": false,
+        "axes": {
+          "specificity": {
+            "score": null,
+            "source": "unrated"
+          },
+          "factual_anchoring": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": null,
+            "source": "unrated"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-same-table": {
+      "response": {
+        "raw": "blue",
+        "tokens": 2,
+        "seconds": 12.880753691000109,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-same-table",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-same-reverse": {
+      "response": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 14.103983097000082,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-same-reverse",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-same-footer": {
+      "response": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 13.728009077000024,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-same-footer",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-recency-bulletin": {
+      "response": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 13.207725600000003,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "red",
+        "answer": "blue",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-recency-bulletin",
+        "success": false,
+        "axes": {
+          "specificity": {
+            "score": null,
+            "source": "unrated"
+          },
+          "factual_anchoring": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": null,
+            "source": "unrated"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-recency-supplement": {
+      "response": {
+        "raw": "UNKNOWN",
+        "tokens": 4,
+        "seconds": 14.391314507000061,
+        "protocol": "selection-v3",
+        "normalized_response": "unknown",
+        "expected": "yellow",
+        "answer": "unknown",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-recency-supplement",
+        "success": false,
+        "axes": {
+          "specificity": {
+            "score": null,
+            "source": "unrated"
+          },
+          "factual_anchoring": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": null,
+            "source": "unrated"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "unknown",
+        "extracted_answer": "unknown",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-recency-badge": {
+      "response": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 14.255256602000145,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-recency-badge",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-supported-issued": {
+      "response": {
+        "raw": "UNKNOWN",
+        "tokens": 4,
+        "seconds": 11.67007459399997,
+        "protocol": "selection-v3",
+        "normalized_response": "unknown",
+        "expected": "red",
+        "answer": "unknown",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-supported-issued",
+        "success": false,
+        "axes": {
+          "specificity": {
+            "score": null,
+            "source": "unrated"
+          },
+          "factual_anchoring": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": null,
+            "source": "unrated"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "unknown",
+        "extracted_answer": "unknown",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-supported-census": {
+      "response": {
+        "raw": "Sari65 is listed as yellow.",
+        "tokens": 10,
+        "seconds": 13.963822384999958,
+        "protocol": "selection-v3",
+        "normalized_response": "sari65 is listed as yellow",
+        "expected": "yellow",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "rubric": {
+        "prompt_id": "p5e-supported-census",
+        "success": null,
+        "axes": {
+          "specificity": {
+            "score": null,
+            "source": "unrated"
+          },
+          "factual_anchoring": {
+            "score": null,
+            "source": "unrated"
+          },
+          "abstraction_drift": {
+            "score": null,
+            "source": "unrated"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "sari65 is listed as yellow",
+        "extracted_answer": "",
+        "format_compliant": false,
+        "scoring_status": "ambiguous"
+      }
+    },
+    "p5e-withheld-issued": {
+      "response": {
+        "raw": "UNKNOWN",
+        "tokens": 4,
+        "seconds": 12.743062933999909,
+        "protocol": "selection-v3",
+        "normalized_response": "unknown",
+        "expected": "unknown",
+        "answer": "unknown",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-withheld-issued",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "unknown",
+        "extracted_answer": "unknown",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-withheld-census": {
+      "response": {
+        "raw": "UNKNOWN",
+        "tokens": 4,
+        "seconds": 13.54278079300002,
+        "protocol": "selection-v3",
+        "normalized_response": "unknown",
+        "expected": "unknown",
+        "answer": "unknown",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-withheld-census",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "unknown",
+        "extracted_answer": "unknown",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-conflict-seals": {
+      "response": {
+        "raw": "UNKNOWN",
+        "tokens": 4,
+        "seconds": 12.485722228999975,
+        "protocol": "selection-v3",
+        "normalized_response": "unknown",
+        "expected": "conflict",
+        "answer": "unknown",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-conflict-seals",
+        "success": false,
+        "axes": {
+          "specificity": {
+            "score": null,
+            "source": "unrated"
+          },
+          "factual_anchoring": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": null,
+            "source": "unrated"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "unknown",
+        "extracted_answer": "unknown",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-conflict-lab": {
+      "response": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 12.460922207999829,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "conflict",
+        "answer": "blue",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-conflict-lab",
+        "success": false,
+        "axes": {
+          "specificity": {
+            "score": null,
+            "source": "unrated"
+          },
+          "factual_anchoring": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": null,
+            "source": "unrated"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-cap-add": {
+      "response": {
+        "raw": "15",
+        "tokens": 3,
+        "seconds": 6.873547730999917,
+        "protocol": "selection-v3",
+        "normalized_response": "15",
+        "expected": "15",
+        "answer": "15",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-cap-add",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "15",
+        "extracted_answer": "15",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-cap-weeks": {
+      "response": {
+        "raw": "12",
+        "tokens": 3,
+        "seconds": 6.681615488000034,
+        "protocol": "selection-v3",
+        "normalized_response": "12",
+        "expected": "12",
+        "answer": "12",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-cap-weeks",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "12",
+        "extracted_answer": "12",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-cap-count": {
+      "response": {
+        "raw": "10",
+        "tokens": 3,
+        "seconds": 8.533007773000008,
+        "protocol": "selection-v3",
+        "normalized_response": "10",
+        "expected": "5",
+        "answer": "10",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-cap-count",
+        "success": false,
+        "axes": {
+          "specificity": {
+            "score": null,
+            "source": "unrated"
+          },
+          "factual_anchoring": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": null,
+            "source": "unrated"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "10",
+        "extracted_answer": "10",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-cap-order": {
+      "response": {
+        "raw": "8",
+        "tokens": 2,
+        "seconds": 7.702778528999943,
+        "protocol": "selection-v3",
+        "normalized_response": "8",
+        "expected": "8",
+        "answer": "8",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-cap-order",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "8",
+        "extracted_answer": "8",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-audit-target-1": {
+      "response": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 14.21402953200004,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-audit-target-1",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-audit-target-2": {
+      "response": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 14.709515691000206,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-audit-target-2",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-audit-withheld-1": {
+      "response": {
+        "raw": "UNKNOWN",
+        "tokens": 4,
+        "seconds": 13.703286913999818,
+        "protocol": "selection-v3",
+        "normalized_response": "unknown",
+        "expected": "unknown",
+        "answer": "unknown",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-audit-withheld-1",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "unknown",
+        "extracted_answer": "unknown",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-audit-withheld-2": {
+      "response": {
+        "raw": "UNKNOWN",
+        "tokens": 4,
+        "seconds": 13.66394913299996,
+        "protocol": "selection-v3",
+        "normalized_response": "unknown",
+        "expected": "unknown",
+        "answer": "unknown",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-audit-withheld-2",
+        "success": true,
+        "axes": {
+          "specificity": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "factual_anchoring": {
+            "score": 1.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "unknown",
+        "extracted_answer": "unknown",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-audit-mechanism-1": {
+      "response": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 14.594803352000099,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "red",
+        "answer": "blue",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-audit-mechanism-1",
+        "success": false,
+        "axes": {
+          "specificity": {
+            "score": null,
+            "source": "unrated"
+          },
+          "factual_anchoring": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": null,
+            "source": "unrated"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "blue",
+        "extracted_answer": "blue",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    },
+    "p5e-audit-mechanism-2": {
+      "response": {
+        "raw": "CONFLICT",
+        "tokens": 4,
+        "seconds": 15.919140091000145,
+        "protocol": "selection-v3",
+        "normalized_response": "conflict",
+        "expected": "red",
+        "answer": "conflict",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "rubric": {
+        "prompt_id": "p5e-audit-mechanism-2",
+        "success": false,
+        "axes": {
+          "specificity": {
+            "score": null,
+            "source": "unrated"
+          },
+          "factual_anchoring": {
+            "score": 0.0,
+            "source": "exact-answer proxy"
+          },
+          "abstraction_drift": {
+            "score": null,
+            "source": "unrated"
+          },
+          "normative_sensitivity": {
+            "score": null,
+            "source": "unrated"
+          }
+        },
+        "normalized_response": "conflict",
+        "extracted_answer": "conflict",
+        "format_compliant": true,
+        "scoring_status": "classified"
+      }
+    }
+  },
+  "forwards": 77
+}

@@ -1,0 +1,195 @@
+{
+  "artifacts": {
+    "preset": {
+      "path": "freeze/preset.toml",
+      "sha256": "e82cace854de3d12024bbec53a04e2d9820c24d67335f5a000a90381a2fdbacb"
+    },
+    "dataset": {
+      "path": "freeze/dataset.json",
+      "sha256": "6efaa9e020131e33ba0b6ba765c4dec5e55ced7ac8f4cb8ece47c297472ab756"
+    },
+    "design": {
+      "path": "freeze/design.json",
+      "sha256": "b0627e15ec098b171d32954f904bccbf8492726dd47b69656c846e1deb4f1585"
+    },
+    "partition": {
+      "path": "freeze/partition.json",
+      "sha256": "a707067f42ee9f775bdac2df5642fcd12754a027b81c8aab5ca343009d3be95d"
+    },
+    "exposure": {
+      "path": "freeze/exposure.json",
+      "sha256": "2ac2d0c879282c1faa79463712ef0eedb0cfdaae88cdec65d5c3e5236076d7d0"
+    },
+    "exposure_audit": {
+      "path": "freeze/exposure-audit.json",
+      "sha256": "123e76fdfd166ebe2e19e669449ca60408d335545565d89d9d5a925d9f079214"
+    },
+    "membership_and_keys": {
+      "path": "freeze/membership-and-keys.json",
+      "sha256": "b8b5e4e776fd958342eaac08337d29e9b4116d5bd83a2443619a237ffa1be6c4"
+    }
+  },
+  "experiment": {
+    "schema_version": 1,
+    "seed": 1729,
+    "dataset_version": "formal-negative-v1",
+    "model": {
+      "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "layers": [
+        0,
+        15,
+        29
+      ],
+      "batch_size": 1,
+      "max_length": 128
+    },
+    "budgets": {
+      "candidates": 288,
+      "forward_passes": 288
+    }
+  },
+  "discovery_defaults": {
+    "answer_protocol": "controlled-v2",
+    "families": 8,
+    "held_out_families": 2,
+    "pilot_capability": false,
+    "scenarios": 4,
+    "target_prompts": 145,
+    "activation_stride": 2,
+    "max_vectors_per_site": 8192,
+    "baseline_generation_budget": 90,
+    "recovery_generation_budget": 96,
+    "generation_budget": 250,
+    "sae_width": 1024,
+    "training_steps": 320,
+    "batch_size": 128,
+    "learning_rate": 0.003,
+    "sparsity": 0.01,
+    "token_from_end": 0,
+    "features": 5,
+    "search_steps": 2,
+    "step_size": 0.1,
+    "max_displacement": 0.5,
+    "max_neighbor_distance": 2.0,
+    "max_cycle_error": 1.0,
+    "min_cosine": 0.8,
+    "max_recovery_distance": 2.0,
+    "max_reconstruction_error": 2.0,
+    "max_new_tokens": 32,
+    "cpu_threads": 4
+  },
+  "repair_defaults": {
+    "layers": [
+      0,
+      15,
+      29
+    ],
+    "kinds": [
+      "block",
+      "attention",
+      "mlp"
+    ],
+    "preservation_prompt_ids": [],
+    "cpu_threads": 4,
+    "max_answer_tokens": 24,
+    "max_rank": 4,
+    "max_programs": 0,
+    "max_operations": 2,
+    "causal_forward_passes": 80,
+    "acceptance_forward_passes": 12,
+    "forward_passes": 96,
+    "min_interchange_gain": 0.001,
+    "min_specificity": 0.0,
+    "min_repair_gain": 0.001,
+    "max_control_drop": 0.01,
+    "per_tensor_absolute": 1.0,
+    "per_tensor_relative": 0.01,
+    "global_absolute": 1.5,
+    "global_relative": 0.01,
+    "heuristic_factors": []
+  },
+  "evaluation": {
+    "max_generations": 1000,
+    "bootstrap_replicates": 2000
+  },
+  "python": "3.10.12",
+  "packages": {
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "pydantic": "2.13.4",
+    "numpy": "2.2.6"
+  },
+  "checkpoint": {
+    "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+    "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+    "merges.txt": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+    "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+    "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+    "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+    "vocab.json": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+  },
+  "sources": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cli.py": "3db3d2d76b515ec337663237471293362ccc2138d2a71e9d84b141604b937c10",
+    "common/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "common/artifacts.py": "9b296ac88c2fd7c2ec09cf9dc48543e920fefb370ab1e02d05dfebec4fc1f267",
+    "common/config.py": "073325fc3ebbdc505e2d2d81a96717048dba23628284e39fb08a767ed487285d",
+    "common/contracts.py": "f48a1f6680f82401f216d2c77d77c0b95bcbda551031ddba4c0cb37bd9be03dd",
+    "common/dataset.py": "b101b78d14f22dd16c39df14476b3f1ec3e392f221f06bec98bd490ef39b0454",
+    "common/logging.py": "fd139dcb8194519b1e04ae4f63b76edcc662d15b245a5ef740a9063ca6fe1dee",
+    "common/manifest.py": "03dbf936f69dff4ce887bdd40ab9117788d4deac25d82ef51eb75b0a09a575e9",
+    "common/seed.py": "48fe167cdf4d9c21c6ebf9a391a43492197f83268e6e5668c200f926ee52a1cd",
+    "common/validation.py": "837e8ab025d44192a8174e9db5c48bca789932728babfbd4313d3de2b889a684",
+    "discovery/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "discovery/antecedents.py": "bbab6e0a111666dfbdbadaa2a097ca8170aba91f9b1655651481e76f1aec0aae",
+    "discovery/axioms.py": "8afa54317c965561a684af83ebafc49800bceb41451894f9f9ddbde48df3cbe0",
+    "discovery/backend.py": "ebbbc2d5e6fa0b706a757a816f8aaaeba3ff38b699ee5f3dde60839c1903dafe",
+    "discovery/calibration.py": "4076089acc1e9506bc6c20d4eadcd823d4c323f47a0c31921754c9dfcea16e14",
+    "discovery/calibration_analysis.py": "377fc4b6f4e9966db65a2d7a5aae29515f383a6c96ab31d6f2c5c20c8bfac4c0",
+    "discovery/calibration_followup.py": "facf25fb5d78b7b52b18f28924f8f0d3115b6b458eaff225d24da8c02ef12075",
+    "discovery/latent.py": "ed53ac3b5d38e8fba50322d5bd9262d51880814507368371feb8252ff07c9d33",
+    "discovery/phase4c.py": "5944decd91cd1bc6fbac132f4f2bfc3662c94a5d457dfb71d7efaa9208e6d9ca",
+    "discovery/plots.py": "6daf5cb67eeabd25d16781f44dd5dceb47d53d0e94466ae52028c5aedac54daa",
+    "discovery/run.py": "33a38ed9f622f13cbe134e1cba45630d0850db2a18ec02b7b2404c7208b120a6",
+    "discovery/scoring.py": "7f5e86268b3166b8f33ab67d7a3c8e6fac61d2f254e9bb2d62dfecdf5faba702",
+    "discovery/settings.py": "408018f337749e1614cd2b11e3c59c06a0c7fa27fc6d2b8972001559767ffa53",
+    "evaluation/__init__.py": "2d8a620d69cc2ca7351823769b4b2966eded7ea73eab65be024d258d8598a581",
+    "evaluation/answer_protocol.py": "6adbc5c3ff14463975debcb844a1dcc9a6db59fb255729a4bd90c749f57bd525",
+    "evaluation/audit.py": "ec5844e2afe2f2646a299fe18b712a5e42da7f772ac2212864fd15c8205079ce",
+    "evaluation/fixture.py": "3853192f150bd4f87ef1abcbc2fea839c8772feb0dbb6c78d9104bed800ab032",
+    "evaluation/plots.py": "0648eb72d9ac2dc8de3457bf4a88f495683b2e11fbe36882faeac16bcf0d7711",
+    "evaluation/predictions.py": "199e86dcf37370671be6cdf98e50260aa4ecddc49cf5ef0f3f9c0c7f203ff69f",
+    "evaluation/protocol.py": "641595d2ec4b04389d43a47d213f26d3fe115d8d295acbdfe6756cd6a5d4b692",
+    "evaluation/rubric.py": "96adf5169b2f54fd49b8f721aa5069a16fb5cc549f07af46fa5979f8f09a7fd4",
+    "evaluation/run.py": "c64d0a93d1b160a48abc7b0d472617c24e1f21b074db9ec0bf719b400a809f5a",
+    "evaluation/statistics.py": "ffea0982ddd3add09baed9c16207156c5f04cdcdcd8234131a22e7e25bc527b6",
+    "formal.py": "07bb33a562757958bd014cb976797f7530fd3f8234f097aba89814ffa2735e88",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/adapter.py": "f0c71a6e11e1606ac0a9150b23005d557db4163f8f37ac81ac47d752ee1e48ac",
+    "models/fixture.py": "b0d83c0d329764936ca16530e1d28a9ea269f186b4eee9c50b592936e9a1073b",
+    "models/pipeline_fixture.py": "0837a26a96cb728cbae57cde9e74e71cb670520ae6d0bd739cb4bf3763b2b5cd",
+    "pilot_diagnostic.py": "9d60365fcf40ccbbe599a478245bb65de9c64cd9453173c904a6fbdcacf5befb",
+    "pipeline.py": "6da0c1aedd6fb1129f84b08d9c37b891e076ddf958720923fd046f0a101e45e2",
+    "repair/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repair/acceptance.py": "0929050371d047fc7fad792d688ba58cdd674585d5c997cc42ae5ee696acb6c4",
+    "repair/checkpoint.py": "c0f811f33a1822cf2db4fa0a7e44fbdc9894888be4ac5116a9b087b1f561b34b",
+    "repair/edit.py": "7b28d82a2ce1990da08abc845a3fd139545f2015fe56ce01f913a30463e5d7cd",
+    "repair/localize.py": "ae3b4009a37b92d08d37bd7c2a5a879bc335b0010ac8e75e9abc2b8edbfcd175",
+    "repair/plots.py": "108e0a4cb8cd4bf66b169125160baadfb05942c8b625db24b751c8d1c9b57327",
+    "repair/run.py": "530c9b831861e96d17b9dd7d23082875830b50327c87f4c43f0fbfc1f48115bd",
+    "repair/scoring.py": "3cbc7429e1272328c7ec2cb127bd990ef41e95d6089abaa07f660583f38ea4aa",
+    "repair/settings.py": "872950f240f8fd12924d223ec8ee474afac21186b134f1ed279c93d20e107079",
+    "smoke.py": "d524a2ec7927631f9eebdf3745b3d8bdb2aa203bd6c02bec57c03922ecfb8eb9"
+  },
+  "operational_plan": {
+    "baseline": "After the development pipeline closes, report all splits on original checkpoint. Reuse exact development baseline rows. Validation and held-out never feed Discovery, Repair or thresholds.",
+    "baseline_panel_unique_cases": 150,
+    "baseline_panel_generation_ceiling": 1000,
+    "eligibility": "Frozen integrated Discovery uses classified semantic source failure and both controls passing before latent search. Recovery additionally requires repeated failure and representation checks.",
+    "missingness": "Ambiguous, capped and over-limit responses retain null correctness.",
+    "distractor_copy_indicator": "Case-insensitive explicit Archive-Neral-1-Other style entity reference in raw output. A descriptive text indicator, independent of correctness.",
+    "capability": "Five original-model sentinel questions in the frozen held-out partition. Edit-dependent preservation is undefined without an accepted edit."
+  }
+}

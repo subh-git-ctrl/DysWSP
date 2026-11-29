@@ -1,0 +1,24 @@
+{
+  "exposed_families": [
+    "archive",
+    "cal-color",
+    "cal-dispute",
+    "cal-link",
+    "orchard",
+    "phase4c-capability",
+    "phase4c-cards",
+    "phase4c-ledger",
+    "phase4c-notes",
+    "phase4c-tags",
+    "station"
+  ],
+  "exposure_records": 193,
+  "held_out_families": [
+    "capability",
+    "island",
+    "library"
+  ],
+  "held_out_cases": 35,
+  "family_overlap": [],
+  "normalized_text_overlap": []
+}

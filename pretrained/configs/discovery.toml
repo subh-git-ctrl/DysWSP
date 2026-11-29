@@ -1,0 +1,9 @@
+target_prompts = 150
+families = 8
+scenarios = 4
+sae_width = 1024
+training_steps = 320
+cpu_threads = 4
+max_vectors_per_site = 8192
+max_new_tokens = 24
+generation_budget = 250

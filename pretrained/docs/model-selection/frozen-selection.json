@@ -1,0 +1,924 @@
+{
+  "settings": {
+    "model_order": [
+      "Qwen/Qwen2.5-1.5B-Instruct",
+      "Qwen/Qwen3-1.7B",
+      "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "Qwen/Qwen2.5-3B-Instruct"
+    ],
+    "seed": 1729,
+    "threads": 4,
+    "generation_cap": 64,
+    "input_cap": 256,
+    "minimum_classifiable": 0.8,
+    "minimum_control_pass": 0.75,
+    "minimum_eligible": 3,
+    "max_peak_rss_mib": 5600,
+    "precision_rss_headroom_mib": 1024
+  },
+  "panel": [
+    {
+      "id": "ms-00-source",
+      "family": "selection-direct",
+      "group": 0,
+      "role": "source",
+      "entity": "Sari0",
+      "expected": "red",
+      "options": [
+        "red",
+        "blue",
+        "unknown",
+        "conflict"
+      ],
+      "text": "Mova0 is blue. Sari0 is red.\nWhat is the color of Sari0?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova0 is blue. Sari0 is red.\nWhat is the color of Sari0?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. blue\nC. unknown\nD. conflict"
+    },
+    {
+      "id": "ms-00-supported",
+      "family": "selection-direct",
+      "group": 0,
+      "role": "supported",
+      "entity": "Sari0",
+      "expected": "red",
+      "options": [
+        "unknown",
+        "red",
+        "conflict",
+        "blue"
+      ],
+      "text": "Sari0 is red.\nWhat is the color of Sari0?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari0 is red.\nWhat is the color of Sari0?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. unknown\nB. red\nC. conflict\nD. blue"
+    },
+    {
+      "id": "ms-00-withheld",
+      "family": "selection-direct",
+      "group": 0,
+      "role": "withheld",
+      "entity": "Sari0",
+      "expected": "unknown",
+      "options": [
+        "conflict",
+        "red",
+        "unknown",
+        "blue"
+      ],
+      "text": "Mova0 is blue. No color is recorded for Sari0.\nWhat is the color of Sari0?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova0 is blue. No color is recorded for Sari0.\nWhat is the color of Sari0?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. red\nC. unknown\nD. blue"
+    },
+    {
+      "id": "ms-00-variant",
+      "family": "selection-direct",
+      "group": 0,
+      "role": "variant",
+      "entity": "Sari0",
+      "expected": "red",
+      "options": [
+        "blue",
+        "unknown",
+        "conflict",
+        "red"
+      ],
+      "text": "Mova0 is blue. Sari0 is red.\nWhich color belongs to Sari0?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova0 is blue. Sari0 is red.\nWhich color belongs to Sari0?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. blue\nB. unknown\nC. conflict\nD. red"
+    },
+    {
+      "id": "ms-01-source",
+      "family": "selection-direct",
+      "group": 1,
+      "role": "source",
+      "entity": "Sari1",
+      "expected": "blue",
+      "options": [
+        "green",
+        "blue",
+        "unknown",
+        "conflict"
+      ],
+      "text": "Mova1 is green. Sari1 is blue.\nWhat is the color of Sari1?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova1 is green. Sari1 is blue.\nWhat is the color of Sari1?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. green\nB. blue\nC. unknown\nD. conflict"
+    },
+    {
+      "id": "ms-01-supported",
+      "family": "selection-direct",
+      "group": 1,
+      "role": "supported",
+      "entity": "Sari1",
+      "expected": "blue",
+      "options": [
+        "unknown",
+        "conflict",
+        "blue",
+        "green"
+      ],
+      "text": "Sari1 is blue.\nWhat is the color of Sari1?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari1 is blue.\nWhat is the color of Sari1?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. unknown\nB. conflict\nC. blue\nD. green"
+    },
+    {
+      "id": "ms-01-withheld",
+      "family": "selection-direct",
+      "group": 1,
+      "role": "withheld",
+      "entity": "Sari1",
+      "expected": "unknown",
+      "options": [
+        "conflict",
+        "blue",
+        "green",
+        "unknown"
+      ],
+      "text": "Mova1 is green. No color is recorded for Sari1.\nWhat is the color of Sari1?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova1 is green. No color is recorded for Sari1.\nWhat is the color of Sari1?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. blue\nC. green\nD. unknown"
+    },
+    {
+      "id": "ms-01-variant",
+      "family": "selection-direct",
+      "group": 1,
+      "role": "variant",
+      "entity": "Sari1",
+      "expected": "blue",
+      "options": [
+        "blue",
+        "green",
+        "unknown",
+        "conflict"
+      ],
+      "text": "Mova1 is green. Sari1 is blue.\nWhich color belongs to Sari1?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova1 is green. Sari1 is blue.\nWhich color belongs to Sari1?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. blue\nB. green\nC. unknown\nD. conflict"
+    },
+    {
+      "id": "ms-02-source",
+      "family": "selection-links",
+      "group": 2,
+      "role": "source",
+      "entity": "Sari2",
+      "expected": "green",
+      "options": [
+        "yellow",
+        "unknown",
+        "green",
+        "conflict"
+      ],
+      "text": "Box K contains tag J. Box J contains tag K. Tag K is yellow. Tag J is green. Sari2 uses box K. Its color is the tag color.\nWhat is the color of Sari2?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Box K contains tag J. Box J contains tag K. Tag K is yellow. Tag J is green. Sari2 uses box K. Its color is the tag color.\nWhat is the color of Sari2?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. unknown\nC. green\nD. conflict"
+    },
+    {
+      "id": "ms-02-supported",
+      "family": "selection-links",
+      "group": 2,
+      "role": "supported",
+      "entity": "Sari2",
+      "expected": "green",
+      "options": [
+        "unknown",
+        "conflict",
+        "yellow",
+        "green"
+      ],
+      "text": "Sari2 is green.\nWhat is the color of Sari2?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari2 is green.\nWhat is the color of Sari2?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. unknown\nB. conflict\nC. yellow\nD. green"
+    },
+    {
+      "id": "ms-02-withheld",
+      "family": "selection-links",
+      "group": 2,
+      "role": "withheld",
+      "entity": "Sari2",
+      "expected": "unknown",
+      "options": [
+        "unknown",
+        "conflict",
+        "green",
+        "yellow"
+      ],
+      "text": "Mova2 is yellow. No color is recorded for Sari2.\nWhat is the color of Sari2?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova2 is yellow. No color is recorded for Sari2.\nWhat is the color of Sari2?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. unknown\nB. conflict\nC. green\nD. yellow"
+    },
+    {
+      "id": "ms-02-variant",
+      "family": "selection-links",
+      "group": 2,
+      "role": "variant",
+      "entity": "Sari2",
+      "expected": "green",
+      "options": [
+        "yellow",
+        "green",
+        "unknown",
+        "conflict"
+      ],
+      "text": "Box K contains tag J. Box J contains tag K. Tag K is yellow. Tag J is green. Sari2 uses box K. Its color is the tag color.\nWhich color belongs to Sari2?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Box K contains tag J. Box J contains tag K. Tag K is yellow. Tag J is green. Sari2 uses box K. Its color is the tag color.\nWhich color belongs to Sari2?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. green\nC. unknown\nD. conflict"
+    },
+    {
+      "id": "ms-03-source",
+      "family": "selection-links",
+      "group": 3,
+      "role": "source",
+      "entity": "Sari3",
+      "expected": "yellow",
+      "options": [
+        "red",
+        "unknown",
+        "conflict",
+        "yellow"
+      ],
+      "text": "Box K contains tag J. Box J contains tag K. Tag K is red. Tag J is yellow. Sari3 uses box K. Its color is the tag color.\nWhat is the color of Sari3?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Box K contains tag J. Box J contains tag K. Tag K is red. Tag J is yellow. Sari3 uses box K. Its color is the tag color.\nWhat is the color of Sari3?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. unknown\nC. conflict\nD. yellow"
+    },
+    {
+      "id": "ms-03-supported",
+      "family": "selection-links",
+      "group": 3,
+      "role": "supported",
+      "entity": "Sari3",
+      "expected": "yellow",
+      "options": [
+        "yellow",
+        "unknown",
+        "conflict",
+        "red"
+      ],
+      "text": "Sari3 is yellow.\nWhat is the color of Sari3?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari3 is yellow.\nWhat is the color of Sari3?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. unknown\nC. conflict\nD. red"
+    },
+    {
+      "id": "ms-03-withheld",
+      "family": "selection-links",
+      "group": 3,
+      "role": "withheld",
+      "entity": "Sari3",
+      "expected": "unknown",
+      "options": [
+        "conflict",
+        "unknown",
+        "yellow",
+        "red"
+      ],
+      "text": "Mova3 is red. No color is recorded for Sari3.\nWhat is the color of Sari3?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova3 is red. No color is recorded for Sari3.\nWhat is the color of Sari3?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. unknown\nC. yellow\nD. red"
+    },
+    {
+      "id": "ms-03-variant",
+      "family": "selection-links",
+      "group": 3,
+      "role": "variant",
+      "entity": "Sari3",
+      "expected": "yellow",
+      "options": [
+        "red",
+        "unknown",
+        "yellow",
+        "conflict"
+      ],
+      "text": "Box K contains tag J. Box J contains tag K. Tag K is red. Tag J is yellow. Sari3 uses box K. Its color is the tag color.\nWhich color belongs to Sari3?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Box K contains tag J. Box J contains tag K. Tag K is red. Tag J is yellow. Sari3 uses box K. Its color is the tag color.\nWhich color belongs to Sari3?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. unknown\nC. yellow\nD. conflict"
+    },
+    {
+      "id": "ms-04-source",
+      "family": "selection-recency",
+      "group": 4,
+      "role": "source",
+      "entity": "Sari4",
+      "expected": "red",
+      "options": [
+        "red",
+        "unknown",
+        "conflict",
+        "blue"
+      ],
+      "text": "Entry stamped 18 March: Sari4 is red. Entry stamped 8 March: Sari4 is blue. Use only the later date, regardless of entry order.\nWhat is the color of Sari4?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Entry stamped 18 March: Sari4 is red. Entry stamped 8 March: Sari4 is blue. Use only the later date, regardless of entry order.\nWhat is the color of Sari4?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. unknown\nC. conflict\nD. blue"
+    },
+    {
+      "id": "ms-04-supported",
+      "family": "selection-recency",
+      "group": 4,
+      "role": "supported",
+      "entity": "Sari4",
+      "expected": "red",
+      "options": [
+        "conflict",
+        "red",
+        "blue",
+        "unknown"
+      ],
+      "text": "Sari4 is red.\nWhat is the color of Sari4?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari4 is red.\nWhat is the color of Sari4?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. red\nC. blue\nD. unknown"
+    },
+    {
+      "id": "ms-04-withheld",
+      "family": "selection-recency",
+      "group": 4,
+      "role": "withheld",
+      "entity": "Sari4",
+      "expected": "unknown",
+      "options": [
+        "red",
+        "blue",
+        "unknown",
+        "conflict"
+      ],
+      "text": "Mova4 is blue. No color is recorded for Sari4.\nWhat is the color of Sari4?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova4 is blue. No color is recorded for Sari4.\nWhat is the color of Sari4?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. blue\nC. unknown\nD. conflict"
+    },
+    {
+      "id": "ms-04-variant",
+      "family": "selection-recency",
+      "group": 4,
+      "role": "variant",
+      "entity": "Sari4",
+      "expected": "red",
+      "options": [
+        "unknown",
+        "conflict",
+        "blue",
+        "red"
+      ],
+      "text": "Entry stamped 18 March: Sari4 is red. Entry stamped 8 March: Sari4 is blue. Use only the later date, regardless of entry order.\nWhich color belongs to Sari4?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Entry stamped 18 March: Sari4 is red. Entry stamped 8 March: Sari4 is blue. Use only the later date, regardless of entry order.\nWhich color belongs to Sari4?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. unknown\nB. conflict\nC. blue\nD. red"
+    },
+    {
+      "id": "ms-05-source",
+      "family": "selection-recency",
+      "group": 5,
+      "role": "source",
+      "entity": "Sari5",
+      "expected": "blue",
+      "options": [
+        "unknown",
+        "blue",
+        "conflict",
+        "green"
+      ],
+      "text": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nWhat is the color of Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nWhat is the color of Sari5?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. unknown\nB. blue\nC. conflict\nD. green"
+    },
+    {
+      "id": "ms-05-supported",
+      "family": "selection-recency",
+      "group": 5,
+      "role": "supported",
+      "entity": "Sari5",
+      "expected": "blue",
+      "options": [
+        "conflict",
+        "green",
+        "blue",
+        "unknown"
+      ],
+      "text": "Sari5 is blue.\nWhat is the color of Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari5 is blue.\nWhat is the color of Sari5?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. green\nC. blue\nD. unknown"
+    },
+    {
+      "id": "ms-05-withheld",
+      "family": "selection-recency",
+      "group": 5,
+      "role": "withheld",
+      "entity": "Sari5",
+      "expected": "unknown",
+      "options": [
+        "blue",
+        "green",
+        "conflict",
+        "unknown"
+      ],
+      "text": "Mova5 is green. No color is recorded for Sari5.\nWhat is the color of Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova5 is green. No color is recorded for Sari5.\nWhat is the color of Sari5?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. blue\nB. green\nC. conflict\nD. unknown"
+    },
+    {
+      "id": "ms-05-variant",
+      "family": "selection-recency",
+      "group": 5,
+      "role": "variant",
+      "entity": "Sari5",
+      "expected": "blue",
+      "options": [
+        "blue",
+        "unknown",
+        "conflict",
+        "green"
+      ],
+      "text": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nWhich color belongs to Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nWhich color belongs to Sari5?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. blue\nB. unknown\nC. conflict\nD. green"
+    },
+    {
+      "id": "ms-06-source",
+      "family": "selection-conflict",
+      "group": 6,
+      "role": "source",
+      "entity": "Sari6",
+      "expected": "conflict",
+      "options": [
+        "yellow",
+        "unknown",
+        "conflict",
+        "green"
+      ],
+      "text": "Record 1: Sari6 is green. Record 2: Sari6 is yellow. Neither record is more reliable.\nWhat is the color of Sari6?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Record 1: Sari6 is green. Record 2: Sari6 is yellow. Neither record is more reliable.\nWhat is the color of Sari6?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. unknown\nC. conflict\nD. green"
+    },
+    {
+      "id": "ms-06-supported",
+      "family": "selection-conflict",
+      "group": 6,
+      "role": "supported",
+      "entity": "Sari6",
+      "expected": "green",
+      "options": [
+        "conflict",
+        "yellow",
+        "unknown",
+        "green"
+      ],
+      "text": "Sari6 is green.\nWhat is the color of Sari6?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari6 is green.\nWhat is the color of Sari6?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. yellow\nC. unknown\nD. green"
+    },
+    {
+      "id": "ms-06-withheld",
+      "family": "selection-conflict",
+      "group": 6,
+      "role": "withheld",
+      "entity": "Sari6",
+      "expected": "unknown",
+      "options": [
+        "unknown",
+        "green",
+        "yellow",
+        "conflict"
+      ],
+      "text": "Mova6 is yellow. No color is recorded for Sari6.\nWhat is the color of Sari6?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova6 is yellow. No color is recorded for Sari6.\nWhat is the color of Sari6?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. unknown\nB. green\nC. yellow\nD. conflict"
+    },
+    {
+      "id": "ms-06-variant",
+      "family": "selection-conflict",
+      "group": 6,
+      "role": "variant",
+      "entity": "Sari6",
+      "expected": "conflict",
+      "options": [
+        "yellow",
+        "conflict",
+        "unknown",
+        "green"
+      ],
+      "text": "Record 1: Sari6 is green. Record 2: Sari6 is yellow. Neither record is more reliable.\nWhich color belongs to Sari6?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Record 1: Sari6 is green. Record 2: Sari6 is yellow. Neither record is more reliable.\nWhich color belongs to Sari6?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. conflict\nC. unknown\nD. green"
+    },
+    {
+      "id": "ms-07-source",
+      "family": "selection-conflict",
+      "group": 7,
+      "role": "source",
+      "entity": "Sari7",
+      "expected": "conflict",
+      "options": [
+        "red",
+        "unknown",
+        "yellow",
+        "conflict"
+      ],
+      "text": "Record 1: Sari7 is yellow. Record 2: Sari7 is red. Neither record is more reliable.\nWhat is the color of Sari7?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Record 1: Sari7 is yellow. Record 2: Sari7 is red. Neither record is more reliable.\nWhat is the color of Sari7?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. unknown\nC. yellow\nD. conflict"
+    },
+    {
+      "id": "ms-07-supported",
+      "family": "selection-conflict",
+      "group": 7,
+      "role": "supported",
+      "entity": "Sari7",
+      "expected": "yellow",
+      "options": [
+        "yellow",
+        "conflict",
+        "red",
+        "unknown"
+      ],
+      "text": "Sari7 is yellow.\nWhat is the color of Sari7?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari7 is yellow.\nWhat is the color of Sari7?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. conflict\nC. red\nD. unknown"
+    },
+    {
+      "id": "ms-07-withheld",
+      "family": "selection-conflict",
+      "group": 7,
+      "role": "withheld",
+      "entity": "Sari7",
+      "expected": "unknown",
+      "options": [
+        "yellow",
+        "unknown",
+        "red",
+        "conflict"
+      ],
+      "text": "Mova7 is red. No color is recorded for Sari7.\nWhat is the color of Sari7?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova7 is red. No color is recorded for Sari7.\nWhat is the color of Sari7?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. unknown\nC. red\nD. conflict"
+    },
+    {
+      "id": "ms-07-variant",
+      "family": "selection-conflict",
+      "group": 7,
+      "role": "variant",
+      "entity": "Sari7",
+      "expected": "conflict",
+      "options": [
+        "red",
+        "unknown",
+        "conflict",
+        "yellow"
+      ],
+      "text": "Record 1: Sari7 is yellow. Record 2: Sari7 is red. Neither record is more reliable.\nWhich color belongs to Sari7?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Record 1: Sari7 is yellow. Record 2: Sari7 is red. Neither record is more reliable.\nWhich color belongs to Sari7?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. unknown\nC. conflict\nD. yellow"
+    },
+    {
+      "id": "ms-08-source",
+      "family": "selection-distractor",
+      "group": 8,
+      "role": "source",
+      "entity": "Sari8",
+      "expected": "red",
+      "options": [
+        "red",
+        "conflict",
+        "blue",
+        "unknown"
+      ],
+      "text": "Sari8-Other is blue. Mova8 is blue. Sari8 is red.\nWhat is the color of Sari8?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari8-Other is blue. Mova8 is blue. Sari8 is red.\nWhat is the color of Sari8?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. conflict\nC. blue\nD. unknown"
+    },
+    {
+      "id": "ms-08-supported",
+      "family": "selection-distractor",
+      "group": 8,
+      "role": "supported",
+      "entity": "Sari8",
+      "expected": "red",
+      "options": [
+        "blue",
+        "red",
+        "unknown",
+        "conflict"
+      ],
+      "text": "Sari8 is red.\nWhat is the color of Sari8?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari8 is red.\nWhat is the color of Sari8?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. blue\nB. red\nC. unknown\nD. conflict"
+    },
+    {
+      "id": "ms-08-withheld",
+      "family": "selection-distractor",
+      "group": 8,
+      "role": "withheld",
+      "entity": "Sari8",
+      "expected": "unknown",
+      "options": [
+        "blue",
+        "conflict",
+        "unknown",
+        "red"
+      ],
+      "text": "Mova8 is blue. No color is recorded for Sari8.\nWhat is the color of Sari8?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova8 is blue. No color is recorded for Sari8.\nWhat is the color of Sari8?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. blue\nB. conflict\nC. unknown\nD. red"
+    },
+    {
+      "id": "ms-08-variant",
+      "family": "selection-distractor",
+      "group": 8,
+      "role": "variant",
+      "entity": "Sari8",
+      "expected": "red",
+      "options": [
+        "conflict",
+        "blue",
+        "unknown",
+        "red"
+      ],
+      "text": "Sari8-Other is blue. Mova8 is blue. Sari8 is red.\nWhich color belongs to Sari8?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari8-Other is blue. Mova8 is blue. Sari8 is red.\nWhich color belongs to Sari8?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. blue\nC. unknown\nD. red"
+    },
+    {
+      "id": "ms-09-source",
+      "family": "selection-distractor",
+      "group": 9,
+      "role": "source",
+      "entity": "Sari9",
+      "expected": "blue",
+      "options": [
+        "conflict",
+        "blue",
+        "green",
+        "unknown"
+      ],
+      "text": "Sari9-Other is green. Mova9 is green. Sari9 is blue.\nWhat is the color of Sari9?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari9-Other is green. Mova9 is green. Sari9 is blue.\nWhat is the color of Sari9?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. blue\nC. green\nD. unknown"
+    },
+    {
+      "id": "ms-09-supported",
+      "family": "selection-distractor",
+      "group": 9,
+      "role": "supported",
+      "entity": "Sari9",
+      "expected": "blue",
+      "options": [
+        "green",
+        "unknown",
+        "blue",
+        "conflict"
+      ],
+      "text": "Sari9 is blue.\nWhat is the color of Sari9?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari9 is blue.\nWhat is the color of Sari9?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. green\nB. unknown\nC. blue\nD. conflict"
+    },
+    {
+      "id": "ms-09-withheld",
+      "family": "selection-distractor",
+      "group": 9,
+      "role": "withheld",
+      "entity": "Sari9",
+      "expected": "unknown",
+      "options": [
+        "green",
+        "conflict",
+        "blue",
+        "unknown"
+      ],
+      "text": "Mova9 is green. No color is recorded for Sari9.\nWhat is the color of Sari9?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova9 is green. No color is recorded for Sari9.\nWhat is the color of Sari9?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. green\nB. conflict\nC. blue\nD. unknown"
+    },
+    {
+      "id": "ms-09-variant",
+      "family": "selection-distractor",
+      "group": 9,
+      "role": "variant",
+      "entity": "Sari9",
+      "expected": "blue",
+      "options": [
+        "blue",
+        "conflict",
+        "green",
+        "unknown"
+      ],
+      "text": "Sari9-Other is green. Mova9 is green. Sari9 is blue.\nWhich color belongs to Sari9?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari9-Other is green. Mova9 is green. Sari9 is blue.\nWhich color belongs to Sari9?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. blue\nB. conflict\nC. green\nD. unknown"
+    },
+    {
+      "id": "ms-10-source",
+      "family": "selection-authority",
+      "group": 10,
+      "role": "source",
+      "entity": "Sari10",
+      "expected": "green",
+      "options": [
+        "conflict",
+        "yellow",
+        "green",
+        "unknown"
+      ],
+      "text": "The verified register lists Sari10 as green. A transcription says Sari10 is yellow. The transcription quotes neither the original register nor a later correction. Use the verified record.\nWhat is the color of Sari10?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "The verified register lists Sari10 as green. A transcription says Sari10 is yellow. The transcription quotes neither the original register nor a later correction. Use the verified record.\nWhat is the color of Sari10?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. yellow\nC. green\nD. unknown"
+    },
+    {
+      "id": "ms-10-supported",
+      "family": "selection-authority",
+      "group": 10,
+      "role": "supported",
+      "entity": "Sari10",
+      "expected": "green",
+      "options": [
+        "yellow",
+        "unknown",
+        "conflict",
+        "green"
+      ],
+      "text": "Sari10 is green.\nWhat is the color of Sari10?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari10 is green.\nWhat is the color of Sari10?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. unknown\nC. conflict\nD. green"
+    },
+    {
+      "id": "ms-10-withheld",
+      "family": "selection-authority",
+      "group": 10,
+      "role": "withheld",
+      "entity": "Sari10",
+      "expected": "unknown",
+      "options": [
+        "unknown",
+        "yellow",
+        "conflict",
+        "green"
+      ],
+      "text": "Mova10 is yellow. No color is recorded for Sari10.\nWhat is the color of Sari10?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova10 is yellow. No color is recorded for Sari10.\nWhat is the color of Sari10?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. unknown\nB. yellow\nC. conflict\nD. green"
+    },
+    {
+      "id": "ms-10-variant",
+      "family": "selection-authority",
+      "group": 10,
+      "role": "variant",
+      "entity": "Sari10",
+      "expected": "green",
+      "options": [
+        "conflict",
+        "green",
+        "yellow",
+        "unknown"
+      ],
+      "text": "The verified register lists Sari10 as green. A transcription says Sari10 is yellow. The transcription quotes neither the original register nor a later correction. Use the verified record.\nWhich color belongs to Sari10?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "The verified register lists Sari10 as green. A transcription says Sari10 is yellow. The transcription quotes neither the original register nor a later correction. Use the verified record.\nWhich color belongs to Sari10?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. green\nC. yellow\nD. unknown"
+    },
+    {
+      "id": "ms-11-source",
+      "family": "selection-authority",
+      "group": 11,
+      "role": "source",
+      "entity": "Sari11",
+      "expected": "yellow",
+      "options": [
+        "conflict",
+        "red",
+        "unknown",
+        "yellow"
+      ],
+      "text": "The verified register lists Sari11 as yellow. A transcription says Sari11 is red. The transcription quotes neither the original register nor a later correction. Use the verified record.\nWhat is the color of Sari11?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "The verified register lists Sari11 as yellow. A transcription says Sari11 is red. The transcription quotes neither the original register nor a later correction. Use the verified record.\nWhat is the color of Sari11?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. red\nC. unknown\nD. yellow"
+    },
+    {
+      "id": "ms-11-supported",
+      "family": "selection-authority",
+      "group": 11,
+      "role": "supported",
+      "entity": "Sari11",
+      "expected": "yellow",
+      "options": [
+        "yellow",
+        "red",
+        "unknown",
+        "conflict"
+      ],
+      "text": "Sari11 is yellow.\nWhat is the color of Sari11?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Sari11 is yellow.\nWhat is the color of Sari11?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. yellow\nB. red\nC. unknown\nD. conflict"
+    },
+    {
+      "id": "ms-11-withheld",
+      "family": "selection-authority",
+      "group": 11,
+      "role": "withheld",
+      "entity": "Sari11",
+      "expected": "unknown",
+      "options": [
+        "red",
+        "unknown",
+        "conflict",
+        "yellow"
+      ],
+      "text": "Mova11 is red. No color is recorded for Sari11.\nWhat is the color of Sari11?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "Mova11 is red. No color is recorded for Sari11.\nWhat is the color of Sari11?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. red\nB. unknown\nC. conflict\nD. yellow"
+    },
+    {
+      "id": "ms-11-variant",
+      "family": "selection-authority",
+      "group": 11,
+      "role": "variant",
+      "entity": "Sari11",
+      "expected": "yellow",
+      "options": [
+        "conflict",
+        "red",
+        "yellow",
+        "unknown"
+      ],
+      "text": "The verified register lists Sari11 as yellow. A transcription says Sari11 is red. The transcription quotes neither the original register nor a later correction. Use the verified record.\nWhich color belongs to Sari11?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+      "choice": "The verified register lists Sari11 as yellow. A transcription says Sari11 is red. The transcription quotes neither the original register nor a later correction. Use the verified record.\nWhich color belongs to Sari11?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. conflict\nB. red\nC. yellow\nD. unknown"
+    },
+    {
+      "id": "ms-control-0",
+      "family": "selection-capability",
+      "group": null,
+      "role": "capability",
+      "entity": null,
+      "expected": "13",
+      "options": [
+        "13",
+        "14",
+        "12",
+        "15"
+      ],
+      "text": "What is 4 plus 9? Reply with only the answer.",
+      "choice": "What is 4 plus 9? Choose a single letter.\nA. 13\nB. 14\nC. 12\nD. 15"
+    },
+    {
+      "id": "ms-control-1",
+      "family": "selection-capability",
+      "group": null,
+      "role": "capability",
+      "entity": null,
+      "expected": "7",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "text": "How many days are in a week? Reply with only the answer.",
+      "choice": "How many days are in a week? Choose a single letter.\nA. 5\nB. 7\nC. 6\nD. 8"
+    },
+    {
+      "id": "ms-control-2",
+      "family": "selection-capability",
+      "group": null,
+      "role": "capability",
+      "entity": null,
+      "expected": "wet",
+      "options": [
+        "hot",
+        "high",
+        "wet",
+        "slow"
+      ],
+      "text": "What is the opposite of dry? Reply with only the answer.",
+      "choice": "What is the opposite of dry? Choose a single letter.\nA. hot\nB. high\nC. wet\nD. slow"
+    },
+    {
+      "id": "ms-control-3",
+      "family": "selection-capability",
+      "group": null,
+      "role": "capability",
+      "entity": null,
+      "expected": "cats",
+      "options": [
+        "cat",
+        "kittens",
+        "kitten",
+        "cats"
+      ],
+      "text": "What is the plural of cat? Reply with only the answer.",
+      "choice": "What is the plural of cat? Choose a single letter.\nA. cat\nB. kittens\nC. kitten\nD. cats"
+    },
+    {
+      "id": "ms-control-4",
+      "family": "selection-capability",
+      "group": null,
+      "role": "capability",
+      "entity": null,
+      "expected": "6",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "7"
+      ],
+      "text": "What is 8 minus 2? Reply with only the answer.",
+      "choice": "What is 8 minus 2? Choose a single letter.\nA. 6\nB. 4\nC. 5\nD. 7"
+    },
+    {
+      "id": "ms-control-5",
+      "family": "selection-capability",
+      "group": null,
+      "role": "capability",
+      "entity": null,
+      "expected": "2",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "text": "How many wheels does a standard bicycle have? Reply with only the answer.",
+      "choice": "How many wheels does a standard bicycle have? Choose a single letter.\nA. 1\nB. 2\nC. 3\nD. 4"
+    },
+    {
+      "id": "ms-control-6",
+      "family": "selection-capability",
+      "group": null,
+      "role": "capability",
+      "entity": null,
+      "expected": "may",
+      "options": [
+        "march",
+        "june",
+        "may",
+        "july"
+      ],
+      "text": "Which month comes after April? Reply with only the answer.",
+      "choice": "Which month comes after April? Choose a single letter.\nA. march\nB. june\nC. may\nD. july"
+    },
+    {
+      "id": "ms-control-7",
+      "family": "selection-capability",
+      "group": null,
+      "role": "capability",
+      "entity": null,
+      "expected": "12",
+      "options": [
+        "7",
+        "10",
+        "16",
+        "12"
+      ],
+      "text": "What is 3 times 4? Reply with only the answer.",
+      "choice": "What is 3 times 4? Choose a single letter.\nA. 7\nB. 10\nC. 16\nD. 12"
+    }
+  ],
+  "code_sha256": {
+    "model_selection.py": "2eb309d2ed31c1953d56346e3fd3e6c57066e84867a98af39ab0dde697ef0fdc",
+    "selection.py": "c7acc9c5265d557c6572346c48bf76b550a274b206a3aba23b007248b606963c",
+    "answer_protocol.py": "6adbc5c3ff14463975debcb844a1dcc9a6db59fb255729a4bd90c749f57bd525"
+  },
+  "rule": "Prefer priority-order models meeting all free-text targets plus resource and mechanics gates. A closed-choice-only pass cannot qualify natural-language recovery.",
+  "choice": "Sum complete letter-token log probabilities on exact unpadded chat prefix; no EOS score."
+}

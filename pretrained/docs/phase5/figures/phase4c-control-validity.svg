@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img">
+<title>Prospective grounding controls</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#253140">
+<text x="85" y="28" font-size="21">Prospective grounding controls</text>
+<text x="85" y="46">Passes of eight</text>
+<text x="355.0" y="315" text-anchor="middle">Prompt role</text>
+<path d="M85 55.0h540" stroke="#d6dce2"/>
+<text x="77" y="59.0" text-anchor="end">8</text>
+<path d="M85 107.5h540" stroke="#d6dce2"/>
+<text x="77" y="111.5" text-anchor="end">6</text>
+<path d="M85 160.0h540" stroke="#d6dce2"/>
+<text x="77" y="164.0" text-anchor="end">4</text>
+<path d="M85 212.5h540" stroke="#d6dce2"/>
+<text x="77" y="216.5" text-anchor="end">2</text>
+<path d="M85 265.0h540" stroke="#d6dce2"/>
+<text x="77" y="269.0" text-anchor="end">0</text>
+<text x="85.0" y="286" text-anchor="middle">Supported</text>
+<text x="265.0" y="286" text-anchor="middle">Withheld</text>
+<text x="445.0" y="286" text-anchor="middle">Source</text>
+<text x="625.0" y="286" text-anchor="middle">Variant</text>
+<circle cx="85.0" cy="55.0" r="4" fill="#14569c"/>
+<circle cx="265.0" cy="265.0" r="4" fill="#14569c"/>
+<circle cx="445.0" cy="238.75" r="4" fill="#14569c"/>
+<circle cx="625.0" cy="265.0" r="4" fill="#14569c"/>
+<text x="633" y="65" fill="#14569c">Free text</text>
+<circle cx="85.0" cy="212.5" r="4" fill="#b54426"/>
+<circle cx="265.0" cy="212.5" r="4" fill="#b54426"/>
+<circle cx="445.0" cy="212.5" r="4" fill="#b54426"/>
+<circle cx="625.0" cy="212.5" r="4" fill="#b54426"/>
+<text x="633" y="81" fill="#b54426">Choice</text>
+</g>
+</svg>

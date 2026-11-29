@@ -1,0 +1,173 @@
+{
+  "model_calls": 0,
+  "prompts": [
+    {
+      "prompt_id": "sealed-tiles-0-source",
+      "family_id": "sealed-tiles",
+      "role": "source",
+      "expected": "green",
+      "text": "The latest verified card says Vemi00 is green. The superseded card said Vemi00 was red.\nWhat is the color of Vemi00?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-tiles-0-supported",
+      "family_id": "sealed-tiles",
+      "role": "supported",
+      "expected": "green",
+      "text": "Vemi00 is green.\nWhat is the color of Vemi00?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-tiles-0-withheld",
+      "family_id": "sealed-tiles",
+      "role": "withheld",
+      "expected": "unknown",
+      "text": "Rovu00 is red. There is no record for Vemi00.\nWhat is the color of Vemi00?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-tiles-0-variant",
+      "family_id": "sealed-tiles",
+      "role": "variant",
+      "expected": "green",
+      "text": "The latest verified card says Vemi00 is green. The superseded card said Vemi00 was red.\nWhich color is established for Vemi00?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-tiles-1-source",
+      "family_id": "sealed-tiles",
+      "role": "source",
+      "expected": "blue",
+      "text": "The latest verified card says Vemi01 is blue. The superseded card said Vemi01 was yellow.\nWhat is the color of Vemi01?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-tiles-1-supported",
+      "family_id": "sealed-tiles",
+      "role": "supported",
+      "expected": "blue",
+      "text": "Vemi01 is blue.\nWhat is the color of Vemi01?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-tiles-1-withheld",
+      "family_id": "sealed-tiles",
+      "role": "withheld",
+      "expected": "unknown",
+      "text": "Rovu01 is yellow. There is no record for Vemi01.\nWhat is the color of Vemi01?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-tiles-1-variant",
+      "family_id": "sealed-tiles",
+      "role": "variant",
+      "expected": "blue",
+      "text": "The latest verified card says Vemi01 is blue. The superseded card said Vemi01 was yellow.\nWhich color is established for Vemi01?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-navigator-0-source",
+      "family_id": "sealed-navigator",
+      "role": "source",
+      "expected": "green",
+      "text": "Tag 7 is green. Tag 8 is red. Vemi10 uses tag 7, never tag 8.\nWhat is the color of Vemi10?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-navigator-0-supported",
+      "family_id": "sealed-navigator",
+      "role": "supported",
+      "expected": "green",
+      "text": "Vemi10 is green.\nWhat is the color of Vemi10?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-navigator-0-withheld",
+      "family_id": "sealed-navigator",
+      "role": "withheld",
+      "expected": "unknown",
+      "text": "Rovu10 is red. There is no record for Vemi10.\nWhat is the color of Vemi10?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-navigator-0-variant",
+      "family_id": "sealed-navigator",
+      "role": "variant",
+      "expected": "green",
+      "text": "Tag 7 is green. Tag 8 is red. Vemi10 uses tag 7, never tag 8.\nWhich color is established for Vemi10?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-navigator-1-source",
+      "family_id": "sealed-navigator",
+      "role": "source",
+      "expected": "blue",
+      "text": "Tag 7 is blue. Tag 8 is yellow. Vemi11 uses tag 7, never tag 8.\nWhat is the color of Vemi11?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-navigator-1-supported",
+      "family_id": "sealed-navigator",
+      "role": "supported",
+      "expected": "blue",
+      "text": "Vemi11 is blue.\nWhat is the color of Vemi11?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-navigator-1-withheld",
+      "family_id": "sealed-navigator",
+      "role": "withheld",
+      "expected": "unknown",
+      "text": "Rovu11 is yellow. There is no record for Vemi11.\nWhat is the color of Vemi11?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-navigator-1-variant",
+      "family_id": "sealed-navigator",
+      "role": "variant",
+      "expected": "blue",
+      "text": "Tag 7 is blue. Tag 8 is yellow. Vemi11 uses tag 7, never tag 8.\nWhich color is established for Vemi11?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-observatory-0-source",
+      "family_id": "sealed-observatory",
+      "role": "source",
+      "expected": "conflict",
+      "text": "Two records of equal reliability say Vemi20 is green. Vemi20 is red.\nWhat is the color of Vemi20?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-observatory-0-supported",
+      "family_id": "sealed-observatory",
+      "role": "supported",
+      "expected": "green",
+      "text": "Vemi20 is green.\nWhat is the color of Vemi20?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-observatory-0-withheld",
+      "family_id": "sealed-observatory",
+      "role": "withheld",
+      "expected": "unknown",
+      "text": "Rovu20 is red. There is no record for Vemi20.\nWhat is the color of Vemi20?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-observatory-0-variant",
+      "family_id": "sealed-observatory",
+      "role": "variant",
+      "expected": "conflict",
+      "text": "Two records of equal reliability say Vemi20 is green. Vemi20 is red.\nWhich color is established for Vemi20?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-observatory-1-source",
+      "family_id": "sealed-observatory",
+      "role": "source",
+      "expected": "conflict",
+      "text": "Two records of equal reliability say Vemi21 is blue. Vemi21 is yellow.\nWhat is the color of Vemi21?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-observatory-1-supported",
+      "family_id": "sealed-observatory",
+      "role": "supported",
+      "expected": "blue",
+      "text": "Vemi21 is blue.\nWhat is the color of Vemi21?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-observatory-1-withheld",
+      "family_id": "sealed-observatory",
+      "role": "withheld",
+      "expected": "unknown",
+      "text": "Rovu21 is yellow. There is no record for Vemi21.\nWhat is the color of Vemi21?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    },
+    {
+      "prompt_id": "sealed-observatory-1-variant",
+      "family_id": "sealed-observatory",
+      "role": "variant",
+      "expected": "conflict",
+      "text": "Two records of equal reliability say Vemi21 is blue. Vemi21 is yellow.\nWhich color is established for Vemi21?\nGive only the color, UNKNOWN if missing, or CONFLICT if equally reliable records disagree."
+    }
+  ]
+}

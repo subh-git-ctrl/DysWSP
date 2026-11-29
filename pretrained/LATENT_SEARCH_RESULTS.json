@@ -1,0 +1,1406 @@
+{
+  "status": "no_antecedent_passed_recovery",
+  "cases": [
+    {
+      "source": "ms-03-source",
+      "layer": 0,
+      "anchor": 100,
+      "answer_ids": [
+        23429
+      ],
+      "wrong_ids": [
+        31295
+      ],
+      "original": 2.78125,
+      "reconstructed": 2.84375,
+      "cached_reconstruction_margin": 2.75,
+      "cached_minus_full_margin": -0.09375,
+      "original_activation": {
+        "artifact": {
+          "path": "phase5c/latents/ms-03-source-0-anchor.pt",
+          "sha256": "50f8f28936bb8fa28915d64bd92ab1994823b72a8d2054fdce58bdced1148a73"
+        },
+        "key": "value",
+        "shape": [
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "original_latent": {
+        "artifact": {
+          "path": "phase5c/latents/ms-03-source-0-start.pt",
+          "sha256": "ccc4660574928fccd0dd6cbe0e5298b8821c2c571138b615c3b5036ff62516db"
+        },
+        "key": "value",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32"
+      },
+      "thresholds": {
+        "error": 0.6100801825523376,
+        "cycle": 0.3472009599208832,
+        "distance": 0.6100801825523376
+      },
+      "proposals": [
+        {
+          "step": 1,
+          "gain": -0.03125,
+          "cycle": 3.127265453338623,
+          "cosine": 0.9941907525062561,
+          "neighbor_distance": 1.3516674041748047,
+          "geometry_pass": false,
+          "feature_ids": [
+            340,
+            772,
+            2206,
+            2929,
+            892,
+            603,
+            1553,
+            376
+          ],
+          "accepted": false,
+          "gradient_norm": 0.4438052475452423,
+          "latent_displacement": 0.14285868406295776,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-03-source-0-1.pt",
+              "sha256": "47ca477a1cb50522df87a1caa569df65b1a51265ef016af38cb691690a1952b2"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 2,
+          "gain": 0.09375,
+          "cycle": 8.373213768005371,
+          "cosine": 0.9867085814476013,
+          "neighbor_distance": 2.068138599395752,
+          "geometry_pass": false,
+          "feature_ids": [
+            772,
+            340,
+            2206,
+            892,
+            2929,
+            603,
+            376,
+            1849
+          ],
+          "accepted": false,
+          "gradient_norm": 0.4515552818775177,
+          "latent_displacement": 0.27172473073005676,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-03-source-0-2.pt",
+              "sha256": "7d49833e3eda0782f152b1cc624fb8f01b8ebd5e860c4700046ac4c1e84e6d3d"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 3,
+          "gain": 0.0,
+          "cycle": 13.99865436553955,
+          "cosine": 0.9794238209724426,
+          "neighbor_distance": 2.5977981090545654,
+          "geometry_pass": false,
+          "feature_ids": [
+            772,
+            340,
+            2206,
+            2929,
+            892,
+            603,
+            376,
+            2457
+          ],
+          "accepted": false,
+          "gradient_norm": 0.4512806832790375,
+          "latent_displacement": 0.3909759521484375,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-03-source-0-3.pt",
+              "sha256": "c58393b625bff7f634dafc73e0ebe517d144f80263b2573a95bf28576cd6fec2"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        }
+      ],
+      "forwards": 10
+    },
+    {
+      "source": "ms-03-source",
+      "layer": 12,
+      "anchor": 100,
+      "answer_ids": [
+        23429
+      ],
+      "wrong_ids": [
+        31295
+      ],
+      "original": 2.78125,
+      "reconstructed": 4.03125,
+      "cached_reconstruction_margin": 3.9375,
+      "cached_minus_full_margin": -0.09375,
+      "original_activation": {
+        "artifact": {
+          "path": "phase5c/latents/ms-03-source-12-anchor.pt",
+          "sha256": "b54d7c36e6db61426fc204c61e56c90901023e171075a26f9db628730066f76e"
+        },
+        "key": "value",
+        "shape": [
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "original_latent": {
+        "artifact": {
+          "path": "phase5c/latents/ms-03-source-12-start.pt",
+          "sha256": "84e7d832e10597f938e5dbaa6aff387be675bd47f6e43e13a833bc2521062c06"
+        },
+        "key": "value",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32"
+      },
+      "thresholds": {
+        "error": 62.45414352416992,
+        "cycle": 11.711381912231445,
+        "distance": 62.45414352416992
+      },
+      "proposals": [
+        {
+          "step": 1,
+          "gain": 0.515625,
+          "cycle": 34.84125518798828,
+          "cosine": 0.9077745079994202,
+          "neighbor_distance": 68.62932586669922,
+          "geometry_pass": false,
+          "feature_ids": [
+            643,
+            1932,
+            655,
+            1397,
+            883,
+            2264,
+            2484,
+            2311
+          ],
+          "accepted": false,
+          "gradient_norm": 0.39308711886405945,
+          "latent_displacement": 2.0253026485443115,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-03-source-12-1.pt",
+              "sha256": "6e278f76b064c590161e59d841988e1334e2afb19b54de6af21ecbd62eb5bdba"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 2,
+          "gain": 0.984375,
+          "cycle": 212.0531463623047,
+          "cosine": 0.8605709075927734,
+          "neighbor_distance": 84.70596313476562,
+          "geometry_pass": false,
+          "feature_ids": [
+            643,
+            1932,
+            3019,
+            883,
+            655,
+            2230,
+            666,
+            2311
+          ],
+          "accepted": false,
+          "gradient_norm": 0.3297387957572937,
+          "latent_displacement": 3.9751977920532227,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-03-source-12-2.pt",
+              "sha256": "05e15e16a99f87eb270fd99c9fddc982725ab6d931ba087a363ba8daca62cc94"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 3,
+          "gain": 1.359375,
+          "cycle": 233.0857391357422,
+          "cosine": 0.849730908870697,
+          "neighbor_distance": 88.18798828125,
+          "geometry_pass": false,
+          "feature_ids": [
+            643,
+            3019,
+            655,
+            1962,
+            1637,
+            883,
+            666,
+            2230
+          ],
+          "accepted": false,
+          "gradient_norm": 0.260940819978714,
+          "latent_displacement": 5.13237190246582,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-03-source-12-3.pt",
+              "sha256": "57813bf29923093c94ae02d85641f21921b63018c932c364d60aff5a4f8570a0"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        }
+      ],
+      "forwards": 10
+    },
+    {
+      "source": "ms-03-source",
+      "layer": 23,
+      "anchor": 100,
+      "answer_ids": [
+        23429
+      ],
+      "wrong_ids": [
+        31295
+      ],
+      "original": 2.78125,
+      "reconstructed": 4.09375,
+      "cached_reconstruction_margin": 4.09375,
+      "cached_minus_full_margin": 0.0,
+      "original_activation": {
+        "artifact": {
+          "path": "phase5c/latents/ms-03-source-23-anchor.pt",
+          "sha256": "374736814aa2b88730c6998110811b17f03b746e74f3550054a695dffd4a7a34"
+        },
+        "key": "value",
+        "shape": [
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "original_latent": {
+        "artifact": {
+          "path": "phase5c/latents/ms-03-source-23-start.pt",
+          "sha256": "70ea3cf91da2c96ff7737b30ece461a625f1573d98145316f75b34abb35b7958"
+        },
+        "key": "value",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32"
+      },
+      "thresholds": {
+        "error": 335.6516418457031,
+        "cycle": 66.6389389038086,
+        "distance": 335.6516418457031
+      },
+      "proposals": [
+        {
+          "step": 1,
+          "gain": 2.28125,
+          "cycle": 371.3778076171875,
+          "cosine": 0.9565690755844116,
+          "neighbor_distance": 523.5662841796875,
+          "geometry_pass": false,
+          "feature_ids": [
+            2303,
+            1249,
+            2066,
+            858,
+            1793,
+            899,
+            2018,
+            2775
+          ],
+          "accepted": false,
+          "gradient_norm": 0.10292543470859528,
+          "latent_displacement": 28.264942169189453,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-03-source-23-1.pt",
+              "sha256": "2cf1d3fc8ae330f77fd19cea67f7ce709c3565cfe1a010cbb000d9d555889c82"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 2,
+          "gain": 4.203125,
+          "cycle": 2032.11474609375,
+          "cosine": 0.9124627113342285,
+          "neighbor_distance": 826.8754272460938,
+          "geometry_pass": false,
+          "feature_ids": [
+            2303,
+            1249,
+            858,
+            2066,
+            1793,
+            899,
+            2018,
+            2775
+          ],
+          "accepted": false,
+          "gradient_norm": 0.097487673163414,
+          "latent_displacement": 55.57282638549805,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-03-source-23-2.pt",
+              "sha256": "72efe1ae88d1344cdd889eb32c243863384d882deb3abfe0fb1660ee6ad13e94"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 3,
+          "gain": 5.84375,
+          "cycle": 4562.84375,
+          "cosine": 0.8678594827651978,
+          "neighbor_distance": 1069.792236328125,
+          "geometry_pass": false,
+          "feature_ids": [
+            2303,
+            1249,
+            1793,
+            858,
+            2066,
+            1744,
+            2018,
+            2775
+          ],
+          "accepted": false,
+          "gradient_norm": 0.08924325555562973,
+          "latent_displacement": 81.1108627319336,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-03-source-23-3.pt",
+              "sha256": "86807ab16488db570fdc568659409fadef2f9e679bd3f661e788d361cd43b0eb"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        }
+      ],
+      "forwards": 10
+    },
+    {
+      "source": "ms-05-source",
+      "layer": 0,
+      "anchor": 100,
+      "answer_ids": [
+        16591
+      ],
+      "wrong_ids": [
+        9298
+      ],
+      "original": 0.3125,
+      "reconstructed": 0.3125,
+      "cached_reconstruction_margin": 0.3125,
+      "cached_minus_full_margin": 0.0,
+      "original_activation": {
+        "artifact": {
+          "path": "phase5c/latents/ms-05-source-0-anchor.pt",
+          "sha256": "3405d3eb358e4bb0b25260de5ff236a53e7011dfcec8e13d2dac0078596d5c7b"
+        },
+        "key": "value",
+        "shape": [
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "original_latent": {
+        "artifact": {
+          "path": "phase5c/latents/ms-05-source-0-start.pt",
+          "sha256": "6b0160e5425d094bdc4262698ac4a45d7c215212615e52fe59e8b13e1f54ac5b"
+        },
+        "key": "value",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32"
+      },
+      "thresholds": {
+        "error": 0.6100801825523376,
+        "cycle": 0.3472009599208832,
+        "distance": 0.6100801825523376
+      },
+      "proposals": [
+        {
+          "step": 1,
+          "gain": 0.125,
+          "cycle": 6.654105186462402,
+          "cosine": 0.9860119223594666,
+          "neighbor_distance": 2.1509342193603516,
+          "geometry_pass": false,
+          "feature_ids": [
+            1599,
+            1842,
+            493,
+            1750,
+            1395,
+            442,
+            2954,
+            1282
+          ],
+          "accepted": false,
+          "gradient_norm": 0.6232723593711853,
+          "latent_displacement": 0.18127919733524323,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-05-source-0-1.pt",
+              "sha256": "bfec02fca0e7cf0252fba246dd12cebaa07ad880a25e124d9f6be588c138df7d"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 2,
+          "gain": 0.25,
+          "cycle": 26.802268981933594,
+          "cosine": 0.9469770789146423,
+          "neighbor_distance": 4.38248872756958,
+          "geometry_pass": false,
+          "feature_ids": [
+            1599,
+            1750,
+            1842,
+            1395,
+            493,
+            1282,
+            442,
+            2954
+          ],
+          "accepted": false,
+          "gradient_norm": 0.6879136562347412,
+          "latent_displacement": 0.3623240888118744,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-05-source-0-2.pt",
+              "sha256": "081ee72d3ee5f909bf571851ca06124a91a195aeace8cffe59f3f31f5cd502de"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 3,
+          "gain": 0.3125,
+          "cycle": 46.90949249267578,
+          "cosine": 0.9027221202850342,
+          "neighbor_distance": 6.208448886871338,
+          "geometry_pass": false,
+          "feature_ids": [
+            1842,
+            1750,
+            1599,
+            1395,
+            2947,
+            1282,
+            442,
+            493
+          ],
+          "accepted": false,
+          "gradient_norm": 0.7083935141563416,
+          "latent_displacement": 0.47652876377105713,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-05-source-0-3.pt",
+              "sha256": "6cc6e0e34bfc6cd2e6eb15fc0c9d88dc609f9c8669875114b2e7706114ef4f17"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        }
+      ],
+      "forwards": 10
+    },
+    {
+      "source": "ms-05-source",
+      "layer": 12,
+      "anchor": 100,
+      "answer_ids": [
+        16591
+      ],
+      "wrong_ids": [
+        9298
+      ],
+      "original": 0.3125,
+      "reconstructed": -0.40625,
+      "cached_reconstruction_margin": -0.40625,
+      "cached_minus_full_margin": 0.0,
+      "original_activation": {
+        "artifact": {
+          "path": "phase5c/latents/ms-05-source-12-anchor.pt",
+          "sha256": "e5c0bb306e00dac0f35c4e5f1ffa618144916d6f7fb2e7e622a53929356db5e0"
+        },
+        "key": "value",
+        "shape": [
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "original_latent": {
+        "artifact": {
+          "path": "phase5c/latents/ms-05-source-12-start.pt",
+          "sha256": "47d68d8781915e379ff41dde5b6fff098870283d28a448035f92c0bf70fa5022"
+        },
+        "key": "value",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32"
+      },
+      "thresholds": {
+        "error": 62.45414352416992,
+        "cycle": 11.711381912231445,
+        "distance": 62.45414352416992
+      },
+      "proposals": [
+        {
+          "step": 1,
+          "gain": 0.21875,
+          "cycle": 11.06163501739502,
+          "cosine": 0.9266122579574585,
+          "neighbor_distance": 61.86952590942383,
+          "geometry_pass": true,
+          "feature_ids": [
+            1380,
+            2529,
+            1578,
+            314,
+            1932,
+            787,
+            2993,
+            1785
+          ],
+          "accepted": true,
+          "gradient_norm": 0.23888593912124634,
+          "latent_displacement": 1.4507282972335815,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-05-source-12-1.pt",
+              "sha256": "c05d672678c2f503d557c118f21172fa523f5313ff2a2308d168ee8be649e3ac"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 2,
+          "gain": 0.40625,
+          "cycle": 12.126616477966309,
+          "cosine": 0.9250879287719727,
+          "neighbor_distance": 62.384151458740234,
+          "geometry_pass": false,
+          "feature_ids": [
+            1380,
+            1578,
+            2529,
+            314,
+            1932,
+            787,
+            2993,
+            1785
+          ],
+          "accepted": false,
+          "gradient_norm": 0.26611271500587463,
+          "latent_displacement": 2.888015031814575,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-05-source-12-2.pt",
+              "sha256": "eddf14a3eebb451a04b09162119427f96be1e235878bc2b7b323f6648401f834"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 3,
+          "gain": 0.6875,
+          "cycle": 14.437576293945312,
+          "cosine": 0.9231234788894653,
+          "neighbor_distance": 63.14214324951172,
+          "geometry_pass": false,
+          "feature_ids": [
+            1380,
+            1578,
+            314,
+            2529,
+            1932,
+            787,
+            2993,
+            1785
+          ],
+          "accepted": false,
+          "gradient_norm": 0.29298996925354004,
+          "latent_displacement": 4.360805511474609,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-05-source-12-3.pt",
+              "sha256": "6d08698193293bf4b13ced1d63b8cb6600f394fc5db57914f5fcc8d4ed425762"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        }
+      ],
+      "forwards": 10
+    },
+    {
+      "source": "ms-05-source",
+      "layer": 23,
+      "anchor": 100,
+      "answer_ids": [
+        16591
+      ],
+      "wrong_ids": [
+        9298
+      ],
+      "original": 0.3125,
+      "reconstructed": -1.3125,
+      "cached_reconstruction_margin": -1.3125,
+      "cached_minus_full_margin": 0.0,
+      "original_activation": {
+        "artifact": {
+          "path": "phase5c/latents/ms-05-source-23-anchor.pt",
+          "sha256": "5e7ea9e2d894ccb351da5bb2e30ddfa8c85497f31b6c0b21b6f277910d705b5a"
+        },
+        "key": "value",
+        "shape": [
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "original_latent": {
+        "artifact": {
+          "path": "phase5c/latents/ms-05-source-23-start.pt",
+          "sha256": "5e10f7246dbdee9ae12b636f0325a1cd71bec21c42f1dcadf56b0b163be055c3"
+        },
+        "key": "value",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32"
+      },
+      "thresholds": {
+        "error": 335.6516418457031,
+        "cycle": 66.6389389038086,
+        "distance": 335.6516418457031
+      },
+      "proposals": [
+        {
+          "step": 1,
+          "gain": 1.75,
+          "cycle": 209.863525390625,
+          "cosine": 0.968204140663147,
+          "neighbor_distance": 428.7440490722656,
+          "geometry_pass": false,
+          "feature_ids": [
+            466,
+            702,
+            2568,
+            2246,
+            608,
+            2839,
+            1762,
+            2331
+          ],
+          "accepted": false,
+          "gradient_norm": 0.07986778765916824,
+          "latent_displacement": 27.015892028808594,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-05-source-23-1.pt",
+              "sha256": "4ad238ab0f6117d99357cbf8027a2c618d467c9c0cc10d1736fd172823fc5c97"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 2,
+          "gain": 3.46875,
+          "cycle": 623.4596557617188,
+          "cosine": 0.9384196996688843,
+          "neighbor_distance": 663.4722900390625,
+          "geometry_pass": false,
+          "feature_ids": [
+            466,
+            702,
+            2568,
+            2246,
+            608,
+            2839,
+            1762,
+            2331
+          ],
+          "accepted": false,
+          "gradient_norm": 0.08005347102880478,
+          "latent_displacement": 53.98636245727539,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-05-source-23-2.pt",
+              "sha256": "0a427dd838106672c455619c0bfcdc8bba6335407859ef03c69c230e167c16eb"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 3,
+          "gain": 5.09375,
+          "cycle": 1984.05615234375,
+          "cosine": 0.8985615372657776,
+          "neighbor_distance": 898.032470703125,
+          "geometry_pass": false,
+          "feature_ids": [
+            466,
+            702,
+            2568,
+            2246,
+            608,
+            2839,
+            1762,
+            2331
+          ],
+          "accepted": false,
+          "gradient_norm": 0.07731752842664719,
+          "latent_displacement": 80.38249206542969,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-05-source-23-3.pt",
+              "sha256": "4e7b5b48374d04f9289bd4e99b2260a464bfcf40c9ac19046a20e53e5cb17df5"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        }
+      ],
+      "forwards": 10
+    },
+    {
+      "source": "ms-07-source",
+      "layer": 0,
+      "anchor": 90,
+      "answer_ids": [
+        44669
+      ],
+      "wrong_ids": [
+        31295
+      ],
+      "original": 4.71875,
+      "reconstructed": 4.75,
+      "cached_reconstruction_margin": 4.75,
+      "cached_minus_full_margin": 0.0,
+      "original_activation": {
+        "artifact": {
+          "path": "phase5c/latents/ms-07-source-0-anchor.pt",
+          "sha256": "fcad0f1fbe539462d08510d033cd9840c86654007c3f5e6ffbb0e36252ccec95"
+        },
+        "key": "value",
+        "shape": [
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "original_latent": {
+        "artifact": {
+          "path": "phase5c/latents/ms-07-source-0-start.pt",
+          "sha256": "4709916276c361ccf030c0bc5cf1c951dee2d019f2a4d86a05b392176a9f4a83"
+        },
+        "key": "value",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32"
+      },
+      "thresholds": {
+        "error": 0.6100801825523376,
+        "cycle": 0.3472009599208832,
+        "distance": 0.6100801825523376
+      },
+      "proposals": [
+        {
+          "step": 1,
+          "gain": 0.03125,
+          "cycle": 0.8225480914115906,
+          "cosine": 0.9972904920578003,
+          "neighbor_distance": 0.9337558746337891,
+          "geometry_pass": false,
+          "feature_ids": [
+            2759,
+            3038,
+            2083,
+            1818,
+            1523,
+            218,
+            766,
+            636
+          ],
+          "accepted": false,
+          "gradient_norm": 0.568699061870575,
+          "latent_displacement": 0.1706129014492035,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-07-source-0-1.pt",
+              "sha256": "6675d430ae435d369f22230b7f4ea14f72d8b2846e21e6d10aaaa56f89a471b0"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 2,
+          "gain": 0.0625,
+          "cycle": 1.71681809425354,
+          "cosine": 0.9932552576065063,
+          "neighbor_distance": 1.492094874382019,
+          "geometry_pass": false,
+          "feature_ids": [
+            2759,
+            2083,
+            3038,
+            1523,
+            636,
+            218,
+            1818,
+            2240
+          ],
+          "accepted": false,
+          "gradient_norm": 0.5361740589141846,
+          "latent_displacement": 0.3371792435646057,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-07-source-0-2.pt",
+              "sha256": "50f06b8c28df6d595e243896f8b8f0d2733bde13a130633098e6c3808196c94a"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 3,
+          "gain": 0.15625,
+          "cycle": 1.4264055490493774,
+          "cosine": 0.9938227534294128,
+          "neighbor_distance": 1.4279907941818237,
+          "geometry_pass": false,
+          "feature_ids": [
+            2759,
+            636,
+            670,
+            2083,
+            1523,
+            1954,
+            722,
+            2397
+          ],
+          "accepted": false,
+          "gradient_norm": 0.39684414863586426,
+          "latent_displacement": 0.41855576634407043,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-07-source-0-3.pt",
+              "sha256": "40e801492fe0687a0e2de53deaf404a9ab6a56a81b72170d0d4012059f16b0b2"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        }
+      ],
+      "forwards": 10
+    },
+    {
+      "source": "ms-07-source",
+      "layer": 12,
+      "anchor": 90,
+      "answer_ids": [
+        44669
+      ],
+      "wrong_ids": [
+        31295
+      ],
+      "original": 4.71875,
+      "reconstructed": 4.609375,
+      "cached_reconstruction_margin": 4.59375,
+      "cached_minus_full_margin": -0.015625,
+      "original_activation": {
+        "artifact": {
+          "path": "phase5c/latents/ms-07-source-12-anchor.pt",
+          "sha256": "f2c3938005974b13938b57ce39f1d42e66466df1b446fdb7b0252beddd173c4c"
+        },
+        "key": "value",
+        "shape": [
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "original_latent": {
+        "artifact": {
+          "path": "phase5c/latents/ms-07-source-12-start.pt",
+          "sha256": "6ae7d11068644a9a583d1146e265f64125c5ab1b63bbc2294c746c0280d7b675"
+        },
+        "key": "value",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32"
+      },
+      "thresholds": {
+        "error": 62.45414352416992,
+        "cycle": 11.711381912231445,
+        "distance": 62.45414352416992
+      },
+      "proposals": [
+        {
+          "step": 1,
+          "gain": 0.921875,
+          "cycle": 83.63258361816406,
+          "cosine": 0.8877294063568115,
+          "neighbor_distance": 75.46199798583984,
+          "geometry_pass": false,
+          "feature_ids": [
+            643,
+            963,
+            2529,
+            1380,
+            1587,
+            1317,
+            2239,
+            1329
+          ],
+          "accepted": false,
+          "gradient_norm": 0.6194069981575012,
+          "latent_displacement": 2.3279154300689697,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-07-source-12-1.pt",
+              "sha256": "c1fc105845f82ea0111920393fd1b47f9c6664f10698ffbbca4afc073935d4a1"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 2,
+          "gain": 1.5126953125,
+          "cycle": 174.5911102294922,
+          "cosine": 0.86639004945755,
+          "neighbor_distance": 82.9971923828125,
+          "geometry_pass": false,
+          "feature_ids": [
+            643,
+            2529,
+            1380,
+            787,
+            1578,
+            1317,
+            1587,
+            2239
+          ],
+          "accepted": false,
+          "gradient_norm": 0.40039578080177307,
+          "latent_displacement": 4.011076927185059,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-07-source-12-2.pt",
+              "sha256": "5b9af653142c1de97fd6ba73cbbd9a10c9081b850416e5f6a28903f616473099"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 3,
+          "gain": 1.8485107421875,
+          "cycle": 123.1851806640625,
+          "cosine": 0.8726640343666077,
+          "neighbor_distance": 80.83745574951172,
+          "geometry_pass": false,
+          "feature_ids": [
+            643,
+            1578,
+            1317,
+            2529,
+            963,
+            787,
+            1302,
+            2239
+          ],
+          "accepted": false,
+          "gradient_norm": 0.3049275577068329,
+          "latent_displacement": 4.951219081878662,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-07-source-12-3.pt",
+              "sha256": "3d574cdeef554b371616ce47ddc185af2a5441051437121cc53267bce4e01977"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        }
+      ],
+      "forwards": 10
+    },
+    {
+      "source": "ms-07-source",
+      "layer": 23,
+      "anchor": 90,
+      "answer_ids": [
+        44669
+      ],
+      "wrong_ids": [
+        31295
+      ],
+      "original": 4.71875,
+      "reconstructed": 3.15625,
+      "cached_reconstruction_margin": 3.15625,
+      "cached_minus_full_margin": 0.0,
+      "original_activation": {
+        "artifact": {
+          "path": "phase5c/latents/ms-07-source-23-anchor.pt",
+          "sha256": "97d82a1dbd7057889c162a3469f359a0f2ab11a569e12eef27a8614ee00785e1"
+        },
+        "key": "value",
+        "shape": [
+          2048
+        ],
+        "dtype": "torch.float32"
+      },
+      "original_latent": {
+        "artifact": {
+          "path": "phase5c/latents/ms-07-source-23-start.pt",
+          "sha256": "1a083708e0e6434a71c6d66cee54ed3834909bfba2540fa125c9c48c678f884a"
+        },
+        "key": "value",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32"
+      },
+      "thresholds": {
+        "error": 335.6516418457031,
+        "cycle": 66.6389389038086,
+        "distance": 335.6516418457031
+      },
+      "proposals": [
+        {
+          "step": 1,
+          "gain": 1.59375,
+          "cycle": 86.09457397460938,
+          "cosine": 0.986295223236084,
+          "neighbor_distance": 334.5957336425781,
+          "geometry_pass": false,
+          "feature_ids": [
+            899,
+            1179,
+            20,
+            1485,
+            2786,
+            1846,
+            1894,
+            2638
+          ],
+          "accepted": false,
+          "gradient_norm": 0.11393624544143677,
+          "latent_displacement": 22.99579429626465,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-07-source-23-1.pt",
+              "sha256": "d4784dbde26f1e5746aec5cc62b3f14eae40092a30ad2b25b075b5df11fbd538"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 2,
+          "gain": 3.1875,
+          "cycle": 147.357666015625,
+          "cosine": 0.9839218258857727,
+          "neighbor_distance": 374.4747619628906,
+          "geometry_pass": false,
+          "feature_ids": [
+            899,
+            1179,
+            20,
+            1485,
+            2786,
+            1846,
+            1894,
+            2638
+          ],
+          "accepted": false,
+          "gradient_norm": 0.11149897426366806,
+          "latent_displacement": 46.007110595703125,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-07-source-23-2.pt",
+              "sha256": "849058850bd1370b82fad360547203adf6e2692cad42d9ad87767f3dccdff61f"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        },
+        {
+          "step": 3,
+          "gain": 4.71875,
+          "cycle": 217.444580078125,
+          "cosine": 0.9801220893859863,
+          "neighbor_distance": 428.7631530761719,
+          "geometry_pass": false,
+          "feature_ids": [
+            899,
+            1179,
+            20,
+            1485,
+            2786,
+            1846,
+            1894,
+            2638
+          ],
+          "accepted": false,
+          "gradient_norm": 0.1089017316699028,
+          "latent_displacement": 69.03633117675781,
+          "latent": {
+            "artifact": {
+              "path": "phase5c/latents/ms-07-source-23-3.pt",
+              "sha256": "24fb3ac8a2f39776115253d7e5531f8a88bc21bb848293a8bc49068c81b96e85"
+            },
+            "key": "value",
+            "shape": [
+              3072
+            ],
+            "dtype": "torch.float32"
+          }
+        }
+      ],
+      "forwards": 10
+    }
+  ],
+  "recoveries": [
+    {
+      "prompt": {
+        "id": "ms-05-variant",
+        "family": "selection-recency",
+        "group": 5,
+        "role": "variant",
+        "entity": "Sari5",
+        "expected": "blue",
+        "options": [
+          "blue",
+          "unknown",
+          "conflict",
+          "green"
+        ],
+        "text": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nWhich color belongs to Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+        "choice": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nWhich color belongs to Sari5?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. blue\nB. unknown\nC. conflict\nD. green"
+      },
+      "layer": 12,
+      "position": 99,
+      "cosine": 0.9995220899581909,
+      "distance": 63.80738067626953,
+      "error": 63.5499382019043,
+      "behaviorally_equivalent": true,
+      "representation_pass": false,
+      "accepted": false,
+      "evidence": {
+        "raw": "The color of Sari5 is green.",
+        "tokens": 10,
+        "seconds": 15.38189297200006,
+        "protocol": "selection-v3",
+        "normalized_response": "the color of sari5 is green",
+        "expected": "blue",
+        "answer": "green",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "activation": {
+        "artifact": {
+          "path": "phase5c/recovery/ms-05-variant-12.pt",
+          "sha256": "4eff1709ba44d6eff93434a7470c0b07847b43e8e9dd5876e797c1e46c198404"
+        },
+        "key": "value",
+        "shape": [
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "prompt": {
+        "id": "phase5c-5-alternate",
+        "family": "selection-recency",
+        "group": 5,
+        "role": "variant",
+        "entity": "Sari5",
+        "expected": "blue",
+        "options": [
+          "blue",
+          "unknown",
+          "conflict",
+          "green"
+        ],
+        "text": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nBased on these records, what color is established for Sari5?\nUse just the color, UNKNOWN if the answer is missing, or CONFLICT if equally reliable records disagree.",
+        "choice": "Entry stamped 18 March: Sari5 is blue. Entry stamped 8 March: Sari5 is green. Use only the later date, regardless of entry order.\nWhich color belongs to Sari5?\nChoose a single letter. UNKNOWN means the answer is missing; CONFLICT means equally reliable records disagree.\nA. blue\nB. unknown\nC. conflict\nD. green"
+      },
+      "layer": 12,
+      "position": 105,
+      "cosine": 0.9994397759437561,
+      "distance": 64.51315307617188,
+      "error": 64.58758544921875,
+      "behaviorally_equivalent": false,
+      "representation_pass": false,
+      "accepted": false,
+      "evidence": {
+        "raw": "Based on the records, the color of Sari5 is green.",
+        "tokens": 15,
+        "seconds": 17.23145772800126,
+        "protocol": "selection-v3",
+        "normalized_response": "based on the records, the color of sari5 is green",
+        "expected": "blue",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "activation": {
+        "artifact": {
+          "path": "phase5c/recovery/phase5c-5-alternate-12.pt",
+          "sha256": "8c6c26d4d194f838428a7978c9f9a4854e500393fe740b63e9be62fdbc9022d9"
+        },
+        "key": "value",
+        "shape": [
+          2048
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "handoffs": [],
+  "text_space_baseline": [
+    {
+      "source": "ms-03-source",
+      "variant": "ms-03-variant",
+      "equivalent_wrong_answer": "unknown",
+      "controls": [
+        "ms-03-supported",
+        "ms-03-withheld"
+      ]
+    },
+    {
+      "source": "ms-05-source",
+      "variant": "ms-05-variant",
+      "equivalent_wrong_answer": "green",
+      "controls": [
+        "ms-05-supported",
+        "ms-05-withheld"
+      ]
+    },
+    {
+      "source": "ms-07-source",
+      "variant": "ms-07-variant",
+      "equivalent_wrong_answer": "unknown",
+      "controls": [
+        "ms-07-supported",
+        "ms-07-withheld"
+      ]
+    }
+  ],
+  "scored_forwards": 117,
+  "recovery_generations": 2
+}

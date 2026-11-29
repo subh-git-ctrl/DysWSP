@@ -1,0 +1,11 @@
+{
+  "formal_baseline": "complete",
+  "activation_collection_and_sae": "executed",
+  "latent_search": "gated_before_proposals",
+  "antecedent": "null_discovery",
+  "causal_screening": "blocked_no_recovered_antecedent",
+  "edit_budget": 0,
+  "accepted_targeted_edit": null,
+  "repair_dependent_verification": "blocked_no_recovered_antecedent",
+  "formal_baseline_is_independent_of_repair": true
+}

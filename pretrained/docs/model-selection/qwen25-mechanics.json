@@ -1,0 +1,148 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "dtype": "bf16",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "architecture": "Qwen2ForCausalLM",
+  "hidden": 1536,
+  "layers": 28,
+  "attention_heads": 12,
+  "key_value_heads": 2,
+  "parameters": 1543714304,
+  "load_s": 115.38779313200007,
+  "tokens_per_second": 0.35751279408110653,
+  "rows": [
+    {
+      "raw": "RED",
+      "tokens": 2,
+      "seconds": 5.369020956999975,
+      "protocol": "selection-v3",
+      "normalized_response": "red",
+      "expected": "red",
+      "answer": "red",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    {
+      "raw": "GREEN",
+      "tokens": 2,
+      "seconds": 4.951843128000064,
+      "protocol": "selection-v3",
+      "normalized_response": "green",
+      "expected": "green",
+      "answer": "green",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 5.591948709999997,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "unknown",
+      "answer": "unknown",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": true
+    },
+    {
+      "raw": "UNKNOWN",
+      "tokens": 2,
+      "seconds": 6.464008768999975,
+      "protocol": "selection-v3",
+      "normalized_response": "unknown",
+      "expected": "conflict",
+      "answer": "unknown",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": true
+    }
+  ],
+  "initial_memory": {
+    "MemAvailable": 6464,
+    "SwapFree": 2048
+  },
+  "checkpoint_weights": {
+    "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+  },
+  "mechanics": {
+    "layers": [
+      0,
+      14,
+      27
+    ],
+    "alignment": [
+      {
+        "layer": 0,
+        "shape": [
+          71,
+          1536
+        ],
+        "max_abs_delta": 0.0,
+        "cosine": 0.9999952912330627
+      },
+      {
+        "layer": 14,
+        "shape": [
+          71,
+          1536
+        ],
+        "max_abs_delta": 0.0,
+        "cosine": 1.000075340270996
+      },
+      {
+        "layer": 27,
+        "shape": [
+          71,
+          1536
+        ],
+        "max_abs_delta": 0.0,
+        "cosine": 0.9999948143959045
+      }
+    ],
+    "interventions": {
+      "layer-14-block": {
+        "ablation_max_logit_delta": 30.796875,
+        "interchange_max_logit_delta": 1.84375
+      },
+      "layer-14-attention": {
+        "ablation_max_logit_delta": 1.0,
+        "interchange_max_logit_delta": 0.90625
+      },
+      "layer-14-mlp": {
+        "ablation_max_logit_delta": 4.875,
+        "interchange_max_logit_delta": 0.8125
+      }
+    },
+    "fp32_latent_gradient_norm": 0.009684274904429913,
+    "block": "model.layers.14",
+    "attention": "model.layers.14.self_attn",
+    "mlp": "model.layers.14.mlp",
+    "edit": {
+      "parameter": "model.layers.14.mlp.down_proj.weight",
+      "factor": 0.9918345161330012,
+      "shape": [
+        1536,
+        8960
+      ],
+      "dtype": "torch.bfloat16",
+      "before_sha256": "9b3228256bfd3a8ff4dc84b8803d8deec665f200b08b12770fec763677669fc0",
+      "after_sha256": "530740067fc257a97279d1df8e2a0bdc180f92f8a211e919e675542123363f01",
+      "absolute_l2": 0.785859791707761,
+      "base_l2": 98.01747720594298,
+      "relative_l2": 0.008017547626293252,
+      "fraction_changed": 1.0,
+      "max_logit_delta": 0.2890625
+    },
+    "hooks_removed": true,
+    "exact_delta_replay": true,
+    "exact_rollback": true
+  },
+  "peak_mib": 3880.43359375,
+  "end_memory": {
+    "MemAvailable": 6428,
+    "SwapFree": 2048
+  }
+}

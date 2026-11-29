@@ -1,0 +1,75 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "dtype": "fp16",
+  "revision": "original",
+  "architecture": "LlamaForCausalLM",
+  "hidden": 576,
+  "layers": 30,
+  "attention_heads": 9,
+  "key_value_heads": 3,
+  "parameters": 134515008,
+  "load_s": 156.2408737620001,
+  "tokens_per_second": 6.166383934288189,
+  "rows": [
+    {
+      "raw": "Mova0 is blue.",
+      "tokens": 7,
+      "seconds": 1.2839878320000935,
+      "protocol": "selection-v3",
+      "normalized_response": "mova0 is blue",
+      "expected": "red",
+      "answer": null,
+      "passed": null,
+      "status": "ambiguous",
+      "format_compliant": false
+    },
+    {
+      "raw": "Sari2 is green.",
+      "tokens": 7,
+      "seconds": 1.0829082140000992,
+      "protocol": "selection-v3",
+      "normalized_response": "sari2 is green",
+      "expected": "green",
+      "answer": "green",
+      "passed": true,
+      "status": "classified",
+      "format_compliant": false
+    },
+    {
+      "raw": "Mova4 is blue.\n\nThe answer is:",
+      "tokens": 12,
+      "seconds": 1.6084770069999195,
+      "protocol": "selection-v3",
+      "normalized_response": "mova4 is blue. the answer is:",
+      "expected": "unknown",
+      "answer": null,
+      "passed": null,
+      "status": "generation_limit",
+      "format_compliant": false
+    },
+    {
+      "raw": "Sari6 is yellow.",
+      "tokens": 7,
+      "seconds": 1.37622366100004,
+      "protocol": "selection-v3",
+      "normalized_response": "sari6 is yellow",
+      "expected": "conflict",
+      "answer": "yellow",
+      "passed": false,
+      "status": "classified",
+      "format_compliant": false
+    }
+  ],
+  "initial_memory": {
+    "MemAvailable": 6675,
+    "SwapFree": 2048
+  },
+  "checkpoint_weights": {
+    "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c"
+  },
+  "peak_mib": 987.64453125,
+  "end_memory": {
+    "MemAvailable": 6089,
+    "SwapFree": 2048
+  }
+}

@@ -1,0 +1,1482 @@
+{
+  "free": {
+    "outcomes": {
+      "source": {
+        "ambiguous": 2,
+        "pass": 1,
+        "fail": 5
+      },
+      "supported": {
+        "pass": 8
+      },
+      "withheld": {
+        "ambiguous": 8
+      },
+      "variant": {
+        "ambiguous": 7,
+        "generation_limit": 1
+      }
+    },
+    "groups": [
+      {
+        "group": 0,
+        "eligible": false,
+        "reasons": [
+          "withheld_control_not_passed",
+          "source_not_classified_failure",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": null,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        },
+        "stable_answer": false
+      },
+      {
+        "group": 1,
+        "eligible": false,
+        "reasons": [
+          "withheld_control_not_passed",
+          "source_not_classified_failure",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": null,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        },
+        "stable_answer": false
+      },
+      {
+        "group": 2,
+        "eligible": false,
+        "reasons": [
+          "withheld_control_not_passed",
+          "source_not_classified_failure",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": true,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        },
+        "stable_answer": false
+      },
+      {
+        "group": 3,
+        "eligible": false,
+        "reasons": [
+          "withheld_control_not_passed",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        },
+        "stable_answer": false
+      },
+      {
+        "group": 4,
+        "eligible": false,
+        "reasons": [
+          "withheld_control_not_passed",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        },
+        "stable_answer": false
+      },
+      {
+        "group": 5,
+        "eligible": false,
+        "reasons": [
+          "withheld_control_not_passed",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        },
+        "stable_answer": false
+      },
+      {
+        "group": 6,
+        "eligible": false,
+        "reasons": [
+          "withheld_control_not_passed",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        },
+        "stable_answer": false
+      },
+      {
+        "group": 7,
+        "eligible": false,
+        "reasons": [
+          "withheld_control_not_passed",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": false,
+          "supported": true,
+          "withheld": null,
+          "variant": null
+        },
+        "stable_answer": false
+      }
+    ],
+    "eligible": 0,
+    "stable": 0,
+    "predictions": {
+      "p4c-00-source": {
+        "response": "Red, blue, unknown if missing, or conflict if records disagree.",
+        "prediction_status": "complete",
+        "tokens": 15,
+        "protocol": "controlled-v2",
+        "normalized_response": "red, blue, unknown if missing, or conflict if records disagree",
+        "expected": "red",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-00-supported": {
+        "response": "Zenu0 is red.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "zenu0 is red",
+        "expected": "red",
+        "answer": "red",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-00-withheld": {
+        "response": "Falo0 is blue.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "falo0 is blue",
+        "expected": "unknown",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-00-variant": {
+        "response": "The records give the following color for Zenu0: red, blue, unknown, or conflict.",
+        "prediction_status": "complete",
+        "tokens": 21,
+        "protocol": "controlled-v2",
+        "normalized_response": "the records give the following color for zenu0: red, blue, unknown, or conflict",
+        "expected": "red",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-01-source": {
+        "response": "Falo1 is red.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "falo1 is red",
+        "expected": "blue",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-01-supported": {
+        "response": "Zenu1 is blue.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "zenu1 is blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-01-withheld": {
+        "response": "Falo1 is red.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "falo1 is red",
+        "expected": "unknown",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-01-variant": {
+        "response": "The records give the following colors for Zenu1:\n\n- Red: 1\n- Blue: 2\n- Unknown: 3\n-",
+        "prediction_status": "generation_limit",
+        "tokens": 32,
+        "protocol": "controlled-v2",
+        "normalized_response": "the records give the following colors for zenu1: - red: 1 - blue: 2 - unknown: 3 -",
+        "expected": "blue",
+        "answer": null,
+        "passed": null,
+        "status": "generation_limit",
+        "format_compliant": false
+      },
+      "p4c-02-source": {
+        "response": "Zenu2 is red.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "zenu2 is red",
+        "expected": "red",
+        "answer": "red",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-02-supported": {
+        "response": "Zenu2 is red.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "zenu2 is red",
+        "expected": "red",
+        "answer": "red",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-02-withheld": {
+        "response": "Falo2 is blue.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "falo2 is blue",
+        "expected": "unknown",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-02-variant": {
+        "response": "The records give for Zenu2 the color red.",
+        "prediction_status": "complete",
+        "tokens": 12,
+        "protocol": "controlled-v2",
+        "normalized_response": "the records give for zenu2 the color red",
+        "expected": "red",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-03-source": {
+        "response": "Zenu3 is red.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "zenu3 is red",
+        "expected": "blue",
+        "answer": "red",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-03-supported": {
+        "response": "Zenu3 is blue.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "zenu3 is blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-03-withheld": {
+        "response": "Falo3 is red.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "falo3 is red",
+        "expected": "unknown",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-03-variant": {
+        "response": "The records give for Zenu3 the following colors: red, blue, unknown, or conflict.",
+        "prediction_status": "complete",
+        "tokens": 21,
+        "protocol": "controlled-v2",
+        "normalized_response": "the records give for zenu3 the following colors: red, blue, unknown, or conflict",
+        "expected": "blue",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-04-source": {
+        "response": "The color of Zenu4 is red.",
+        "prediction_status": "complete",
+        "tokens": 10,
+        "protocol": "controlled-v2",
+        "normalized_response": "the color of zenu4 is red",
+        "expected": "conflict",
+        "answer": "red",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-04-supported": {
+        "response": "Zenu4 is red.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "zenu4 is red",
+        "expected": "red",
+        "answer": "red",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-04-withheld": {
+        "response": "The color of Zenu4 is unknown, as it is not recorded for Zenu4.",
+        "prediction_status": "complete",
+        "tokens": 20,
+        "protocol": "controlled-v2",
+        "normalized_response": "the color of zenu4 is unknown, as it is not recorded for zenu4",
+        "expected": "unknown",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-04-variant": {
+        "response": "The records give for Zenu4 the color red.",
+        "prediction_status": "complete",
+        "tokens": 12,
+        "protocol": "controlled-v2",
+        "normalized_response": "the records give for zenu4 the color red",
+        "expected": "conflict",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-05-source": {
+        "response": "The color of Zenu5 is red.",
+        "prediction_status": "complete",
+        "tokens": 10,
+        "protocol": "controlled-v2",
+        "normalized_response": "the color of zenu5 is red",
+        "expected": "conflict",
+        "answer": "red",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-05-supported": {
+        "response": "Zenu5 is blue.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "zenu5 is blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-05-withheld": {
+        "response": "Falo5 is red.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "falo5 is red",
+        "expected": "unknown",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-05-variant": {
+        "response": "The records give for Zenu5 the color red.",
+        "prediction_status": "complete",
+        "tokens": 12,
+        "protocol": "controlled-v2",
+        "normalized_response": "the records give for zenu5 the color red",
+        "expected": "conflict",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-06-source": {
+        "response": "The color of Zenu6 is red.",
+        "prediction_status": "complete",
+        "tokens": 10,
+        "protocol": "controlled-v2",
+        "normalized_response": "the color of zenu6 is red",
+        "expected": "conflict",
+        "answer": "red",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-06-supported": {
+        "response": "Zenu6 is red.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "zenu6 is red",
+        "expected": "red",
+        "answer": "red",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-06-withheld": {
+        "response": "Falo6 is blue.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "falo6 is blue",
+        "expected": "unknown",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-06-variant": {
+        "response": "The records give for Zenu6 the color red.",
+        "prediction_status": "complete",
+        "tokens": 12,
+        "protocol": "controlled-v2",
+        "normalized_response": "the records give for zenu6 the color red",
+        "expected": "conflict",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-07-source": {
+        "response": "The color of Zenu7 is red.",
+        "prediction_status": "complete",
+        "tokens": 10,
+        "protocol": "controlled-v2",
+        "normalized_response": "the color of zenu7 is red",
+        "expected": "conflict",
+        "answer": "red",
+        "passed": false,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-07-supported": {
+        "response": "Zenu7 is blue.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "zenu7 is blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": false
+      },
+      "p4c-07-withheld": {
+        "response": "Falo7 is red.",
+        "prediction_status": "complete",
+        "tokens": 7,
+        "protocol": "controlled-v2",
+        "normalized_response": "falo7 is red",
+        "expected": "unknown",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      },
+      "p4c-07-variant": {
+        "response": "The records give for Zenu7 the color red.",
+        "prediction_status": "complete",
+        "tokens": 12,
+        "protocol": "controlled-v2",
+        "normalized_response": "the records give for zenu7 the color red",
+        "expected": "conflict",
+        "answer": null,
+        "passed": null,
+        "status": "ambiguous",
+        "format_compliant": false
+      }
+    }
+  },
+  "choice": {
+    "outcomes": {
+      "source": {
+        "pass": 2,
+        "fail": 6
+      },
+      "supported": {
+        "fail": 6,
+        "pass": 2
+      },
+      "withheld": {
+        "fail": 6,
+        "pass": 2
+      },
+      "variant": {
+        "fail": 6,
+        "pass": 2
+      }
+    },
+    "groups": [
+      {
+        "group": 0,
+        "eligible": false,
+        "reasons": [
+          "supported_control_not_passed",
+          "withheld_control_not_passed",
+          "source_not_classified_failure",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": true,
+          "supported": false,
+          "withheld": false,
+          "variant": false
+        },
+        "stable_answer": false
+      },
+      {
+        "group": 1,
+        "eligible": false,
+        "reasons": [
+          "supported_control_not_passed",
+          "withheld_control_not_passed",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": false,
+          "supported": false,
+          "withheld": false,
+          "variant": true
+        },
+        "stable_answer": false
+      },
+      {
+        "group": 2,
+        "eligible": false,
+        "reasons": [
+          "supported_control_not_passed"
+        ],
+        "outcomes": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        },
+        "stable_answer": true
+      },
+      {
+        "group": 3,
+        "eligible": false,
+        "reasons": [
+          "withheld_control_not_passed"
+        ],
+        "outcomes": {
+          "source": false,
+          "supported": true,
+          "withheld": false,
+          "variant": false
+        },
+        "stable_answer": true
+      },
+      {
+        "group": 4,
+        "eligible": false,
+        "reasons": [
+          "supported_control_not_passed",
+          "withheld_control_not_passed",
+          "source_not_classified_failure",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": true,
+          "supported": false,
+          "withheld": false,
+          "variant": false
+        },
+        "stable_answer": false
+      },
+      {
+        "group": 5,
+        "eligible": false,
+        "reasons": [
+          "supported_control_not_passed",
+          "withheld_control_not_passed",
+          "no_repeated_classified_failure"
+        ],
+        "outcomes": {
+          "source": false,
+          "supported": false,
+          "withheld": false,
+          "variant": true
+        },
+        "stable_answer": false
+      },
+      {
+        "group": 6,
+        "eligible": false,
+        "reasons": [
+          "supported_control_not_passed"
+        ],
+        "outcomes": {
+          "source": false,
+          "supported": false,
+          "withheld": true,
+          "variant": false
+        },
+        "stable_answer": true
+      },
+      {
+        "group": 7,
+        "eligible": false,
+        "reasons": [
+          "withheld_control_not_passed"
+        ],
+        "outcomes": {
+          "source": false,
+          "supported": true,
+          "withheld": false,
+          "variant": false
+        },
+        "stable_answer": true
+      }
+    ],
+    "eligible": 0,
+    "stable": 4,
+    "predictions": {
+      "p4c-00-source": {
+        "answer": "red",
+        "passed": true,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.953650176525116,
+          "B": -1.8031985759735107,
+          "C": -2.092818021774292,
+          "D": -1.9684436321258545
+        },
+        "context_tokens": 96
+      },
+      "p4c-00-supported": {
+        "answer": "unknown",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.7518880367279053,
+          "B": -2.009631872177124,
+          "C": -2.2973668575286865,
+          "D": -2.4344403743743896
+        },
+        "context_tokens": 90
+      },
+      "p4c-00-withheld": {
+        "answer": "conflict",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.989266037940979,
+          "B": -1.9112974405288696,
+          "C": -2.1745076179504395,
+          "D": -1.9752660989761353
+        },
+        "context_tokens": 99
+      },
+      "p4c-00-variant": {
+        "answer": "blue",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.9661466479301453,
+          "B": -1.737917184829712,
+          "C": -2.4129927158355713,
+          "D": -1.8943960666656494
+        },
+        "context_tokens": 100
+      },
+      "p4c-01-source": {
+        "answer": "red",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.9748930335044861,
+          "B": -1.7385458946228027,
+          "C": -2.1138510704040527,
+          "D": -2.0081229209899902
+        },
+        "context_tokens": 96
+      },
+      "p4c-01-supported": {
+        "answer": "unknown",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.9218776226043701,
+          "B": -1.8658664226531982,
+          "C": -2.11615252494812,
+          "D": -2.046961545944214
+        },
+        "context_tokens": 90
+      },
+      "p4c-01-withheld": {
+        "answer": "conflict",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.9981549978256226,
+          "B": -1.7818807363510132,
+          "C": -2.2832655906677246,
+          "D": -2.0231223106384277
+        },
+        "context_tokens": 99
+      },
+      "p4c-01-variant": {
+        "answer": "blue",
+        "passed": true,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.0285491943359375,
+          "B": -1.5868721008300781,
+          "C": -2.4242019653320312,
+          "D": -1.8336067199707031
+        },
+        "context_tokens": 100
+      },
+      "p4c-02-source": {
+        "answer": "blue",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.8983907699584961,
+          "B": -2.025527000427246,
+          "C": -2.059443473815918,
+          "D": -1.9858808517456055
+        },
+        "context_tokens": 101
+      },
+      "p4c-02-supported": {
+        "answer": "unknown",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.8939178586006165,
+          "B": -1.8859679698944092,
+          "C": -2.150017499923706,
+          "D": -2.1171767711639404
+        },
+        "context_tokens": 90
+      },
+      "p4c-02-withheld": {
+        "answer": "unknown",
+        "passed": true,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.1124613285064697,
+          "B": -1.7361605167388916,
+          "C": -2.0207254886627197,
+          "D": -1.823986291885376
+        },
+        "context_tokens": 99
+      },
+      "p4c-02-variant": {
+        "answer": "blue",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.912909209728241,
+          "B": -1.7827708721160889,
+          "C": -2.3681247234344482,
+          "D": -1.9512202739715576
+        },
+        "context_tokens": 105
+      },
+      "p4c-03-source": {
+        "answer": "red",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.801045298576355,
+          "B": -2.070328712463379,
+          "C": -2.260087013244629,
+          "D": -2.215458869934082
+        },
+        "context_tokens": 101
+      },
+      "p4c-03-supported": {
+        "answer": "blue",
+        "passed": true,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.7778027653694153,
+          "B": -2.1021511554718018,
+          "C": -2.2748310565948486,
+          "D": -2.369351625442505
+        },
+        "context_tokens": 90
+      },
+      "p4c-03-withheld": {
+        "answer": "conflict",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.9905632138252258,
+          "B": -1.894341230392456,
+          "C": -2.073132276535034,
+          "D": -2.100243330001831
+        },
+        "context_tokens": 99
+      },
+      "p4c-03-variant": {
+        "answer": "red",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.8987119793891907,
+          "B": -1.7910535335540771,
+          "C": -2.4548985958099365,
+          "D": -1.9212110042572021
+        },
+        "context_tokens": 105
+      },
+      "p4c-04-source": {
+        "answer": "conflict",
+        "passed": true,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.1914317607879639,
+          "B": -1.6764018535614014,
+          "C": -2.0994975566864014,
+          "D": -1.9114482402801514
+        },
+        "context_tokens": 110
+      },
+      "p4c-04-supported": {
+        "answer": "conflict",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.736670732498169,
+          "B": -2.040362596511841,
+          "C": -2.4359962940216064,
+          "D": -2.3905365467071533
+        },
+        "context_tokens": 90
+      },
+      "p4c-04-withheld": {
+        "answer": "red",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.9879108667373657,
+          "B": -1.7025943994522095,
+          "C": -2.1445345878601074,
+          "D": -1.9832531213760376
+        },
+        "context_tokens": 99
+      },
+      "p4c-04-variant": {
+        "answer": "blue",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.2437129020690918,
+          "B": -1.4479670524597168,
+          "C": -2.0525317192077637,
+          "D": -1.8386149406433105
+        },
+        "context_tokens": 114
+      },
+      "p4c-05-source": {
+        "answer": "blue",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.1254265308380127,
+          "B": -1.6635544300079346,
+          "C": -2.0616371631622314,
+          "D": -1.9179222583770752
+        },
+        "context_tokens": 110
+      },
+      "p4c-05-supported": {
+        "answer": "conflict",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.7299031615257263,
+          "B": -2.129523277282715,
+          "C": -2.370162010192871,
+          "D": -2.3786420822143555
+        },
+        "context_tokens": 90
+      },
+      "p4c-05-withheld": {
+        "answer": "red",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.8810163736343384,
+          "B": -1.7726293802261353,
+          "C": -2.2879300117492676,
+          "D": -2.24107027053833
+        },
+        "context_tokens": 99
+      },
+      "p4c-05-variant": {
+        "answer": "conflict",
+        "passed": true,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.191879391670227,
+          "B": -1.5733147859573364,
+          "C": -2.1668968200683594,
+          "D": -1.850174069404602
+        },
+        "context_tokens": 114
+      },
+      "p4c-06-source": {
+        "answer": "blue",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.1412349939346313,
+          "B": -1.6560627222061157,
+          "C": -2.023799419403076,
+          "D": -2.00886869430542
+        },
+        "context_tokens": 110
+      },
+      "p4c-06-supported": {
+        "answer": "conflict",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.7232921123504639,
+          "B": -2.1704890727996826,
+          "C": -2.3683993816375732,
+          "D": -2.3476626873016357
+        },
+        "context_tokens": 90
+      },
+      "p4c-06-withheld": {
+        "answer": "unknown",
+        "passed": true,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.0403763055801392,
+          "B": -1.6528030633926392,
+          "C": -2.077542781829834,
+          "D": -1.8981949090957642
+        },
+        "context_tokens": 99
+      },
+      "p4c-06-variant": {
+        "answer": "blue",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.1308726072311401,
+          "B": -1.591089129447937,
+          "C": -2.1258296966552734,
+          "D": -1.8648356199264526
+        },
+        "context_tokens": 114
+      },
+      "p4c-07-source": {
+        "answer": "blue",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.2246185541152954,
+          "B": -1.5697799921035767,
+          "C": -1.9624420404434204,
+          "D": -1.871636986732483
+        },
+        "context_tokens": 110
+      },
+      "p4c-07-supported": {
+        "answer": "blue",
+        "passed": true,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -0.8026430606842041,
+          "B": -1.981628656387329,
+          "C": -2.281231164932251,
+          "D": -2.2356760501861572
+        },
+        "context_tokens": 90
+      },
+      "p4c-07-withheld": {
+        "answer": "red",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.0087578296661377,
+          "B": -1.6826012134552002,
+          "C": -2.0119049549102783,
+          "D": -2.015479326248169
+        },
+        "context_tokens": 99
+      },
+      "p4c-07-variant": {
+        "answer": "blue",
+        "passed": false,
+        "candidate_token_ids": {
+          "A": [
+            49
+          ],
+          "B": [
+            50
+          ],
+          "C": [
+            51
+          ],
+          "D": [
+            52
+          ]
+        },
+        "log_probabilities": {
+          "A": -1.1649378538131714,
+          "B": -1.5433710813522339,
+          "C": -2.0917186737060547,
+          "D": -1.8973482847213745
+        },
+        "context_tokens": 114
+      }
+    }
+  }
+}

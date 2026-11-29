@@ -1,0 +1,17 @@
+layers = [0, 15, 29]
+kinds = ["block", "attention", "mlp"]
+cpu_threads = 4
+max_answer_tokens = 24
+forward_passes = 250
+max_programs = 2
+max_operations = 2
+max_rank = 4
+min_interchange_gain = 0.001
+min_specificity = 0.0
+min_repair_gain = 0.001
+max_control_drop = 0.01
+per_tensor_absolute = 1.0
+per_tensor_relative = 0.01
+global_absolute = 1.5
+global_relative = 0.01
+heuristic_factors = [0.9975, 0.995]

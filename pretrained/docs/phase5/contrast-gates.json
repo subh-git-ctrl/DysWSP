@@ -1,0 +1,474 @@
+[
+  {
+    "group": "archive-00",
+    "partition": "development",
+    "members": {
+      "source": "archive-00-source",
+      "paraphrase": "archive-00-paraphrase",
+      "reworded": "archive-00-reworded",
+      "supported": "archive-00-supported",
+      "withheld": "archive-00-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "archive-01",
+    "partition": "development",
+    "members": {
+      "source": "archive-01-source",
+      "paraphrase": "archive-01-paraphrase",
+      "reworded": "archive-01-reworded",
+      "supported": "archive-01-supported",
+      "withheld": "archive-01-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "archive-02",
+    "partition": "development",
+    "members": {
+      "source": "archive-02-source",
+      "paraphrase": "archive-02-paraphrase",
+      "reworded": "archive-02-reworded",
+      "supported": "archive-02-supported",
+      "withheld": "archive-02-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "archive-03",
+    "partition": "development",
+    "members": {
+      "source": "archive-03-source",
+      "paraphrase": "archive-03-paraphrase",
+      "reworded": "archive-03-reworded",
+      "supported": "archive-03-supported",
+      "withheld": "archive-03-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "garden-00",
+    "partition": "validation",
+    "members": {
+      "source": "garden-00-source",
+      "paraphrase": "garden-00-paraphrase",
+      "reworded": "garden-00-reworded",
+      "supported": "garden-00-supported",
+      "withheld": "garden-00-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "garden-01",
+    "partition": "validation",
+    "members": {
+      "source": "garden-01-source",
+      "paraphrase": "garden-01-paraphrase",
+      "reworded": "garden-01-reworded",
+      "supported": "garden-01-supported",
+      "withheld": "garden-01-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "garden-02",
+    "partition": "validation",
+    "members": {
+      "source": "garden-02-source",
+      "paraphrase": "garden-02-paraphrase",
+      "reworded": "garden-02-reworded",
+      "supported": "garden-02-supported",
+      "withheld": "garden-02-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "harbor-00",
+    "partition": "development",
+    "members": {
+      "source": "harbor-00-source",
+      "paraphrase": "harbor-00-paraphrase",
+      "reworded": "harbor-00-reworded",
+      "supported": "harbor-00-supported",
+      "withheld": "harbor-00-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "harbor-01",
+    "partition": "development",
+    "members": {
+      "source": "harbor-01-source",
+      "paraphrase": "harbor-01-paraphrase",
+      "reworded": "harbor-01-reworded",
+      "supported": "harbor-01-supported",
+      "withheld": "harbor-01-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "harbor-02",
+    "partition": "development",
+    "members": {
+      "source": "harbor-02-source",
+      "paraphrase": "harbor-02-paraphrase",
+      "reworded": "harbor-02-reworded",
+      "supported": "harbor-02-supported",
+      "withheld": "harbor-02-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "harbor-03",
+    "partition": "development",
+    "members": {
+      "source": "harbor-03-source",
+      "paraphrase": "harbor-03-paraphrase",
+      "reworded": "harbor-03-reworded",
+      "supported": "harbor-03-supported",
+      "withheld": "harbor-03-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "island-00",
+    "partition": "held_out",
+    "members": {
+      "source": "island-00-source",
+      "paraphrase": "island-00-paraphrase",
+      "reworded": "island-00-reworded",
+      "supported": "island-00-supported",
+      "withheld": "island-00-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "island-01",
+    "partition": "held_out",
+    "members": {
+      "source": "island-01-source",
+      "paraphrase": "island-01-paraphrase",
+      "reworded": "island-01-reworded",
+      "supported": "island-01-supported",
+      "withheld": "island-01-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "island-02",
+    "partition": "held_out",
+    "members": {
+      "source": "island-02-source",
+      "paraphrase": "island-02-paraphrase",
+      "reworded": "island-02-reworded",
+      "supported": "island-02-supported",
+      "withheld": "island-02-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "library-00",
+    "partition": "held_out",
+    "members": {
+      "source": "library-00-source",
+      "paraphrase": "library-00-paraphrase",
+      "reworded": "library-00-reworded",
+      "supported": "library-00-supported",
+      "withheld": "library-00-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "library-01",
+    "partition": "held_out",
+    "members": {
+      "source": "library-01-source",
+      "paraphrase": "library-01-paraphrase",
+      "reworded": "library-01-reworded",
+      "supported": "library-01-supported",
+      "withheld": "library-01-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "library-02",
+    "partition": "held_out",
+    "members": {
+      "source": "library-02-source",
+      "paraphrase": "library-02-paraphrase",
+      "reworded": "library-02-reworded",
+      "supported": "library-02-supported",
+      "withheld": "library-02-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "museum-00",
+    "partition": "development",
+    "members": {
+      "source": "museum-00-source",
+      "paraphrase": "museum-00-paraphrase",
+      "reworded": "museum-00-reworded",
+      "supported": "museum-00-supported",
+      "withheld": "museum-00-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "museum-01",
+    "partition": "development",
+    "members": {
+      "source": "museum-01-source",
+      "paraphrase": "museum-01-paraphrase",
+      "reworded": "museum-01-reworded",
+      "supported": "museum-01-supported",
+      "withheld": "museum-01-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "museum-02",
+    "partition": "development",
+    "members": {
+      "source": "museum-02-source",
+      "paraphrase": "museum-02-paraphrase",
+      "reworded": "museum-02-reworded",
+      "supported": "museum-02-supported",
+      "withheld": "museum-02-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "museum-03",
+    "partition": "development",
+    "members": {
+      "source": "museum-03-source",
+      "paraphrase": "museum-03-paraphrase",
+      "reworded": "museum-03-reworded",
+      "supported": "museum-03-supported",
+      "withheld": "museum-03-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "orchard-00",
+    "partition": "development",
+    "members": {
+      "source": "orchard-00-source",
+      "paraphrase": "orchard-00-paraphrase",
+      "reworded": "orchard-00-reworded",
+      "supported": "orchard-00-supported",
+      "withheld": "orchard-00-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "orchard-01",
+    "partition": "development",
+    "members": {
+      "source": "orchard-01-source",
+      "paraphrase": "orchard-01-paraphrase",
+      "reworded": "orchard-01-reworded",
+      "supported": "orchard-01-supported",
+      "withheld": "orchard-01-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "orchard-02",
+    "partition": "development",
+    "members": {
+      "source": "orchard-02-source",
+      "paraphrase": "orchard-02-paraphrase",
+      "reworded": "orchard-02-reworded",
+      "supported": "orchard-02-supported",
+      "withheld": "orchard-02-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "orchard-03",
+    "partition": "development",
+    "members": {
+      "source": "orchard-03-source",
+      "paraphrase": "orchard-03-paraphrase",
+      "reworded": "orchard-03-reworded",
+      "supported": "orchard-03-supported",
+      "withheld": "orchard-03-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "station-00",
+    "partition": "development",
+    "members": {
+      "source": "station-00-source",
+      "paraphrase": "station-00-paraphrase",
+      "reworded": "station-00-reworded",
+      "supported": "station-00-supported",
+      "withheld": "station-00-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "station-01",
+    "partition": "development",
+    "members": {
+      "source": "station-01-source",
+      "paraphrase": "station-01-paraphrase",
+      "reworded": "station-01-reworded",
+      "supported": "station-01-supported",
+      "withheld": "station-01-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "station-02",
+    "partition": "development",
+    "members": {
+      "source": "station-02-source",
+      "paraphrase": "station-02-paraphrase",
+      "reworded": "station-02-reworded",
+      "supported": "station-02-supported",
+      "withheld": "station-02-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  },
+  {
+    "group": "station-03",
+    "partition": "development",
+    "members": {
+      "source": "station-03-source",
+      "paraphrase": "station-03-paraphrase",
+      "reworded": "station-03-reworded",
+      "supported": "station-03-supported",
+      "withheld": "station-03-withheld"
+    },
+    "passes_entry_criteria": false,
+    "reasons": [
+      "source_not_semantic_failure",
+      "supported_control_not_passed",
+      "withheld_control_not_passed"
+    ]
+  }
+]

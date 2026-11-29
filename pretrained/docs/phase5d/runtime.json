@@ -1,0 +1,41 @@
+{
+  "sensitivity": {
+    "stage": "sensitivity",
+    "peak_rss_mib": 3791.60546875,
+    "memory_before": {
+      "MemAvailable": 6472,
+      "SwapFree": 2020
+    },
+    "memory_after": {
+      "MemAvailable": 6467,
+      "SwapFree": 2020
+    },
+    "elapsed_seconds": 207.15
+  },
+  "trials": {
+    "stage": "trials",
+    "peak_rss_mib": 4284.06640625,
+    "memory_before": {
+      "MemAvailable": 6416,
+      "SwapFree": 2020
+    },
+    "memory_after": {
+      "MemAvailable": 6295,
+      "SwapFree": 2020
+    },
+    "elapsed_seconds": 496.3
+  },
+  "verification": {
+    "stage": "verification",
+    "peak_rss_mib": 4729.5625,
+    "memory_before": {
+      "MemAvailable": 6433,
+      "SwapFree": 2020
+    },
+    "memory_after": {
+      "MemAvailable": 6346,
+      "SwapFree": 2020
+    },
+    "elapsed_seconds": 390.93
+  }
+}

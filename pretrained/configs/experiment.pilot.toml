@@ -1,0 +1,42 @@
+diagnostic_on_null = true
+
+[experiment]
+seed = 1729
+dataset_version = "pilot-controlled-v1"
+
+[experiment.model]
+model_id = "HuggingFaceTB/SmolLM2-135M-Instruct"
+revision = "12fd25f77366fa6b3b4b768ec3050bf629380bac"
+layers = [15]
+batch_size = 1
+max_length = 128
+
+[experiment.budgets]
+candidates = 32
+forward_passes = 96
+
+[discovery]
+families = 6
+held_out_families = 2
+pilot_capability = true
+scenarios = 1
+sae_width = 128
+training_steps = 80
+batch_size = 16
+cpu_threads = 4
+max_new_tokens = 32
+baseline_generation_budget = 9
+recovery_generation_budget = 6
+
+[repair]
+layers = [15]
+kinds = ["block", "attention", "mlp"]
+forward_passes = 48
+causal_forward_passes = 32
+acceptance_forward_passes = 12
+max_programs = 2
+heuristic_factors = [0.9975, 0.995]
+
+[evaluation]
+max_generations = 144
+bootstrap_replicates = 500

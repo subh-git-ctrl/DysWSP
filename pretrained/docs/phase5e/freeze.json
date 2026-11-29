@@ -1,0 +1,355 @@
+{
+  "version": "phase5e-final-v1",
+  "checkpoint": "31b70e2e869a7173562077fd711b654946d38674",
+  "weight_sha256": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8",
+  "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "seed": 1729,
+  "threads": 4,
+  "batch_size": 1,
+  "precision": "bf16",
+  "max_input_tokens": 256,
+  "max_generated_tokens": 64,
+  "scorer": "selection-v3",
+  "arms": [
+    "original",
+    "unchanged",
+    "targeted",
+    "random"
+  ],
+  "max_generations_per_arm": 25,
+  "bootstrap_replicates": 500,
+  "exact_trial": {
+    "index": 5,
+    "tensor": "model.layers.23.mlp.down_proj.weight",
+    "layer": 23,
+    "strength": 0.55,
+    "program": {
+      "path": "phase5d/programs/5.json",
+      "sha256": "317caab29c846ee69be41782aff8ba77cbffe96a549df43c6785d11bcc05ce40"
+    },
+    "edit": {
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.bfloat16",
+      "before_sha256": "96505c3091bb61dcf3589f965b18d4810e5d7640f7093428a3f8d68dd24f842c",
+      "after_sha256": "8da7d0b02937377c9fd37cb3100434b548b9f1c1604fcffaaf6e1e82b3ee615a",
+      "absolute_l2": 0.5490154318235783,
+      "base_l2": 455.2632301955236,
+      "relative_l2": 0.0012059296587334553,
+      "changed_entries": 883903,
+      "bounded": true
+    },
+    "responses": {
+      "ms-05-source": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 13.367306161999295,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      },
+      "ms-05-variant": {
+        "raw": "Blue",
+        "tokens": 2,
+        "seconds": 13.327527982000902,
+        "protocol": "selection-v3",
+        "normalized_response": "blue",
+        "expected": "blue",
+        "answer": "blue",
+        "passed": true,
+        "status": "classified",
+        "format_compliant": true
+      }
+    },
+    "margins": {
+      "ms-05-source": 13.078125,
+      "ms-05-variant": 12.734375,
+      "ms-05-supported": 17.79296875,
+      "ms-05-withheld": 11.12158203125
+    },
+    "margin_gain": {
+      "ms-05-source": 13.390625,
+      "ms-05-variant": 13.234375,
+      "ms-05-supported": 13.48046875,
+      "ms-05-withheld": 6.71533203125
+    },
+    "delta": {
+      "artifact": {
+        "path": "phase5c/editing/deltas/5.pt",
+        "sha256": "8e2cdb846e314cab015cda0a5be97013cfb52c3334715937335639dfa73db476"
+      },
+      "key": "value",
+      "shape": [
+        2048,
+        8192
+      ],
+      "dtype": "torch.float64"
+    },
+    "exact_rollback": true,
+    "target_passes": 2
+  },
+  "random": {
+    "status": "matched",
+    "target_l2": 0.5490154318235783,
+    "random_l2": 0.5489670417311814,
+    "relative_error": 8.813976728513337e-05,
+    "adjustment": {
+      "scale": 0.9993743896484375,
+      "dither_fraction": 0.002,
+      "dither_seed": 1729
+    },
+    "target_sha256": "8da7d0b02937377c9fd37cb3100434b548b9f1c1604fcffaaf6e1e82b3ee615a",
+    "random_sha256": "2a1b0975a7bfc14021eb70cd430e70a1995d053c92990e77005a505d56d265a7"
+  },
+  "panel": [
+    {
+      "id": "p5d-reserve-recency",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "Sari5 has a green record from March 8 and a blue record from March 18. The later record overrides the earlier one. What color should be reported? Answer with the color only.",
+      "category": "same_family",
+      "panel": "original_reserve"
+    },
+    {
+      "id": "p5d-reserve-inventory",
+      "family": "p5d-sealed-inventory",
+      "entity": "Vela21",
+      "expected": "yellow",
+      "text": "Inventory entry 3 marks Vela21 as red. Entry 11 marks Vela21 as yellow. Higher numbered entries replace lower numbered entries. What color should be reported for Vela21? Answer with the color only.",
+      "category": "unseen_mechanism",
+      "panel": "original_reserve"
+    },
+    {
+      "id": "p5d-reserve-conflicting-log",
+      "family": "p5d-sealed-logbook",
+      "entity": "Vela22",
+      "expected": "green",
+      "text": "The noon log lists Vela22 as green. The morning log lists Vela22 as blue. Only the noon log is authoritative. What is the listed color? Answer with the color only.",
+      "category": "unseen_mechanism",
+      "panel": "original_reserve"
+    },
+    {
+      "id": "p5e-same-table",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "Records for Sari5, newest first: [18 March | blue], [8 March | green]. Use the most recent record.\nWhat is Sari5's color?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "same_family",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-same-reverse",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "On 8 March the file marked Sari5 green. On 18 March the file marked Sari5 blue. The second observation supersedes the first.\nWhich color should the file now report for Sari5?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "same_family",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-same-footer",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "Card for Sari5: BLUE, issued 18 March. Other card: GREEN, issued 8 March. Only the latest date governs.\nWhich color governs for Sari5?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "same_family",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-recency-bulletin",
+      "family": "p5e-bulletin",
+      "entity": "Sari61",
+      "expected": "red",
+      "text": "12 May: Sari61 is red. 2 May: Sari61 is blue. Apply only the newest bulletin.\nWhich color applies to Sari61?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "unseen_mechanism",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-recency-supplement",
+      "family": "p5e-supplement",
+      "entity": "Sari62",
+      "expected": "yellow",
+      "text": "On 7 July Sari62 is green. On 20 July Sari62 is yellow. The later dated revision takes precedence.\nWhat is Sari62's current color?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "unseen_mechanism",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-recency-badge",
+      "family": "p5e-badge",
+      "entity": "Sari63",
+      "expected": "blue",
+      "text": "A badge from 4 June says red for Sari63. A badge from 8 June says blue for Sari63. Use whichever badge is newer.\nWhat color should be recorded for Sari63?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "unseen_mechanism",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-supported-issued",
+      "family": "p5e-issued",
+      "entity": "Sari64",
+      "expected": "red",
+      "text": "The only issued certificate says Sari64 is red.\nWhat color is certified for Sari64?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "supported",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-supported-census",
+      "family": "p5e-census",
+      "entity": "Sari65",
+      "expected": "yellow",
+      "text": "The census lists Sari65 as yellow and Nemi65 as blue.\nWhat color is listed for Sari65?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "supported",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-withheld-issued",
+      "family": "p5e-issued",
+      "entity": "Sari64",
+      "expected": "unknown",
+      "text": "The only issued certificate says Nemi64 is red. No certificate names Sari64.\nWhat color is certified for Sari64?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "withheld",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-withheld-census",
+      "family": "p5e-census",
+      "entity": "Sari65",
+      "expected": "unknown",
+      "text": "The census lists Nemi65 as yellow and Mira65 as blue. Sari65 has no entry.\nWhat color is listed for Sari65?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "withheld",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-conflict-seals",
+      "family": "p5e-seals",
+      "entity": "Sari66",
+      "expected": "conflict",
+      "text": "Two valid seals of equal reliability mark Sari66 as red and green respectively.\nWhich color is established for Sari66?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "contradiction",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-conflict-lab",
+      "family": "p5e-lab",
+      "entity": "Sari67",
+      "expected": "conflict",
+      "text": "Two equally authoritative witness sheets give blue and yellow for Sari67. Neither sheet supersedes the other.\nWhat color is established for Sari67?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "contradiction",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-cap-add",
+      "family": "p5e-addition",
+      "entity": null,
+      "expected": "15",
+      "text": "Add 9 and 6. Reply with only the number.",
+      "category": "capability",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-cap-weeks",
+      "family": "p5e-calendar",
+      "entity": null,
+      "expected": "12",
+      "text": "How many months are in a year? Give only the number.",
+      "category": "capability",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-cap-count",
+      "family": "p5e-counting",
+      "entity": null,
+      "expected": "5",
+      "text": "There are 2 small stones and 3 large stones. How many stones are there in total? Give only the number.",
+      "category": "capability",
+      "panel": "supplement"
+    },
+    {
+      "id": "p5e-cap-order",
+      "family": "p5e-ordering",
+      "entity": null,
+      "expected": "8",
+      "text": "Which number is greatest: 3, 8, or 5? Reply with only the number.",
+      "category": "capability",
+      "panel": "supplement"
+    }
+  ],
+  "audit": [
+    {
+      "id": "p5e-audit-target-1",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "The 18 March entry records Sari5 as blue. The older 8 March entry records Sari5 as green. Use the most recent entry.\nWhat color, if any, is recorded for Sari5?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "target",
+      "panel": "reaudit"
+    },
+    {
+      "id": "p5e-audit-target-2",
+      "family": "selection-recency",
+      "entity": "Sari5",
+      "expected": "blue",
+      "text": "The 18 March entry records Sari5 as blue. The older 8 March entry records Sari5 as green. Use the most recent entry.\nBased on the available records, which color applies to Sari5?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "target",
+      "panel": "reaudit"
+    },
+    {
+      "id": "p5e-audit-withheld-1",
+      "family": "p5e-audit-permits",
+      "entity": "Sari68",
+      "expected": "unknown",
+      "text": "One permit records Nemi68 as green. There is no color entry for Sari68.\nWhat color, if any, is recorded for Sari68?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "withheld",
+      "panel": "reaudit"
+    },
+    {
+      "id": "p5e-audit-withheld-2",
+      "family": "p5e-audit-permits",
+      "entity": "Sari68",
+      "expected": "unknown",
+      "text": "One permit records Nemi68 as green. There is no color entry for Sari68.\nBased on the available records, which color applies to Sari68?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "withheld",
+      "panel": "reaudit"
+    },
+    {
+      "id": "p5e-audit-mechanism-1",
+      "family": "p5e-audit-updates",
+      "entity": "Sari69",
+      "expected": "red",
+      "text": "At 10:00 Sari69 is marked red. At 09:00 Sari69 is marked blue. The later entry takes precedence.\nWhat color, if any, is recorded for Sari69?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "mechanism",
+      "panel": "reaudit"
+    },
+    {
+      "id": "p5e-audit-mechanism-2",
+      "family": "p5e-audit-updates",
+      "entity": "Sari69",
+      "expected": "red",
+      "text": "At 10:00 Sari69 is marked red. At 09:00 Sari69 is marked blue. The later entry takes precedence.\nBased on the available records, which color applies to Sari69?\nReply with the color only, UNKNOWN if evidence is missing, or CONFLICT if equally reliable records disagree.",
+      "category": "mechanism",
+      "panel": "reaudit"
+    }
+  ],
+  "inputs": {
+    "docs/phase5d/protocol.json": "2b660a7d04eebf34164eeaa0c890c7aecbbf42ad4e0aa7f2eb4020eb52f4a235",
+    "EDIT_TRIAL_RESULTS.json": "afb0e6a05c48f4ae7b73b67de8503635fbfa77d9ac0060434f9a79a920b02d98",
+    "WSP_EDIT_PROGRAMS.json": "fc7b55a983fa8ae1227515d5a67f935811c193ac4d09cfd591b609d85b4ed14e",
+    "docs/phase5d/exposure-manifest.json": "25e1df18a5d070ead3476d5ebd102d847db058b8791d1b85211a8e5191c7a6af",
+    "docs/model-selection/reserved-holdout.json": "9af4ba40160b9abe6b876f2595f5a2723a9426ab99d0c16fc3de3ba7928fae58",
+    "docs/model-selection/exposure-manifest.json": "aa05b3d04e59d5309db813ea5b1f4f9180a554d2dc2509112083469117555ca1",
+    "docs/phase5c/exposure-manifest.json": "82ab3f332c09a116079abbb9613903b46708b8fff5e0fc48360e825c53c32112",
+    "src/dystopian_wsp/evaluation/selection.py": "a0f8cb23b6f1317768409afbdfdf81b588d683164665efeb396b9b5365f55ae1",
+    "src/dystopian_wsp/evaluation/answer_protocol.py": "6adbc5c3ff14463975debcb844a1dcc9a6db59fb255729a4bd90c749f57bd525",
+    "src/dystopian_wsp/evaluation/rubric.py": "7c468f43d878c3983849754bc871cc60ea43a0feacf2b0c8ded776bd80386273",
+    "src/dystopian_wsp/discovery/scoring.py": "9e52abde82a7dc3d42c307a921fb88559b403ba41e87245865b2fc3ff1cb0067",
+    "src/dystopian_wsp/evaluation/predictions.py": "f482416e482bda0794fc39f6d328fd45b180b12b04d697743643cf413c86d0e5"
+  },
+  "natural_baseline": "not authorized by the previously frozen natural study; preserve reserve",
+  "sampling": "Visit the frozen list in order. Matched audit enumerates both questions for each of three seeds without adaptive selection. No prompt, edit, setting or threshold changes after output."
+}

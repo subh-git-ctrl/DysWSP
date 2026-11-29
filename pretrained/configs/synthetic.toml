@@ -1,0 +1,14 @@
+schema_version = 1
+seed = 1729
+dataset_version = "synthetic-v1"
+
+[model]
+model_id = "offline-fixture"
+revision = "fixture-v1"
+layers = [0]
+batch_size = 2
+max_length = 16
+
+[budgets]
+candidates = 4
+forward_passes = 8

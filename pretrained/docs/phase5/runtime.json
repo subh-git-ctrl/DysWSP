@@ -1,0 +1,11 @@
+{
+  "wall_seconds": 268.46823789299924,
+  "peak_rss_mib": 1381.7734375,
+  "primary": {
+    "peak_rss_mib": 1245.25,
+    "stage_seconds": {
+      "discovery": 152.4948035510006
+    },
+    "wall_seconds": 152.4948147439991
+  }
+}

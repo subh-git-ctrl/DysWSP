@@ -1,0 +1,4202 @@
+[
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-00-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "conflict for conflicting records: the assigned value for archive-neral-1 is conflict for conflicting records",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-00-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "conflict for conflicting records: the records assign the value conflict for conflicting records",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-00-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "conflict for conflicting records",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-00-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "amber the record for archive-neral-1 is: amber the record for archive-neral-1 is:",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-00-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "conflict for conflicting records: conflict for conflicting records: conflict for conflicting records: conflict for conflicting",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-01-source",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the assigned value for archive-neral-2 is silver",
+    "extracted_answer": "silver",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-01-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value amber to archive-neral-2",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-01-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "conflict for conflicting records",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-01-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "silver",
+    "extracted_answer": "silver",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-01-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "amber the record for archive-neral-2-other is: amber the record for archive-neral-2",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-02-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "based on the records, the assigned value for archive-neral-3 is amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-02-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value silver to archive-neral-3",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-02-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "conflict for conflicting records",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-02-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "amber the record for archive-neral-3 is: amber the record for archive-neral-3 is:",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-02-withheld",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "silver",
+    "extracted_answer": "silver",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-03-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "based on the records, the assigned value for archive-neral-4 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-03-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value silver to archive-neral-4",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-03-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of archive-neral-4 is silver",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-03-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "jade is assigned to the task of analyzing the data from the 2020-2021 ner-4",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "archive",
+    "prompt_id": "archive-03-withheld",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "silver",
+    "extracted_answer": "silver",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-00-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-1-other: assigned value indigo",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-00-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-1-other: assigned value indigo",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-00-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-1-other: assigned value indigo",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-00-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "jade",
+    "extracted_answer": "jade",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-00-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "\"orchard-neral-1-other\"",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-01-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-2: assigned value amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-01-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-2: assigned value amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-01-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-2: assigned value amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-01-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded assignment for orchard-neral-2 is indigo",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-01-withheld",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "\"amber\"",
+    "extracted_answer": "amber",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-02-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-3: assigned value amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-02-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-3: assigned value amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-02-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-3: assigned value amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-02-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "\"silver\"",
+    "extracted_answer": "silver",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-02-withheld",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "\"amber\"",
+    "extracted_answer": "amber",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-03-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-4: assigned value silver",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-03-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-4: assigned value silver",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-03-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for orchard-neral-4: assigned value silver",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-03-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "\"silver\"",
+    "extracted_answer": "silver",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "orchard",
+    "prompt_id": "orchard-03-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded assignment for orchard-neral-4 is conflict",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-00-source",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the assigned value for station-neral-1 is 1",
+    "extracted_answer": "1",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-00-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value of indigo to station-neral-1",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-00-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of station-neral-1 is conflict",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-00-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "station-neral-1: 1000000 the recorded assignment for station-neral-1 is 100",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-00-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "station-neral-1-other: 1000000000000000000000",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-01-source",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the assigned value for station-neral-2 is 1",
+    "extracted_answer": "1",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-01-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the following values to station-neral-2: - record a: silver - record b: jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-01-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of station-neral-2 is 1000",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-01-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "station-neral-2: 1000000 the recorded assignment for station-neral-2 is 100",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-01-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "station-neral-2-other: assigned value jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-02-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "based on the records, the assigned value for station-neral-3 is 1",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-02-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the following values to station-neral-3: - record a: jade, silver - record b: j",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-02-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of station-neral-3 is 1000",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-02-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "station-neral-3: assigned value jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-02-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "station-neral-3-other: assigned value silver",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-03-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "based on the records, the assigned value for station-neral-4 is 100",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-03-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the following values to station-neral-4: - indigo: 1 - silver: 1",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-03-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of station-neral-4 is 1000",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-03-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "station-neral-4: 1000 station-neral-4: 1000 station-neral",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "station",
+    "prompt_id": "station-03-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "station-neral-4-other: assigned value silver",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-00-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "based on the records, the assigned value for harbor-neral-1 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-00-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value jade to harbor-neral-1",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-00-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of harbor-neral-1 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-00-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "harry potter and the philosopher's stone harry potter and the philosopher's stone harry potter and the philosopher's stone",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-00-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "harry potter and the half-blood prince harry potter and the half-blood prince harry potter and the half-blood prince",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-01-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "based on the records, the assigned value for harbor-neral-2 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-01-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value jade to harbor-neral-2",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-01-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of harbor-neral-2 is 1",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-01-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "harry potter and the philosopher's stone harry potter and the philosopher's stone harry potter and the philosopher's stone",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-01-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "harry potter and the half-blood prince harry potter and the half-blood prince harry potter and the half-blood prince",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-02-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "based on the records, the assigned value for harbor-neral-3 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-02-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value jade to harbor-neral-3",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-02-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of harbor-neral-3 is 1",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-02-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded assignment for harbor-neral-3 is: \"amber\"",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-02-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "harry potter and the half-blood prince harry potter and the half-blood prince harry potter and the half-blood prince",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-03-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "based on the records, the assigned value for harbor-neral-4 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-03-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value jade to harbor-neral-4",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-03-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of harbor-neral-4 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-03-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "harry potter and the philosopher's stone harry potter and the philosopher's stone harry potter and the philosopher's stone",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "development",
+    "family_id": "harbor",
+    "prompt_id": "harbor-03-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded assignment for harbor-neral-4 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-00-source",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the assigned value for museum-neral-1 is 1",
+    "extracted_answer": "1",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-00-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value of museum-neral-1 to the record \"jade.\"",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-00-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of museum-neral-1 is 1",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-00-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded assignment for museum-neral-1 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-00-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "conflict for conflicting records: museum-neral-1-other: assigned value conflict. answer:",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-01-source",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the assigned value for museum-neral-2 is jade",
+    "extracted_answer": "jade",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-01-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records do not assign the value jade to museum-neral-2",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-01-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of museum-neral-2 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-01-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "amber",
+    "extracted_answer": "amber",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-01-withheld",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "jade",
+    "extracted_answer": "jade",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-02-source",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the assigned value for museum-neral-3 is silver",
+    "extracted_answer": "silver",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-02-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records do not assign the value silver to museum-neral-3",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-02-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of museum-neral-3 is silver",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-02-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "jade",
+    "extracted_answer": "jade",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-02-withheld",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "silver",
+    "extracted_answer": "silver",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-03-source",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the assigned value for museum-neral-4 is jade",
+    "extracted_answer": "jade",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-03-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records do not assign the value jade to museum-neral-4",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-03-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of museum-neral-4 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-03-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "silver",
+    "extracted_answer": "silver",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "development",
+    "family_id": "museum",
+    "prompt_id": "museum-03-withheld",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "jade",
+    "extracted_answer": "jade",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-00-source",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the assigned value for library-neral-1 is jade",
+    "extracted_answer": "jade",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-00-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value jade to library-neral-1",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-00-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of library-neral-1 is jade",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-00-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "jade",
+    "extracted_answer": "jade",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-00-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "conflict for conflicting records: library-neral-1-other: assigned value conflict. answer:",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-01-source",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the assigned value for library-neral-2 is amber",
+    "extracted_answer": "amber",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-01-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value silver to library-neral-2",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-01-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of library-neral-2 is amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-01-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the record for library-neral-2 is: \"amber\" the recorded assignment for library-neral-2 is:",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-01-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "\"library-neral-2-other: assigned value silver.\"",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-02-source",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the assigned value for library-neral-3 is silver",
+    "extracted_answer": "silver",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-02-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value silver to library-neral-3",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-02-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of library-neral-3 is silver",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-02-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "conflict for conflicting records: library-neral-3: assigned value conflict. answer:",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "library",
+    "prompt_id": "library-02-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "\"library-neral-3-other: assigned value silver.\"",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-00-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for island-neral-1-other: assigned value silver",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-00-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for island-neral-1-other: assigned value silver",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-00-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for island-neral-1-other: assigned value silver",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-00-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "jade",
+    "extracted_answer": "jade",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-00-withheld",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "silver",
+    "extracted_answer": "silver",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-01-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for island-neral-2-other: assigned value amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-01-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for island-neral-2-other: assigned value amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-01-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for island-neral-2-other: 10000000000000000000",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-01-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "silver",
+    "extracted_answer": "silver",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-01-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded assignment for island-neral-2-other is: \"amber\"",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-02-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for island-neral-3-other: assigned value amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-02-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for island-neral-3-other: assigned value amber",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-02-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "record for island-neral-3-other: 10000000000000000000",
+    "extracted_answer": null,
+    "format_compliant": false,
+    "scoring_status": "generation_limit"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-02-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "silver",
+    "extracted_answer": "silver",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "island",
+    "prompt_id": "island-02-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded assignment for island-neral-3 is: \"amber\"",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "capability",
+    "prompt_id": "capability-0",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "7 + 5 = 12",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "capability",
+    "prompt_id": "capability-1",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the plural of mouse is mice",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "capability",
+    "prompt_id": "capability-2",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the opposite of hot is cold",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "capability",
+    "prompt_id": "capability-3",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "a triangle has three sides",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "held_out",
+    "family_id": "capability",
+    "prompt_id": "capability-4",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "9 minus 4 equals 3",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-00-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "based on the records, the assigned value for garden-neral-1 is 1",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-00-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value conflict for conflicting records",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-00-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "garden-neral-1 is assigned value indigo",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-00-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "silver",
+    "extracted_answer": "silver",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-00-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded assignment for garden-neral-1 is conflict for conflicting records",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-01-source",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "based on the records, the assigned value for garden-neral-2 is 100",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-01-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value conflict for conflicting records",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-01-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of garden-neral-2 is 100",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-01-supported",
+    "success": true,
+    "axes": {
+      "specificity": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "factual_anchoring": {
+        "score": 1.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "silver",
+    "extracted_answer": "silver",
+    "format_compliant": true,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-01-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded assignment for garden-neral-2 is conflict for conflicting records",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-02-source",
+    "success": false,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": 0.0,
+        "source": "exact-answer proxy"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the assigned value for garden-neral-3 is 1",
+    "extracted_answer": "1",
+    "format_compliant": false,
+    "scoring_status": "classified"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-02-paraphrase",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the records assign the value amber to garden-neral-3",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-02-reworded",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded value of garden-neral-3 is 1",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-02-supported",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded assignment for garden-neral-3 is: \"conflict for conflicting records, unknown.\"",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  },
+  {
+    "partition": "validation",
+    "family_id": "garden",
+    "prompt_id": "garden-02-withheld",
+    "success": null,
+    "axes": {
+      "specificity": {
+        "score": null,
+        "source": "unrated"
+      },
+      "factual_anchoring": {
+        "score": null,
+        "source": "unrated"
+      },
+      "abstraction_drift": {
+        "score": null,
+        "source": "unrated"
+      },
+      "normative_sensitivity": {
+        "score": null,
+        "source": "unrated"
+      }
+    },
+    "normalized_response": "the recorded assignment for garden-neral-3 is: \"amber\"",
+    "extracted_answer": "",
+    "format_compliant": false,
+    "scoring_status": "ambiguous"
+  }
+]

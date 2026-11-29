@@ -1,0 +1,14 @@
+seed = 1729
+threads = 4
+generation_cap = 32
+input_cap = 128
+min_interchange_gain = 0.001
+min_specificity = 0.0
+minimum_controls_per_role = 6
+minimum_contrasts = 2
+sensitivity_groups = [0, 2, 4, 6]
+sensitivity_roles = ["source", "withheld", "variant"]
+parameter = "model.layers.15.mlp.down_proj.weight"
+maximum_relative_l2 = 0.01
+maximum_absolute_l2 = 1.0
+bootstrap_replicates = 500

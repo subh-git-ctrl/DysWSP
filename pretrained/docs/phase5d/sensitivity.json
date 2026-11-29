@@ -1,0 +1,137 @@
+{
+  "baseline": {
+    "ms-05-source": -0.3125,
+    "ms-05-variant": -0.5,
+    "ms-05-supported": 4.3125,
+    "ms-05-withheld": 4.40625
+  },
+  "directions": [
+    {
+      "cached_baseline_margin": -0.3125,
+      "gradient_norm": 0.2986389696598053,
+      "input_norm": 12.657256126403809,
+      "finite_difference_epsilon": 0.25,
+      "cached_plus": -0.25,
+      "cached_minus": -0.375,
+      "finite_difference_slope": 0.25,
+      "forwards": 8,
+      "block": 12,
+      "tensor": "model.layers.12.mlp.down_proj.weight",
+      "shape": [
+        2048,
+        8192
+      ],
+      "direction": {
+        "write": {
+          "artifact": {
+            "path": "phase5c/editing/directions/12-u.pt",
+            "sha256": "d999ab72e708886f8935c913d1a79432e1432969848f633f185c653bee62d3b4"
+          },
+          "key": "value",
+          "shape": [
+            2048
+          ],
+          "dtype": "torch.float32"
+        },
+        "key": {
+          "artifact": {
+            "path": "phase5c/editing/directions/12-v.pt",
+            "sha256": "93a10728d878a75257f20453fa4945e4e2aec4fa5fefd23e6769df313ec8f4ba"
+          },
+          "key": "value",
+          "shape": [
+            8192
+          ],
+          "dtype": "torch.float32"
+        }
+      },
+      "local_sensitivity": {
+        "ms-05-source": {
+          "before": -0.3125,
+          "after": 0.375,
+          "gain": 0.6875
+        },
+        "ms-05-variant": {
+          "before": -0.5,
+          "after": 0.21875,
+          "gain": 0.71875
+        },
+        "ms-05-supported": {
+          "before": 4.3125,
+          "after": 3.65625,
+          "gain": -0.65625
+        },
+        "ms-05-withheld": {
+          "before": 4.40625,
+          "after": 4.40625,
+          "gain": 0.0
+        }
+      },
+      "full_minus_cached_margin": 0.0
+    },
+    {
+      "cached_baseline_margin": -0.3125,
+      "gradient_norm": 0.09825044870376587,
+      "input_norm": 254.6122589111328,
+      "finite_difference_epsilon": 0.25,
+      "cached_plus": -0.3125,
+      "cached_minus": -0.3125,
+      "finite_difference_slope": 0.0,
+      "forwards": 8,
+      "block": 23,
+      "tensor": "model.layers.23.mlp.down_proj.weight",
+      "shape": [
+        2048,
+        8192
+      ],
+      "direction": {
+        "write": {
+          "artifact": {
+            "path": "phase5c/editing/directions/23-u.pt",
+            "sha256": "a6d262213b3ec4239c64adac0db78362411c62d04744133f1bf84023cfb041d2"
+          },
+          "key": "value",
+          "shape": [
+            2048
+          ],
+          "dtype": "torch.float32"
+        },
+        "key": {
+          "artifact": {
+            "path": "phase5c/editing/directions/23-v.pt",
+            "sha256": "5436d2c2ccbbd24ed4a8214cffb0fd369cdf5d0ecd4238a258ed2f9cae3922ed"
+          },
+          "key": "value",
+          "shape": [
+            8192
+          ],
+          "dtype": "torch.float32"
+        }
+      },
+      "local_sensitivity": {
+        "ms-05-source": {
+          "before": -0.3125,
+          "after": 5.96875,
+          "gain": 6.28125
+        },
+        "ms-05-variant": {
+          "before": -0.5,
+          "after": 5.71875,
+          "gain": 6.21875
+        },
+        "ms-05-supported": {
+          "before": 4.3125,
+          "after": 10.65625,
+          "gain": 6.34375
+        },
+        "ms-05-withheld": {
+          "before": 4.40625,
+          "after": 7.5625,
+          "gain": 3.15625
+        }
+      },
+      "full_minus_cached_margin": 0.0
+    }
+  ],
+  "forwards": 20
+}
