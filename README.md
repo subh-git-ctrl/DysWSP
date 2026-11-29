@@ -154,4 +154,4 @@ There are important evidence limits. A large ambiguous fraction in the 135M form
 
 ## Credits and provenance
 
-This was a nine-person group project. The authored contribution and handoff mapping are in [`pretrained/FINAL_CONTRIBUTION_MATRIX.md`](pretrained/FINAL_CONTRIBUTION_MATRIX.md) and [`pretrained/CONTRIBUTIONS.md`](pretrained/CONTRIBUTIONS.md). The scratch track's roles are in its generated results and implementation documentation. The final pretrained scientific source was frozen at `dd5ff84b7f4f3c9f6910c0226a9fad98282e0941`, then packaged in the final software tree at `c58963f44284f852019f58eda7b44e91040bc940`. Those hashes identify the **source repository** and should not be confused with commits in this DysWSP repository. Exact model revisions, seeds, manifests, case IDs, and recorded deviations are kept with the evidence.
+This was a nine-person group project. The authored contribution and handoff mapping are in [`pretrained/FINAL_CONTRIBUTION_MATRIX.md`](pretrained/FINAL_CONTRIBUTION_MATRIX.md) and [`pretrained/CONTRIBUTIONS.md`](pretrained/CONTRIBUTIONS.md). The scratch track's roles are in its generated results and implementation documentation. 
